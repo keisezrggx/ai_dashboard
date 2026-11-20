@@ -123249,11 +123249,11 @@ Score_date,Business Type,Code,Main Category,Checking Result (Sub Category),Backg
 2026-11-07,AFI,289-314-471-459,Customer,Not meet expectation,How to pay with Akulaku Paylater,Akulaku Paylater,2-6552240-3-1_1794056762
 2026-11-07,AFI,289-314-471-459,Customer,Not meet expectation,How to pay with Akulaku Paylater,Akulaku Paylater,2-2065181111-3-1_1794026229
 2026-11-07,AFI,738-1608-1609-967,Customer,Not meet expectation,Deactivate account,Account Security,2-2056537351-3-1_17701203421
-2026-11-07,AFI,738-739-758-121,,,Block permanent limit,Account Security,2-80477192-3-1_1737287456
-2026-11-06,ASI,289-409-566-712,,,Want a loan application,Loan,
-2026-11-06,ASI,289-1483-1484-900,,,Payment of Flexi Fund Product Bills,Loan,
-2026-11-06,ASI,289-359-516-565,,,How to check the due loan,Loan,
-2026-11-06,ASI,1134-1142-1165-504,,,How to change the password/forget the password,Data Update,
+2026-11-07,AFI,738-739-758-121,Customer,Not meet expectation,Block permanent limit,Account Security,2-80477192-3-1_1737287456
+2026-11-06,ASI,289-409-566-712,Customer,Not meet expectation,Want a loan application,Loan,
+2026-11-06,ASI,289-1483-1484-900,Customer,Not meet expectation,Payment of Flexi Fund Product Bills,Loan,
+2026-11-06,ASI,289-359-516-565,Customer,Not meet expectation,How to check the due loan,Loan,
+2026-11-06,ASI,1134-1142-1165-504,Customer,Not meet expectation,How to change the password/forget the password,Data Update,
 2026-11-06,ASI,289-384-541-626,Customer,Not meet expectation,How to check the loan limit,Loan,2-74329278-3-1_1793932752
 2026-11-06,ASI,289-409-566-712,Customer,Not meet expectation,Want a loan application,Loan,2-2065639599-3-1_1793971165
 2026-11-07,ASI,289-328-485-506,Customer,Not meet expectation,How to apply for a loan,Loan,2-2034018661-3-1_1794042966
@@ -123261,7 +123261,42 @@ Score_date,Business Type,Code,Main Category,Checking Result (Sub Category),Backg
 2026-11-08,ASI,1134-1143-1166-649,Customer,Not meet expectation,Login constraints because the cellphone number is not active,Data Update,2-2060179644-3-1_1794111659
 2026-11-09,AFI,289-314-471-459,Customer,Not meet expectation,How to pay with Akulaku Paylater,Akulaku Paylater,2-2065584922-3-1_1794156813
 2026-11-09,AFI,872-894-989-305,Customer,Not meet expectation,Request for Bill Payment Code,Installment/Payment Gateway,2-2006328205-3-1_1794195973
-2026-11-09,ASI,620-639-676-408,,,Problematic security verification,Bug,
-2026-11-09,ASI,289-1770-1771-1188,,,Unable to pay loan via BCA,Loan,
-2026-11-09,ASI,620-640-677-409,,,KTP verification constraints,Bug,
-2026-11-09,ASI,289-1770-1771-1188,,,Unable to pay loan via BCA,Loan,
+2026-11-09,ASI,620-639-676-408,Customer,Not meet expectation,Problematic security verification,Bug,2-2005317561-3-1_1794284368
+2026-11-09,ASI,289-1770-1771-1188,Customer,Not meet expectation,Unable to pay loan via BCA,Loan,2-2023985986-3-1_1794246239
+2026-11-09,ASI,620-640-677-409,Customer,Not meet expectation,KTP verification constraints,Bug,2-2057830411-3-1_1794323179
+2026-11-09,ASI,289-1770-1771-1188,Customer,Not meet expectation,Unable to pay loan via BCA,Loan,2-74922486-3-1_1794289544
+2026-11-10,AFI,289-309-466-412,Customer,Not meet expectation,How to pay installment bills,Installment/Payment Gateway,2-2035064848-3-1_1794314229
+2026-11-10,AFI,738-1608-1609-967,Customer,Not meet expectation,Deactivate account,Account Security,2-2065763563-3-1_1794322226
+2026-11-10,AFI,738-1608-1609-967,Customer,Not meet expectation,Deactivate account,Account Security,2-2065763563-3-1_1794320585
+2026-11-10,ASI,289-1770-1771-1188,Customer,Not meet expectation,Unable to pay loan via BCA,Loan,2-2027547524-3-1_1794322386
+2026-11-10,ASI,289-328-485-506,Customer,Not meet expectation,How to apply for a loan,Loan,2-2038643342-3-1_1794298794
+2026-11-10,ASI,289-409-566-712,Customer,Not meet expectation,Want a loan application,Loan,2-2063796803-3-1_1794278713
+2026-11-10,ASI,289-339-496-518,Customer,Not meet expectation,How to submit a installment fund,Loan,2-2060826607-3-1_1794264944
+2026-11-10,ASI,289-1770-1771-1188,Customer,Not meet expectation,Unable to pay loan via BCA,Loan,2-2045572589-3-1_1794299209
+2026-11-11,AFI,74-165-272-801,Customer,Not meet expectation,How to activate the qris feature,Akulaku Paylater,2-2009552632-3-1_1794345708
+2026-11-11,AFI,738-1608-1609-967,Customer,Not meet expectation,Deactivate account,Account Security,2-2060617331-3-1_1794377476
+2026-11-11,ASI,289-308-465-411,Customer,Not meet expectation,Loan limit decreases,Loan,2-2037936510-3-1_1794398764
+2026-11-11,ASI,1210-1602-1603-964,Customer,Not meet expectation,Estimated time for sellers to respond to return & return card applications,Refund,2-2046582290-3-1_1794347504
+2026-11-12,ASI,872-949-1044-769,Customer,Not meet expectation,Repayment of loan bills,Loan,2-2065593266-3-1_1794485960
+2026-11-12,ASI,289-404-561-674,Customer,Not meet expectation,Activate Install Funds in the Application,Loan,2-2064278201-3-1_1794477086
+2026-11-12,ASI,1344-1356-1418-260,Customer,Not meet expectation,PLN token number has not been received,Voucher,2-2051819198-3-1_1794418574
+2026-11-12,ASI,289-1483-1484-900,Customer,Not meet expectation,Payment of Flexi Fund Product Bills,Loan,2-2057275267-3-1_1794494073
+2026-11-12,ASI,289-1770-1771-1188,Customer,Not meet expectation,Unable to pay loan via BCA,Loan,2-2062988842-3-1_1794493641
+2026-11-13,AFI,289-309-466-412,Customer,Not meet expectation,How to pay installment bills,Installment/Payment Gateway,2-74492211-3-1_1794531265
+2026-11-14,AFI,289-309-466-412,Customer,Not meet expectation,How to pay installment bills,Installment/Payment Gateway,2-2025052463-3-1_1794636683
+2026-11-13,ASI,289-409-566-712,Customer,Not meet expectation,Want a loan application,Loan,2-2065309433-3-1_1794532704
+2026-11-13,ASI,1344-1356-1418-260,Customer,Not meet expectation,PLN token number has not been received,Voucher,2-2015826985-3-1_1794580714
+2026-11-13,ASI,1134-1143-1166-649,Customer,Not meet expectation,Login constraints because the cellphone number is not active,Data Update,2-2054423841-3-1_1794540642
+2026-11-13,ASI,289-404-561-674,Customer,Not meet expectation,Activate Install Funds in the Application,Loan,2-2056032538-3-1_1794584563
+2026-11-14,ASI,1344-1356-1418-260,Customer,Not meet expectation,PLN token number has not been received,Voucher,2-2025442453-3-1_1794588008
+2026-11-15,ASI,1344-1356-1418-260,Customer,Not meet expectation,PLN token number has not been received,Voucher,2-2025442453-3-1_1794588885
+2026-11-15,ASI,1344-1347-1409-174,Customer,Not meet expectation,Game voucher transactions have not been successful,Voucher,2-79912706-3-1_1794745067
+2026-11-15,ASI,1134-1157-1180-892,Customer,Not meet expectation,How to Change Account Number,Data Update,2-2010326449-3-1_1794701919
+2026-11-16,ASI,289-1770-1771-1188,Customer,Not meet expectation,Unable to pay loan via BCA,Loan,2-2020673744-3-1_1794802596
+2026-11-16,AFI/ASI,200101,Customer,Issue not clear,Chit-chat,No Category,
+2026-11-16,AFI,289-314-471-459,Customer,Not meet expectation,How to pay with Akulaku Paylater,Akulaku Paylater,2-82135306-3-1_1794766500
+2026-11-17,AFI,872-932-1027-564,Customer,Not meet expectation,How to check the bill,Installment/Payment Gateway,2-68486561-3-1_1794899337
+2026-11-17,AFI,872-894-989-305,Customer,Not meet expectation,Request for Bill Payment Code,Installment/Payment Gateway,2-2032309169-3-1_1794906505
+2026-11-17,AFI,74-165-272-801,Customer,Not meet expectation,How to activate the qris feature,Akulaku Paylater,2-2040408645-3-1_1794885206
+2026-11-17,AFI,738-1608-1609-967,Customer,Not meet expectation,Deactivate account,Account Security,2-2063811441-3-1_1794897753
+2026-11-17,ASI,1344-1356-1418-260,Customer,Not meet expectation,PLN token number has not been received,Voucher,2-2005976590-3-1_1794851654

@@ -417,7 +417,7 @@ with st.container():
 
 # Chart 1: Ratio Success Rate
 df_ratio = load_csv('dataset_kula/success_ratio.csv')
-df_ratio['Date'] = pd.to_datetime(df_ratio['Date'])
+df_ratio['Date'] = pd.to_datetime(df_ratio['Date'], format='%d-%b-%Y')
 
 # Default range: 2 minggu terakhir
 end_date = df_ratio['Date'].max()
