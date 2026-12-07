@@ -17,8 +17,8 @@ tanggal_pengerjaan,checker,nomor ,id annotating,annotatoring,result,notes,file_s
 9/30/2026,Aul,,1788080576840_d0b7a63c.wav,Sampler 5,Agree,,aul_case_voice_4.png,aul_voice_4.mp3,10/2/2026
 9/30/2026,Aul,,1787655999616_e50c3333.wav,Sampler 4,Agree,,aul_case_voice_5.png,aul_voice_5.mp3,10/9/2026
 9/30/2026,Aul,,1788241965048_2903df93.wav,Sampler 4,Agree,,aul_case_voice_6.png,aul_voice_6.mp3,10/9/2026
-9/30/2026,Reza,,"1788241965048_2903df93.wav",Sampler 3 ,Agree,,reza_case_voice_5.png,reza_voice_5.mp3,10/9/2026
-9/30/2026,Reza,,"1788174557383_c491045f.wav",Sampler 3 ,Agree,,reza_case_voice_6.png,reza_voice_6.mp3,10/9/2026
+9/30/2026,Reza,,1788241965048_2903df93.wav,Sampler 3 ,Agree,,reza_case_voice_5.png,reza_voice_5.mp3,10/9/2026
+9/30/2026,Reza,,1788174557383_c491045f.wav,Sampler 3 ,Agree,,reza_case_voice_6.png,reza_voice_6.mp3,10/9/2026
 9/28/2026,Azer,,1787628742090_a0ed53e2.wav,Sampler 4,Agree,,azer_case_voice_5.png,azer_voice_5.mp3,10/9/2026
 9/28/2026,Azer,,1788095416813_1f9a8c86.wav,Sampler 4,Agree,,azer_case_voice_6.png,azer_voice_6.mp3,10/9/2026
 9/24/2026,Neneng,,1788391310011_292be9b8.wav,Sampler 3 ,Agree,,neneng_case_voice_5.png,neneng_voice_5.mp3,10/9/2026
@@ -32,7 +32,7 @@ tanggal_pengerjaan,checker,nomor ,id annotating,annotatoring,result,notes,file_s
 10/16/2026,Reza,,1788790737669_580580e6.wav,Sampler 3 ,Disagree,,reza_case_voice_9.png,reza_voice_9.mp3,10/23/2026
 10/19/2026,Reza,,1788572669873_70606ead.wav,Sampler 2,Disagree,,reza_case_voice_10.png,reza_voice_10.mp3,10/23/2026
 10/16/2026,Neneng,,1788800389906_db83ecbe.wav,Sampler 3 ,Disagree,,neneng_case_voice_9.png,neneng_voice_9.mp3,10/23/2026
-10/16/2026,Neneng,,1789143083730_8c969710.wav,Sampler 2,Disagree,,neneng_case_voice_10.png,neneng_voice_10.mp3,10/23/2026
+10/16/2026,Neneng,,1789143083730_8c969710.wav,Sampler 2,Disagree,,neneng_case_voice_10.png,neneng_voice_10.png,10/23/2026
 10/21/2026,Aul,,1789044521565_637eb367.wav,Sampler 4,Agree,,aul_case_voice_9.png,aul_voice_9.mp3,10/23/2026
 10/20/2026,Aul,,1788866317976_afcd8762.wav,Sampler 4,Disagree,,aul_case_voice_10.png,aul_voice_10.mp3,10/23/2026
 10/16/2026,Azer,,1788498249171_6f1e04d6.wav,Sampler 2,Disagree,perubahan text 'makan' menjadi 'maka' quality sebelumnya 3 menjadi 4,azer_case_voice_9.png,azer_voice_9.mp3,10/23/2026
@@ -48,6 +48,18 @@ tanggal_pengerjaan,checker,nomor ,id annotating,annotatoring,result,notes,file_s
 11/5/2026,Neneng,,1789392507187_06c374fd.wav,Sampler 6,Disagree,,neneng_case_voice_13.png,neneng_voice_13.mp3,11/11/2026
 11/5/2026,Neneng,,1789649784834_df1b8ef1.wav,Sampler 6,Disagree,,neneng_case_voice_14.png,neneng_voice_14.mp3,11/11/2026
 11/5/2026,Aul,,1789437014315_00ee5e74.wav,Sampler 5,Disagree,,aul_case_voice_13.png,aul_voice_13.mp3,11/11/2026
-11/3/2026,Aul,,"1789481347562_bcb99aa9.wav",Sampler 3 ,Disagree,,aul_case_voice_14.png,aul_voice_14.mp3,11/11/2026
+11/3/2026,Aul,,1789481347562_bcb99aa9.wav,Sampler 3 ,Disagree,,aul_case_voice_14.png,aul_voice_14.mp3,11/11/2026
 11/4/2026,Azer,,1789481347562_bcb99aa9.wav,Sampler 5,Agree,,azer_case_voice_13.png,azer_voice_13.mp3,11/11/2026
 11/4/2026,Azer,,1789370193648_753c6f8f.wav,Sampler 4,Agree,,azer_case_voice_14.png,azer_voice_14.mp3,11/11/2026
+12/3/2026,Reza,,1790351598270_02f840cb.wav,Sampler 4,Agree,,reza_case_voice_15.png,reza_voice_15.mp3,12/4/2026
+12/2/2026,Reza,,1790674312157_023e2e17.wav,Sampler 3 ,Agree,,reza_case_voice_16.png,reza_voice_16.mp3,12/4/2026
+12/2/2026,Reza,,1790331617902_efd47eaf.wav,Sampler 3 ,Agree,,reza_case_voice_17.png,reza_voice_17.mp3,12/4/2026
+12/1/2026,Azer,,1790570705835_e2c15f86.wav,Sampler 3 ,Agree,,azer_case_voice_15.png,azer_voice_15.mp3,12/4/2026
+11/30/2026,Azer,,1790394208715_77764b93.wav,Sampler 3 ,Agree,,azer_case_voice_16.png,azer_voice_16.mp3,12/4/2026
+11/30/2026,Azer,,1790621973980_9fe2bba9.wav,Sampler 3 ,Agree,,azer_case_voice_17.png,azer_voice_17.mp3,12/4/2026
+11/30/2026,Neneng,,1790423336445_082c6604.wav,Sampler 3 ,Agree,,neneng_case_voice_15.png,neneng_voice_15.mp3,12/4/2026
+12/1/2026,Neneng,,1790946063513_190244f3.wav,Sampler 3 ,Disagree,,neneng_case_voice_16.png,neneng_voice_16.mp3,12/4/2026
+12/2/2026,Neneng,,1791102746694_b9b738a0.wav,Sampler 3 ,Agree,,neneng_case_voice_17.png,neneng_voice_17.mp3,12/4/2026
+12/3/2026,Aul,,1791265540340_48ce6412.wav,Sampler 3 ,Disagree,,aul_case_voice_15.png,aul_voice_15.mp3,12/4/2026
+12/2/2026,Aul,,1790995238623_098b7db8.wav,Sampler 3 ,Agree,,aul_case_voice_16.png,aul_voice_16.mp3,12/4/2026
+11/30/2026,Aul,,1790134779367_8851ccaa.wav,Sampler 3 ,Agree,,aul_case_voice_17.png,aul_voice_17.mp3,12/4/2026
