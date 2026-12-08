@@ -123349,3 +123349,18 @@ Score_date,Business Type,Code,Main Category,Checking Result (Sub Category),Backg
 2026-11-27,ASI,1344-1356-1418-260,Customer,Not meet expectation,PLN token number has not been received,Voucher,2-2028103686-3-1_1795745324
 2026-11-28,ASI,289-1770-1771-1188,Operational,Answers are out of sync,Unable to pay loan via BCA,Loan,2-2016248332-3-1_1795812773
 2026-11-28,ASI,289-1770-1771-1188,Customer,Not meet expectation,Unable to pay loan via BCA,Loan,2-2058186743-3-1_1795859681
+2026-12-01,AFI/ASI,200101,Customer,Issue not clear,Chit-chat,No Category,2-2058262813-3-1_1796098599
+2026-12-01,AFI/ASI,1334-1335-1072,Customer,Issue not clear,Chit-chat,No Category,2-2058262813-3-1_1796098599
+2026-12-01,ASI,1344-1356-1418-260,Customer,Not meet expectation,PLN token number has not been received,Voucher,2-2045150982-3-1_1796125031
+2026-12-01,ASI,289-1728-1729-1167,Customer,Not meet expectation,Cash loans are not possible,Loan,2-2010759941-3-1_1796102741
+2026-12-01,ASI,289-1770-1771-1188,Customer,Not meet expectation,Unable to pay loan via BCA,Loan,2-2045245916-3-1_1796126165
+2026-12-01,ASI,289-1770-1771-1188,Customer,Not meet expectation,Unable to pay loan via BCA,Loan,2-2047116742-3-1_1796110405
+2026-12-02,ASI,289-1770-1771-1188,Customer,Not meet expectation,Unable to pay loan via BCA,Loan,2-13635463-3-1_1796149056
+2026-12-02,ASI,289-409-566-712,Customer,Not meet expectation,Want a loan application,Loan,2-7374485-3-1_1796174111
+2026-12-02,ASI,620-631-668-348,Customer,Not meet expectation,The status of the limit submission there are obstacles,Bug,2-2066176593-3-1_1796217167
+2026-12-02,AFI,738-1608-1609-967,Customer,Not meet expectation,Deactivate account,Account Security,2-2066067706-3-1_1796179613
+2026-12-03,ASI,289-384-541-626,Customer,Not meet expectation,How to check the loan limit,Loan,
+2026-12-04,AFI,738-739-758-121,,,Block permanent limit,Account Security,2-2064345492-3-1_1796394465
+2026-12-05,ASI,289-1770-1771-1188,Customer,Not meet expectation,Unable to pay loan via BCA,Loan,2-2064650321-3-1_1796463241
+2026-12-06,ASI,1344-1356-1418-260,Customer,Not meet expectation,PLN token number has not been received,Voucher,2-87835311-3-1_1796492250
+2026-12-06,ASI,289-339-496-518,Customer,Not meet expectation,How to submit a installment fund,Loan,2-2065608111-3-1_1796555724
