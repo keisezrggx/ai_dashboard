@@ -123360,7 +123360,20 @@ Score_date,Business Type,Code,Main Category,Checking Result (Sub Category),Backg
 2026-12-02,ASI,620-631-668-348,Customer,Not meet expectation,The status of the limit submission there are obstacles,Bug,2-2066176593-3-1_1796217167
 2026-12-02,AFI,738-1608-1609-967,Customer,Not meet expectation,Deactivate account,Account Security,2-2066067706-3-1_1796179613
 2026-12-03,ASI,289-384-541-626,Customer,Not meet expectation,How to check the loan limit,Loan,
-2026-12-04,AFI,738-739-758-121,,,Block permanent limit,Account Security,2-2064345492-3-1_1796394465
+2026-12-04,AFI,738-739-758-121,Customer,Not meet expectation,Block permanent limit,Account Security,2-2064345492-3-1_1796394465
 2026-12-05,ASI,289-1770-1771-1188,Customer,Not meet expectation,Unable to pay loan via BCA,Loan,2-2064650321-3-1_1796463241
 2026-12-06,ASI,1344-1356-1418-260,Customer,Not meet expectation,PLN token number has not been received,Voucher,2-87835311-3-1_1796492250
 2026-12-06,ASI,289-339-496-518,Customer,Not meet expectation,How to submit a installment fund,Loan,2-2065608111-3-1_1796555724
+2026-12-07,ASI,1134-1150-1173-668,Customer,Not meet expectation,Change Phone Number - Register account number can't receive sms,Data Update,2-2066446487-3-1_1796608950
+2026-12-07,ASI,1210-1251-1315-538,Customer,Not meet expectation,How to process refund,Refund,2-13462753-3-1_1796612287
+2026-12-07,ASI,1344-1356-1418-260,Customer,Not meet expectation,PLN token number has not been received,Voucher,2-2024993683-3-1_1796575862
+2026-12-08,ASI,1344-1356-1418-260,Customer,Not meet expectation,PLN token number has not been received,Voucher,2-54854000-3-1_1796725169
+2026-12-09,ASI,620-632-669-378,Customer,Not meet expectation,Application login constraints,Bug,2-2042508181-3-1_1796813827
+2026-12-09,AFI,289-312-469-456,Customer,Not meet expectation,How to register my akulaku,Submission of Limit/Credit Points,2-2023292796-3-1_1796819532
+2026-12-09,ASI,289-1770-1771-1188,Customer,Not meet expectation,Unable to pay loan via BCA,Loan,2-19358980-3-1_1796788734
+2026-12-09,ASI,1344-1356-1418-260,Customer,Not meet expectation,PLN token number has not been received,Voucher,2-2031210035-3-1_1796803877
+2026-12-09,ASI,1210-1244-1302-424,Customer,Not meet expectation,How to cancel orders,Refund,2-2047236793-3-1_1796820835
+2026-12-10,AFI,289-312-469-456,Customer,Not meet expectation,How to register my akulaku,Submission of Limit/Credit Points,2-2054874884-3-1_1796865992
+2026-12-10,ASI,1210-1251-1315-538,Customer,Not meet expectation,How to process refund,Refund,2-2050553574-3-1_1796883938
+2026-12-10,ASI,1344-1356-1418-260,Customer,Not meet expectation,PLN token number has not been received,Voucher,2-2051245860-3-1_1796859865
+2026-12-10,ASI,1344-1356-1418-260,Customer,Not meet expectation,PLN token number has not been received,Voucher,2-2041961736-3-1_1796838910
