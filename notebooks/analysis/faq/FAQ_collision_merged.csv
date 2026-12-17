@@ -1,0 +1,1266 @@
+﻿ID,Script Code,中文场景与审计依据,Skenario dan temuan audit,修订与复核 / Revisi,Kategori 3 (ID),Background detail-ID,ID Example,ID Answer,NEW - ANSWER
+CC-01,74-1681-1682-1005,"严重矛盾
+数码保障险（Protection Gadget）“盗窃/抢劫丢失”保与不保直接相反，且保费阶梯重叠
+74-1681-1682-1005（承保风险第3条）明确承诺承保“抢劫/盗窃（Perampokan/pencurian）”；但紧邻的 74-1683-1684-1006（除外责任第6条）却明确写“因盗窃和抢劫导致的丢失不予承保（Kehilangan karena pencurian dan perampokan tidak termasuk）”。此外 74-1687-1688-1008 保费表中 Rp6.000.000 同时命中第4档（Rp299.000）与第5档（Rp399.000），差价10万盾且漏掉下限 Rp1.000.000 整点。","Konflik serius
+Perlindungan gadget: pertentangan cakupan pencurian dan lapisan premi
+74-1681-1682-1005 memasukkan perampokan atau pencurian sebagai risiko yang ditanggung. 74-1683-1684-1006 justru mengecualikan kehilangan akibat keduanya. Pada 74-1687-1688-1008, harga Rp6.000.000 masuk dua lapisan dengan premi Rp299.000 dan Rp399.000. Batas tepat Rp1.000.000 tidak tercantum.","☐ 已修改 / Direvisi
+☐ 已复核 / Ditinjau
+
+修订内容 / Perubahan
+
+适用条件 / Syarat",Akulaku PayLater,Jenis resiko perlindungan,Jenis resiko apa saja yang masuk ke dalam jaminan perlindungan Akulaku Protection Gadget?,"Berikut jenis resiko yang tidak termasuk dalam perlindungan Akulaku protection gadget:
+
+1. Barang bekas/second yang tidak memiliki garansi pabrik asli 
+2. Barang product rekondisi/ barang pasar gelap 
+3. Produk yang dimodifkasi (tidak sesuai dengan standar pabrikan)
+4. Harga barang diatas Rp30.000.000 
+5. Produk digabung dengon produk lain (bundling/basket)","Berikut adalah jenis resiko yang masuk ke dalam jaminan perlindungan Akulaku protection gadget:
+
+1. Kerusakan tidak terduga yaitu kejadian tiba-tiba seperti terjatuh, terbanting, dsb. 
+2. Kerusakan karena cairan seperti terjatuh ke air, terendam di air, dsb.   
+3. Perampokan/pencurian yaitu perampasan yang disertai bukti kerugian fisik. 
+4. Perbuatan Jahat yaitu pertanggungan rusak atau hilang akibat kerusuhan, huru-hara, dsb. 
+5. Ledakan/sambaran petir yaitu kerusakan yang disebabkan oleh Api, Petir, Ledakan, Pesawat, dsb.
+6. Bencana alam yaitu Kerusakan akibat gempa bumi, tsunami, dsb. 
+7. Manfaat tambahan menjamin biaya pergantian aksesoris yang berada dalam box."
+CC-01,74-1683-1684-1006,"严重矛盾
+数码保障险（Protection Gadget）“盗窃/抢劫丢失”保与不保直接相反，且保费阶梯重叠
+74-1681-1682-1005（承保风险第3条）明确承诺承保“抢劫/盗窃（Perampokan/pencurian）”；但紧邻的 74-1683-1684-1006（除外责任第6条）却明确写“因盗窃和抢劫导致的丢失不予承保（Kehilangan karena pencurian dan perampokan tidak termasuk）”。此外 74-1687-1688-1008 保费表中 Rp6.000.000 同时命中第4档（Rp299.000）与第5档（Rp399.000），差价10万盾且漏掉下限 Rp1.000.000 整点。","Konflik serius
+Perlindungan gadget: pertentangan cakupan pencurian dan lapisan premi
+74-1681-1682-1005 memasukkan perampokan atau pencurian sebagai risiko yang ditanggung. 74-1683-1684-1006 justru mengecualikan kehilangan akibat keduanya. Pada 74-1687-1688-1008, harga Rp6.000.000 masuk dua lapisan dengan premi Rp299.000 dan Rp399.000. Batas tepat Rp1.000.000 tidak tercantum.","☐ 已修改 / Direvisi
+☐ 已复核 / Ditinjau
+
+修订内容 / Perubahan
+
+适用条件 / Syarat",Akulaku PayLater,Jenis resiko yang tidak masuk perlindungan,Jenis resiko apa saja yang tidak masuk ke dalam jaminan perlindungan Akulaku Protection Gadget?,"Berikut adalah jenis resiko yang tidak masuk ke dalam jaminan perlindungan Akulaku protection gadget:
+
+1. Kerugian atau kerusakan yang disebabkan oleh perang, invasi / penjajahan.
+2. Kehilangan atau kerusakan, baik secara langsung maupun tidak langsung yang  disebabkan oleh keausan, penurunan kualitas atau fungsi secara bertahap karena  penggunaan, hama, tikus, fermentasi sendiri, jamur, pembusukan, perubahan warna, karat atau korosi.
+3. Kerugian atau kerusakan, baik secara langsung maupun tidak langsung yang disebabkan  oleh kesalahan yang disengaja.
+4. Kehilangan atau kerusakan yang disebabkan oleh korsleting listrik.
+5. Kerusakan karena bawaan pabrik (software / dead pixel / mati total).
+6. Kehilangan karena pencurian dan perampokan tidak termasuk. ",
+CC-01,74-1687-1688-1008,"严重矛盾
+数码保障险（Protection Gadget）“盗窃/抢劫丢失”保与不保直接相反，且保费阶梯重叠
+74-1681-1682-1005（承保风险第3条）明确承诺承保“抢劫/盗窃（Perampokan/pencurian）”；但紧邻的 74-1683-1684-1006（除外责任第6条）却明确写“因盗窃和抢劫导致的丢失不予承保（Kehilangan karena pencurian dan perampokan tidak termasuk）”。此外 74-1687-1688-1008 保费表中 Rp6.000.000 同时命中第4档（Rp299.000）与第5档（Rp399.000），差价10万盾且漏掉下限 Rp1.000.000 整点。","Konflik serius
+Perlindungan gadget: pertentangan cakupan pencurian dan lapisan premi
+74-1681-1682-1005 memasukkan perampokan atau pencurian sebagai risiko yang ditanggung. 74-1683-1684-1006 justru mengecualikan kehilangan akibat keduanya. Pada 74-1687-1688-1008, harga Rp6.000.000 masuk dua lapisan dengan premi Rp299.000 dan Rp399.000. Batas tepat Rp1.000.000 tidak tercantum.","☐ 已修改 / Direvisi
+☐ 已复核 / Ditinjau
+
+修订内容 / Perubahan
+
+适用条件 / Syarat",Akulaku PayLater,Harga premi perlindungan,Berapa harga premi jaminan perlindungan Akulaku Protection Gadget?,"Berikut daftar harga premi dari jaminan perlindungan Akulaku protection gadget:
+
+1. Harga produk: Rp1.000.001 - Rp2.000.000
+Premi: Rp80.000
+
+2. Harga produk: Rp2.000.001 - Rp4.000.000
+Premi: Rp120.000
+
+3. Harga produk: Rp4.000.001 - Rp8.000.000
+Premi: Rp140.000
+
+4. Harga produk: Rp8.000.001 - Rp16.000.000
+Premi: Rp180.000
+
+5. Harga produk: Rp16.000.001 - Rp30.000.000
+Premi: Rp220.000 
+
+","Berikut daftar harga premi dari jaminan perlindungan Akulaku protection gadget:
+
+1. - Harga produk: Rp1.000.001 - Rp2.000.000
+    - Premi: Rp159.000
+
+2. - Harga produk: Rp2.000.001 - Rp3.000.000
+    - Premi: Rp199.000
+
+3. - Harga produk: 3.000.001 - Rp4,000,000
+    - Premi: Rp259.000
+
+4. - Harga produk: Rp4,000,001 - Rp6.000.000
+    - Premi: Rp299.000
+
+5. - Harga produk: Rp6.000.000 - Rp10,000,000 
+    - Premi: Rp399,000
+
+6. Harga produk: Rp10,000,001 - Rp16,000,000
+    - Premi: Rp499.000 
+
+7. Harga produk: Rp16,000,001 - Rp20,000,000
+    - Premi: Rp599,000
+
+8.  Harga produk: Rp20,000,001 - Rp30,000,000
+    - Premi: Rp899,000"
+CC-02,1614-1622-1623-974,"严重矛盾
+购买机票能否使用 Akulaku PayLater 口径相反
+1614-1622-1623-974（机票无法支付排障）引导用户“若选择 Akulaku Paylater 支付，请检查可用额度是否充足”；而 1614-1632-1633-979 却明确告知“目前购买机票暂不支持 Akulaku Paylater 支付（系统尚在开发中）”。","Konflik serius
+Ketersediaan PayLater untuk pembelian tiket pesawat
+1614-1622-1623-974 meminta pengguna yang memilih PayLater memeriksa sisa limit. 1614-1632-1633-979 menyebut fitur tersebut belum mendukung tiket pesawat dan masih dikembangkan.","☐ 已修改 / Direvisi
+☐ 已复核 / Ditinjau
+
+修订内容 / Perubahan
+
+适用条件 / Syarat",Tiket Pesawat,Tidak dapat melakukan pembayaran tiket pesawat,Mengapa Saya Tidak Dapat Melakukan Pembayaran Tiket Pesawat?,"Jika Kakak memilih menggunakan metode pembayaran Akulaku Paylater, cek kembali apakah jumlah limit cukup. Jika setelah mencoba beberapa kali masih gagal, silakan hubungi team CS Akulaku melalui fitur Live Chat, jangan lupa sertakan lampiran screenshot halaman yang berkendala dan informasikan kronologinya. ",
+CC-02,1614-1632-1633-979,"严重矛盾
+购买机票能否使用 Akulaku PayLater 口径相反
+1614-1622-1623-974（机票无法支付排障）引导用户“若选择 Akulaku Paylater 支付，请检查可用额度是否充足”；而 1614-1632-1633-979 却明确告知“目前购买机票暂不支持 Akulaku Paylater 支付（系统尚在开发中）”。","Konflik serius
+Ketersediaan PayLater untuk pembelian tiket pesawat
+1614-1622-1623-974 meminta pengguna yang memilih PayLater memeriksa sisa limit. 1614-1632-1633-979 menyebut fitur tersebut belum mendukung tiket pesawat dan masih dikembangkan.","☐ 已修改 / Direvisi
+☐ 已复核 / Ditinjau
+
+修订内容 / Perubahan
+
+适用条件 / Syarat",Tiket Pesawat,Tidak bisa gunakan Akulaku Paylater untuk beli tiket pesawat,Mengapa saya tidak bisa membayarkan tiket pesawat dengan metode pembayaran Akulaku Paylater?,"Mohon maaf, saat ini metode pembayaran Akulaku Paylater belum tersedia untuk pembayaran tiket pesawat dan sedang dalam tahap pengembangan sistem. Sementara Kakak bisa menggunakan metode pembayaran lainnya, seperti VA, Bank Transfer, E-wallet, dan lainnya. ",
+CC-03,1344-1779-1780-1196,"严重矛盾
+BNI TapCash / BRI BRIZZI 充值功能“已下线不可用”与“正常提供教程及1小时到账”并存
+1344-1779-1780-1196 称“目前 BNI TapCash 充值暂不提供（tidak tersedia）”，但 1344-1807-1808-1210 等3条却提供完整 6 步充值教程、1小时到账时效及全款支付规则；同理 1344-1797-1798-1205 称 BRI BRIZZI 暂不提供，而 1344-1799-1800-1206 仍按正常业务解答 1 小时到账。","Konflik serius
+Status isi ulang BNI TapCash dan BRI BRIZZI
+1344-1779-1780-1196 menyebut top up BNI TapCash tidak tersedia, tetapi tiga entri lain, termasuk 1344-1807-1808-1210, memberi petunjuk enam langkah, estimasi satu jam, dan pembayaran penuh. 1344-1797-1798-1205 menyatakan BRI BRIZZI tidak tersedia, sedangkan 1344-1799-1800-1206 memberi estimasi satu jam.","☐ 已修改 / Direvisi
+☐ 已复核 / Ditinjau
+
+修订内容 / Perubahan
+
+适用条件 / Syarat",Voucher,Tidak bisa top up BNI TapCash,Tidak bisa top up BNI TapCash,"Hai Kak, maaf atas kendala yang dialami saat ini top up BNI TapCash tidak tersedia, mohon untuk melakukan pengecekkan secara berkala. Jika masih ada masalah silakan hubungi layanan pelanggan Akulaku untuk bantuan lebih lanjut. ",
+CC-03,1344-1807-1808-1210,"严重矛盾
+BNI TapCash / BRI BRIZZI 充值功能“已下线不可用”与“正常提供教程及1小时到账”并存
+1344-1779-1780-1196 称“目前 BNI TapCash 充值暂不提供（tidak tersedia）”，但 1344-1807-1808-1210 等3条却提供完整 6 步充值教程、1小时到账时效及全款支付规则；同理 1344-1797-1798-1205 称 BRI BRIZZI 暂不提供，而 1344-1799-1800-1206 仍按正常业务解答 1 小时到账。","Konflik serius
+Status isi ulang BNI TapCash dan BRI BRIZZI
+1344-1779-1780-1196 menyebut top up BNI TapCash tidak tersedia, tetapi tiga entri lain, termasuk 1344-1807-1808-1210, memberi petunjuk enam langkah, estimasi satu jam, dan pembayaran penuh. 1344-1797-1798-1205 menyatakan BRI BRIZZI tidak tersedia, sedangkan 1344-1799-1800-1206 memberi estimasi satu jam.","☐ 已修改 / Direvisi
+☐ 已复核 / Ditinjau
+
+修订内容 / Perubahan
+
+适用条件 / Syarat",Voucher,Cara top up BNI TapCash ,Cara top up BNI TapCash ,,"Mohon maaf atas ketidak nyamanannnya ya, Kak. Kula bantu informasikan terkait dengan cara top up BNI TapCash, Kakak dapat mengikuti langkah-langkah sebagai berikut: 
+
+1. Klik Top Up dan Tagihan
+2. Pada halaman Isi Ulang dan Hiburan klik Uang Elektronik
+3. Silakan pilih operator layanan - Klik BNI Tapcash
+4. Kemudian masukan Nomor Akun
+5. Pilih nominal top up
+6. Top Up"
+CC-03,1344-1781-1782-1197,"严重矛盾
+BNI TapCash / BRI BRIZZI 充值功能“已下线不可用”与“正常提供教程及1小时到账”并存
+1344-1779-1780-1196 称“目前 BNI TapCash 充值暂不提供（tidak tersedia）”，但 1344-1807-1808-1210 等3条却提供完整 6 步充值教程、1小时到账时效及全款支付规则；同理 1344-1797-1798-1205 称 BRI BRIZZI 暂不提供，而 1344-1799-1800-1206 仍按正常业务解答 1 小时到账。","Konflik serius
+Status isi ulang BNI TapCash dan BRI BRIZZI
+1344-1779-1780-1196 menyebut top up BNI TapCash tidak tersedia, tetapi tiga entri lain, termasuk 1344-1807-1808-1210, memberi petunjuk enam langkah, estimasi satu jam, dan pembayaran penuh. 1344-1797-1798-1205 menyatakan BRI BRIZZI tidak tersedia, sedangkan 1344-1799-1800-1206 memberi estimasi satu jam.","☐ 已修改 / Direvisi
+☐ 已复核 / Ditinjau
+
+修订内容 / Perubahan
+
+适用条件 / Syarat",Voucher,Top up BNI TapCash belum masuk,Top up BNI TapCash belum masuk,"Hai Kak, Mohon maaf atas ketidaknyamanannya ya, Kak, Proses update saldo BNI TapCash bisa memakan waktu hingga 1 jam. Silakan cek saldo secara berkala. Jika setelah 3-5 kali cek saldo belum bertambah, Kakak dapat menghubungi Kami kembali agar dapat Kami proses lebih lanjut.",
+CC-03,1344-1783-1784-1198,"严重矛盾
+BNI TapCash / BRI BRIZZI 充值功能“已下线不可用”与“正常提供教程及1小时到账”并存
+1344-1779-1780-1196 称“目前 BNI TapCash 充值暂不提供（tidak tersedia）”，但 1344-1807-1808-1210 等3条却提供完整 6 步充值教程、1小时到账时效及全款支付规则；同理 1344-1797-1798-1205 称 BRI BRIZZI 暂不提供，而 1344-1799-1800-1206 仍按正常业务解答 1 小时到账。","Konflik serius
+Status isi ulang BNI TapCash dan BRI BRIZZI
+1344-1779-1780-1196 menyebut top up BNI TapCash tidak tersedia, tetapi tiga entri lain, termasuk 1344-1807-1808-1210, memberi petunjuk enam langkah, estimasi satu jam, dan pembayaran penuh. 1344-1797-1798-1205 menyatakan BRI BRIZZI tidak tersedia, sedangkan 1344-1799-1800-1206 memberi estimasi satu jam.","☐ 已修改 / Direvisi
+☐ 已复核 / Ditinjau
+
+修订内容 / Perubahan
+
+适用条件 / Syarat",Voucher,Tidak bisa top up saldo BNI TapCash menggunakan Paylater,Tidak bisa top up saldo BNI TapCash menggunakan Paylater,"Hai Kak, Mohon maaf atas ketidaknyamanannya ya, Kak, untuk top up saldo BNI TapCash hanya menggunakan pembayaran full payment tidak bisa menggunakan Paylater Akulaku Kak.",
+CC-03,1344-1797-1798-1205,"严重矛盾
+BNI TapCash / BRI BRIZZI 充值功能“已下线不可用”与“正常提供教程及1小时到账”并存
+1344-1779-1780-1196 称“目前 BNI TapCash 充值暂不提供（tidak tersedia）”，但 1344-1807-1808-1210 等3条却提供完整 6 步充值教程、1小时到账时效及全款支付规则；同理 1344-1797-1798-1205 称 BRI BRIZZI 暂不提供，而 1344-1799-1800-1206 仍按正常业务解答 1 小时到账。","Konflik serius
+Status isi ulang BNI TapCash dan BRI BRIZZI
+1344-1779-1780-1196 menyebut top up BNI TapCash tidak tersedia, tetapi tiga entri lain, termasuk 1344-1807-1808-1210, memberi petunjuk enam langkah, estimasi satu jam, dan pembayaran penuh. 1344-1797-1798-1205 menyatakan BRI BRIZZI tidak tersedia, sedangkan 1344-1799-1800-1206 memberi estimasi satu jam.","☐ 已修改 / Direvisi
+☐ 已复核 / Ditinjau
+
+修订内容 / Perubahan
+
+适用条件 / Syarat",Voucher,Tidak bisa top up BRI BRIZZI,Tidak bisa top up BRI BRIZZI,,"Hai Kak, maaf atas kendala yang dialami saat ini top up BRI BRIZZI tidak tersedia, mohon untuk melakukan pengecekkan secara berkala. Jika masih ada masalah silakan hubungi layanan pelanggan Akulaku untuk bantuan lebih lanjut. "
+CC-03,1344-1799-1800-1206,"严重矛盾
+BNI TapCash / BRI BRIZZI 充值功能“已下线不可用”与“正常提供教程及1小时到账”并存
+1344-1779-1780-1196 称“目前 BNI TapCash 充值暂不提供（tidak tersedia）”，但 1344-1807-1808-1210 等3条却提供完整 6 步充值教程、1小时到账时效及全款支付规则；同理 1344-1797-1798-1205 称 BRI BRIZZI 暂不提供，而 1344-1799-1800-1206 仍按正常业务解答 1 小时到账。","Konflik serius
+Status isi ulang BNI TapCash dan BRI BRIZZI
+1344-1779-1780-1196 menyebut top up BNI TapCash tidak tersedia, tetapi tiga entri lain, termasuk 1344-1807-1808-1210, memberi petunjuk enam langkah, estimasi satu jam, dan pembayaran penuh. 1344-1797-1798-1205 menyatakan BRI BRIZZI tidak tersedia, sedangkan 1344-1799-1800-1206 memberi estimasi satu jam.","☐ 已修改 / Direvisi
+☐ 已复核 / Ditinjau
+
+修订内容 / Perubahan
+
+适用条件 / Syarat",Voucher,Top up BRI BRIZZI belum masuk,Top up BRI BRIZZI belum masuk,,"Hai Kak, maaf atas ketidaknyamanannya, Kak, Proses update saldo BRI BRIZZI bisa memakan waktu hingga 1 jam. Silakan cek saldo secara berkala. Jika setelah 3-5 kali cek saldo belum bertambah, Kakak dapat menghubungi Kami kembali agar dapat Kami proses lebih lanjut."
+CC-04,289-373-530-609,"严重矛盾
+现金贷（Pinjaman）现行日罚息率与封顶上限存在两套冲突标准（0.8%/48% vs 0.6%/36%）
+289-373-530-609 称 2022 年后现金贷日罚息为 0.8%/天、封顶本金 48%；而 872-945-1040-659、872-898-993-364、289-1732-1733-1169 均称日罚息为 0.6%/天、封顶本金 36%、90天后停计（OJK 新规口径）。同时 289-1501-1502-909（Dana Flexi）称罚息 0.5%/天且永不封顶停止，但其问题列表混入了不带产品名的通用问句。","Konflik serius
+Denda harian Pinjaman dan batas kumulatif berbeda
+289-373-530-609 menyebut 0,8% per hari setelah 2022 dengan batas 48% pokok. 872-945-1040-659, 872-898-993-364 dan 289-1732-1733-1169 menyebut 0,6%, batas 36% pokok, dan berhenti setelah 90 hari. 289-1501-1502-909 membahas Dana Flexi dengan tarif 0,5% tanpa batas yang disebutkan, tetapi memuat pertanyaan umum tanpa nama produk.","☐ 已修改 / Direvisi
+☐ 已复核 / Ditinjau
+
+修订内容 / Perubahan
+
+适用条件 / Syarat",Pinjaman,Denda tagihan pinjaman tercetak setelah tahun 2022,Berapa denda tagihan Pinjaman yang harus dibayarkan? (Tagihan tercetak setelah tahun 2022),"Kula informasikan untuk denda tagihan PDL/Pinjaman Tunai akan dikenakan mulai dari hari pertama keterlambatan pembayaran dengan nilai denda 0,8% setiap harinya. Nilai maksimal jumlah denda yang harus dibayarkan oleh Kakak tidak akan melebihi 48% dari nilai pinjaman.",
+CC-04,872-945-1040-659,"严重矛盾
+现金贷（Pinjaman）现行日罚息率与封顶上限存在两套冲突标准（0.8%/48% vs 0.6%/36%）
+289-373-530-609 称 2022 年后现金贷日罚息为 0.8%/天、封顶本金 48%；而 872-945-1040-659、872-898-993-364、289-1732-1733-1169 均称日罚息为 0.6%/天、封顶本金 36%、90天后停计（OJK 新规口径）。同时 289-1501-1502-909（Dana Flexi）称罚息 0.5%/天且永不封顶停止，但其问题列表混入了不带产品名的通用问句。","Konflik serius
+Denda harian Pinjaman dan batas kumulatif berbeda
+289-373-530-609 menyebut 0,8% per hari setelah 2022 dengan batas 48% pokok. 872-945-1040-659, 872-898-993-364 dan 289-1732-1733-1169 menyebut 0,6%, batas 36% pokok, dan berhenti setelah 90 hari. 289-1501-1502-909 membahas Dana Flexi dengan tarif 0,5% tanpa batas yang disebutkan, tetapi memuat pertanyaan umum tanpa nama produk.","☐ 已修改 / Direvisi
+☐ 已复核 / Ditinjau
+
+修订内容 / Perubahan
+
+适用条件 / Syarat",Pinjaman,Denda perhari besar,Kenapa saya dikenakan denda Pinjaman per hari saja sangat besar?,"Kula informasikan bahwa apabila terdapat keterlambatan pembayaran maka Kakak akan dikenakan biaya denda 0,8% per hari dan maksimal  jumlah denda yang harus dibayarkan tidak akan melebihi 48% dari nilai pinjaman. Agar Kakak terhindar dari denda, Kula sarankan Kakak untuk dapat melakukan pembayaran sesuai dengan jumlah dan tanggal jatuh tempo yang tertera pada aplikasi ya.","Kula informasikan bahwa untuk denda tagihan Pinjaman akan dikenakan mulai dari hari pertama keterlambatan pembayaran dengan nilai denda 0,6% setiap harinya. Nilai maksimal jumlah denda yang harus dibayarkan oleh Kakak tidak akan melebihi 36% dari nilai pinjaman dan denda akan berhenti setelah 90 hari keterlambatan pembayaran ya, Kak."
+CC-04,872-898-993-364,"严重矛盾
+现金贷（Pinjaman）现行日罚息率与封顶上限存在两套冲突标准（0.8%/48% vs 0.6%/36%）
+289-373-530-609 称 2022 年后现金贷日罚息为 0.8%/天、封顶本金 48%；而 872-945-1040-659、872-898-993-364、289-1732-1733-1169 均称日罚息为 0.6%/天、封顶本金 36%、90天后停计（OJK 新规口径）。同时 289-1501-1502-909（Dana Flexi）称罚息 0.5%/天且永不封顶停止，但其问题列表混入了不带产品名的通用问句。","Konflik serius
+Denda harian Pinjaman dan batas kumulatif berbeda
+289-373-530-609 menyebut 0,8% per hari setelah 2022 dengan batas 48% pokok. 872-945-1040-659, 872-898-993-364 dan 289-1732-1733-1169 menyebut 0,6%, batas 36% pokok, dan berhenti setelah 90 hari. 289-1501-1502-909 membahas Dana Flexi dengan tarif 0,5% tanpa batas yang disebutkan, tetapi memuat pertanyaan umum tanpa nama produk.","☐ 已修改 / Direvisi
+☐ 已复核 / Ditinjau
+
+修订内容 / Perubahan
+
+适用条件 / Syarat",Pinjaman,Penghapusan denda Pinjaman,Bagaimana cara menghilangkan denda keterlambatan tagihan Pinjaman?,Jika Kakak terlambat melakukan pembayaran tagihan Pinjaman maka akan dikenakan biaya keterlambatan 1% per hari dari total tagihan Kakak. Dan tidak bisa dihapuskan. Kula sarankan agar Kakak melakukan pembayaran tepat waktu untuk meningkatkan penilaian kredit Kakak.,"Jika Kakak terlambat melakukan pembayaran tagihan Pinjaman untuk denda tagihan Pinjaman akan dikenakan mulai hari pertama keterlambatan pembayaran dengan nilai denda 0,6% setiap harinya. Nilai maksimal jumlah denda keterlambatan yang harus dibayarkan oleh Bapak/Ibu tidak akan melebihi 36% dari nilai pinjaman dan denda akan berhenti setelah 90 hari keterlambatan pembayaran ya, Kak. Jadi denda tidak bisa dihapuskan."
+CC-04,289-1732-1733-1169,"严重矛盾
+现金贷（Pinjaman）现行日罚息率与封顶上限存在两套冲突标准（0.8%/48% vs 0.6%/36%）
+289-373-530-609 称 2022 年后现金贷日罚息为 0.8%/天、封顶本金 48%；而 872-945-1040-659、872-898-993-364、289-1732-1733-1169 均称日罚息为 0.6%/天、封顶本金 36%、90天后停计（OJK 新规口径）。同时 289-1501-1502-909（Dana Flexi）称罚息 0.5%/天且永不封顶停止，但其问题列表混入了不带产品名的通用问句。","Konflik serius
+Denda harian Pinjaman dan batas kumulatif berbeda
+289-373-530-609 menyebut 0,8% per hari setelah 2022 dengan batas 48% pokok. 872-945-1040-659, 872-898-993-364 dan 289-1732-1733-1169 menyebut 0,6%, batas 36% pokok, dan berhenti setelah 90 hari. 289-1501-1502-909 membahas Dana Flexi dengan tarif 0,5% tanpa batas yang disebutkan, tetapi memuat pertanyaan umum tanpa nama produk.","☐ 已修改 / Direvisi
+☐ 已复核 / Ditinjau
+
+修订内容 / Perubahan
+
+适用条件 / Syarat",Pinjaman,Perhitungan denda tagihan Pinjaman,Bagaimana perhitungan denda serta hitungannya sejak kapan denda nya muncul?,"Kula informasikan bahwa untuk denda tagihan Pinjaman akan dikenakan mulai dari hari pertama keterlambatan pembayaran dengan nilai denda 0,6% setiap harinya. Nilai maksimal jumlah denda yang harus dibayarkan oleh Kakak tidak akan melebihi 36% dari nilai pinjaman dan denda akan berhenti setelah 90 hari keterlambatan pembayaran ya, Kak.  ",
+CC-04,289-1501-1502-909,"严重矛盾
+现金贷（Pinjaman）现行日罚息率与封顶上限存在两套冲突标准（0.8%/48% vs 0.6%/36%）
+289-373-530-609 称 2022 年后现金贷日罚息为 0.8%/天、封顶本金 48%；而 872-945-1040-659、872-898-993-364、289-1732-1733-1169 均称日罚息为 0.6%/天、封顶本金 36%、90天后停计（OJK 新规口径）。同时 289-1501-1502-909（Dana Flexi）称罚息 0.5%/天且永不封顶停止，但其问题列表混入了不带产品名的通用问句。","Konflik serius
+Denda harian Pinjaman dan batas kumulatif berbeda
+289-373-530-609 menyebut 0,8% per hari setelah 2022 dengan batas 48% pokok. 872-945-1040-659, 872-898-993-364 dan 289-1732-1733-1169 menyebut 0,6%, batas 36% pokok, dan berhenti setelah 90 hari. 289-1501-1502-909 membahas Dana Flexi dengan tarif 0,5% tanpa batas yang disebutkan, tetapi memuat pertanyaan umum tanpa nama produk.","☐ 已修改 / Direvisi
+☐ 已复核 / Ditinjau
+
+修订内容 / Perubahan
+
+适用条件 / Syarat",Pinjaman,Berhentinya denda keterlambatan pembayaran produk Dana Flexi,Kapan denda keterlambatan pembayaran akan berhenti?,Denda tidak berhenti dan akan terus berjalan.,
+CC-05,872-873-968-128,"严重矛盾
+OVO / DANA / Alfamart / BCA 还款可用性与手续费互相打架（推荐用户改用已停用渠道）
+① 289-1770-1771-1188 因 BCA 维护建议用户改去 Alfamart 还款，但 289-1821-1822-1217 却宣布 Alfamart 还款暂停服务（且 Alfamart 手续费在 872-939-1034-641 为 Rp1.000，在 289-360-517-566 为 Rp4.000）；② 872-1826-1827-1219 / 289-1824-1825-1218 称 OVO 暂停不可用，但 872-1858-1859-1235 提供 7 步 OVO 还款教程，872-1721-1163 还推荐用 OVO 替代 BCA；③ 872-873-968-128 列出支持 DANA 还款，而 872-1760-1761-1183 支持列表中无 DANA。","Konflik serius
+Ketersediaan dan biaya OVO, DANA, Alfamart, dan BCA
+289-1770-1771-1188 menyarankan Alfamart saat BCA dipelihara, tetapi 289-1821-1822-1217 menyebut Alfamart dihentikan sementara. Biayanya Rp1.000 pada 872-939-1034-641 dan Rp4.000 pada 289-360-517-566. OVO disebut berhenti pada 872-1826-1827-1219 dan 289-1824-1825-1218, namun masih dijelaskan dalam tujuh langkah pada 872-1858-1859-1235 dan disarankan sebagai alternatif BCA pada 872-1721-1163. DANA muncul pada 872-873-968-128 tetapi absen dari 872-1760-1761-1183.","☐ 已修改 / Direvisi
+☐ 已复核 / Ditinjau
+
+修订内容 / Perubahan
+
+适用条件 / Syarat",Installment/Payment Gateway,Metode pembayaran di Akulaku,Apakah pembayaran bisa dilakukan dengan menggunakan bank xx?,"Akulaku saat ini mendukung metode pembayaran berikut:
+Dompet: Go-Pay, DANA, OVO
+Virtual Account: BCA VA, BNI VA, Mandiri VA, BRI VA, Permata VA, Danamon VA, CIMB VA, Maybank VA
+Toko serba ada: Indomaret, Alfamart
+Pembayaran dengan kartu: BCA OneKlik, BRI Direct Debit, Kartu Kredit
+Catatan: Metode pembayaran yang tersedia sedikit berbeda untuk berbagai jenis pesanan",
+CC-05,872-1760-1761-1183,"严重矛盾
+OVO / DANA / Alfamart / BCA 还款可用性与手续费互相打架（推荐用户改用已停用渠道）
+① 289-1770-1771-1188 因 BCA 维护建议用户改去 Alfamart 还款，但 289-1821-1822-1217 却宣布 Alfamart 还款暂停服务（且 Alfamart 手续费在 872-939-1034-641 为 Rp1.000，在 289-360-517-566 为 Rp4.000）；② 872-1826-1827-1219 / 289-1824-1825-1218 称 OVO 暂停不可用，但 872-1858-1859-1235 提供 7 步 OVO 还款教程，872-1721-1163 还推荐用 OVO 替代 BCA；③ 872-873-968-128 列出支持 DANA 还款，而 872-1760-1761-1183 支持列表中无 DANA。","Konflik serius
+Ketersediaan dan biaya OVO, DANA, Alfamart, dan BCA
+289-1770-1771-1188 menyarankan Alfamart saat BCA dipelihara, tetapi 289-1821-1822-1217 menyebut Alfamart dihentikan sementara. Biayanya Rp1.000 pada 872-939-1034-641 dan Rp4.000 pada 289-360-517-566. OVO disebut berhenti pada 872-1826-1827-1219 dan 289-1824-1825-1218, namun masih dijelaskan dalam tujuh langkah pada 872-1858-1859-1235 dan disarankan sebagai alternatif BCA pada 872-1721-1163. DANA muncul pada 872-873-968-128 tetapi absen dari 872-1760-1761-1183.","☐ 已修改 / Direvisi
+☐ 已复核 / Ditinjau
+
+修订内容 / Perubahan
+
+适用条件 / Syarat",Installment/Payment Gateway,Tidak bisa bayar lewat Bank Jago,Kenapa tidak bisa bayar tagihan lewat Bank Jago?,"Sebelumnya, mohon maaf atas ketidaknyamanannya ya, Kak. Kula bantu informasikan saat ini Akulaku hanya mendukung pembayaran berikut:
+Dompet digital: Go-Pay, Ovo
+Virtual account: BCA VA, BNI VA, Mandiri VA, BRI VA, Permata VA, Danamon VA, CIMB VA, Maybank VA, BNC VA, BNC Pay
+Minimarket: Indomaret, Alfamart.",
+CC-05,872-1826-1827-1219,"严重矛盾
+OVO / DANA / Alfamart / BCA 还款可用性与手续费互相打架（推荐用户改用已停用渠道）
+① 289-1770-1771-1188 因 BCA 维护建议用户改去 Alfamart 还款，但 289-1821-1822-1217 却宣布 Alfamart 还款暂停服务（且 Alfamart 手续费在 872-939-1034-641 为 Rp1.000，在 289-360-517-566 为 Rp4.000）；② 872-1826-1827-1219 / 289-1824-1825-1218 称 OVO 暂停不可用，但 872-1858-1859-1235 提供 7 步 OVO 还款教程，872-1721-1163 还推荐用 OVO 替代 BCA；③ 872-873-968-128 列出支持 DANA 还款，而 872-1760-1761-1183 支持列表中无 DANA。","Konflik serius
+Ketersediaan dan biaya OVO, DANA, Alfamart, dan BCA
+289-1770-1771-1188 menyarankan Alfamart saat BCA dipelihara, tetapi 289-1821-1822-1217 menyebut Alfamart dihentikan sementara. Biayanya Rp1.000 pada 872-939-1034-641 dan Rp4.000 pada 289-360-517-566. OVO disebut berhenti pada 872-1826-1827-1219 dan 289-1824-1825-1218, namun masih dijelaskan dalam tujuh langkah pada 872-1858-1859-1235 dan disarankan sebagai alternatif BCA pada 872-1721-1163. DANA muncul pada 872-873-968-128 tetapi absen dari 872-1760-1761-1183.","☐ 已修改 / Direvisi
+☐ 已复核 / Ditinjau
+
+修订内容 / Perubahan
+
+适用条件 / Syarat",Installment/Payment Gateway,Tidak bisa bayar tagihan Akulaku Paylater via OVO,Kenapa pembayaran tagihan Akulaku Paylater OVO tidak ada?,,"Halo Kak, mohon maaf atas ketidaknyamanannya.
+Saat ini metode pembayaran melalui OVO sedang tidak tersedia untuk sementara waktu.
+
+Agar proses pembayaran tagihan tidak terhambat, Kakak dapat menggunakan metode pembayaran lain yang saat ini tersedia di aplikasi. Silakan buka aplikasi dan pilih metode pembayaran yang aktif untuk melanjutkan prosesnya ya, Kak "
+CC-05,289-1824-1825-1218,"严重矛盾
+OVO / DANA / Alfamart / BCA 还款可用性与手续费互相打架（推荐用户改用已停用渠道）
+① 289-1770-1771-1188 因 BCA 维护建议用户改去 Alfamart 还款，但 289-1821-1822-1217 却宣布 Alfamart 还款暂停服务（且 Alfamart 手续费在 872-939-1034-641 为 Rp1.000，在 289-360-517-566 为 Rp4.000）；② 872-1826-1827-1219 / 289-1824-1825-1218 称 OVO 暂停不可用，但 872-1858-1859-1235 提供 7 步 OVO 还款教程，872-1721-1163 还推荐用 OVO 替代 BCA；③ 872-873-968-128 列出支持 DANA 还款，而 872-1760-1761-1183 支持列表中无 DANA。","Konflik serius
+Ketersediaan dan biaya OVO, DANA, Alfamart, dan BCA
+289-1770-1771-1188 menyarankan Alfamart saat BCA dipelihara, tetapi 289-1821-1822-1217 menyebut Alfamart dihentikan sementara. Biayanya Rp1.000 pada 872-939-1034-641 dan Rp4.000 pada 289-360-517-566. OVO disebut berhenti pada 872-1826-1827-1219 dan 289-1824-1825-1218, namun masih dijelaskan dalam tujuh langkah pada 872-1858-1859-1235 dan disarankan sebagai alternatif BCA pada 872-1721-1163. DANA muncul pada 872-873-968-128 tetapi absen dari 872-1760-1761-1183.","☐ 已修改 / Direvisi
+☐ 已复核 / Ditinjau
+
+修订内容 / Perubahan
+
+适用条件 / Syarat",Pinjaman,Tidak bisa bayar tagihan Pinjaman via OVO,Kenapa pembayaran tagihan pinjaman OVO tidak ada?,,"Halo Kak, mohon maaf atas ketidaknyamanannya.
+Saat ini metode pembayaran melalui OVO sedang tidak tersedia untuk sementara waktu.
+
+Agar proses pembayaran tagihan tidak terhambat, Kakak dapat menggunakan metode pembayaran lain yang saat ini tersedia di aplikasi. Silakan buka aplikasi dan pilih metode pembayaran yang aktif untuk melanjutkan prosesnya ya, Kak "
+CC-05,872-1858-1859-1235,"严重矛盾
+OVO / DANA / Alfamart / BCA 还款可用性与手续费互相打架（推荐用户改用已停用渠道）
+① 289-1770-1771-1188 因 BCA 维护建议用户改去 Alfamart 还款，但 289-1821-1822-1217 却宣布 Alfamart 还款暂停服务（且 Alfamart 手续费在 872-939-1034-641 为 Rp1.000，在 289-360-517-566 为 Rp4.000）；② 872-1826-1827-1219 / 289-1824-1825-1218 称 OVO 暂停不可用，但 872-1858-1859-1235 提供 7 步 OVO 还款教程，872-1721-1163 还推荐用 OVO 替代 BCA；③ 872-873-968-128 列出支持 DANA 还款，而 872-1760-1761-1183 支持列表中无 DANA。","Konflik serius
+Ketersediaan dan biaya OVO, DANA, Alfamart, dan BCA
+289-1770-1771-1188 menyarankan Alfamart saat BCA dipelihara, tetapi 289-1821-1822-1217 menyebut Alfamart dihentikan sementara. Biayanya Rp1.000 pada 872-939-1034-641 dan Rp4.000 pada 289-360-517-566. OVO disebut berhenti pada 872-1826-1827-1219 dan 289-1824-1825-1218, namun masih dijelaskan dalam tujuh langkah pada 872-1858-1859-1235 dan disarankan sebagai alternatif BCA pada 872-1721-1163. DANA muncul pada 872-873-968-128 tetapi absen dari 872-1760-1761-1183.","☐ 已修改 / Direvisi
+☐ 已复核 / Ditinjau
+
+修订内容 / Perubahan
+
+适用条件 / Syarat",Installment/Payment Gateway,Bayar tagihan Paylater Via OVO,Bagaimana Cara bayar tagihan Akulaku Paylater menggunakan metode pembayaran OVO?,"Kula bantu informasikan ya, Kak. Berikut adalah langkah-langkah untuk melakukan pembayaran tagihan menggunakan metode OVO
+
+1. Buka aplikasi Akulaku dan masuk ke halaman PayLater.
+2. Pilih menu ""Tagihanku"", lalu klik ""Bayar Sekarang"" pada tagihan yang ingin dibayar.
+3. Kakak akan diarahkan ke halaman Pembayaran, lalu akan terlihat jumlah tagihan yang harus dibayar. Setelah itu, klik 'Bayar Sekarang' untuk melanjutkan.
+4. Pilih metode pembayaran OVO, lalu klik ""Konfirmasi"".
+5. Masukkan nomor HP yang terdaftar pada akun OVO Kakak, kemudian klik ""Lanjutkan"".
+6. Pada perangkat Kakak akan muncul notifikasi Konfirmasi Pembayaran di OVO, kemudian Kakak dapat membuka aplikasi OVO
+7. Lanjutkan pembayaran, pastikan saldo di akun OVO Kakak mencukupi sebelum melanjutkan pembayaran.
+
+
+Catatan:
+Pembayaran menggunakan dompet digital seperti OVO tidak disarankan melalui Virtual Account (VA). Harap gunakan metode pembayaran langsung dari pilihan yang tersedia.",
+CC-05,289-1770-1771-1188,"严重矛盾
+OVO / DANA / Alfamart / BCA 还款可用性与手续费互相打架（推荐用户改用已停用渠道）
+① 289-1770-1771-1188 因 BCA 维护建议用户改去 Alfamart 还款，但 289-1821-1822-1217 却宣布 Alfamart 还款暂停服务（且 Alfamart 手续费在 872-939-1034-641 为 Rp1.000，在 289-360-517-566 为 Rp4.000）；② 872-1826-1827-1219 / 289-1824-1825-1218 称 OVO 暂停不可用，但 872-1858-1859-1235 提供 7 步 OVO 还款教程，872-1721-1163 还推荐用 OVO 替代 BCA；③ 872-873-968-128 列出支持 DANA 还款，而 872-1760-1761-1183 支持列表中无 DANA。","Konflik serius
+Ketersediaan dan biaya OVO, DANA, Alfamart, dan BCA
+289-1770-1771-1188 menyarankan Alfamart saat BCA dipelihara, tetapi 289-1821-1822-1217 menyebut Alfamart dihentikan sementara. Biayanya Rp1.000 pada 872-939-1034-641 dan Rp4.000 pada 289-360-517-566. OVO disebut berhenti pada 872-1826-1827-1219 dan 289-1824-1825-1218, namun masih dijelaskan dalam tujuh langkah pada 872-1858-1859-1235 dan disarankan sebagai alternatif BCA pada 872-1721-1163. DANA muncul pada 872-873-968-128 tetapi absen dari 872-1760-1761-1183.","☐ 已修改 / Direvisi
+☐ 已复核 / Ditinjau
+
+修订内容 / Perubahan
+
+适用条件 / Syarat",Pinjaman,Tidak bisa bayar tagihan pinjaman lewat BCA,Kenapa tidak bisa bayar tagihan Pinjaman lewat BCA,"Mohon maaf ya Kak atas kendala yang Kakak alami. Kula informasikan saat ini pembayaran Pinjaman melalui Bank BCA sedang ada penyempurnaan sistem sampai batas waktu yang tidak dapat ditentukan. Oleh karena itu, Kula sarankan Kakak untuk mencoba menggunakan metode pembayaran yang lainnya seperti melalui Indomaret atau Alfamart.","Sebelumnya, mohon maaf atas ketidaknyamanannya ya, Kak.
+Kula bantu informasikan, saat ini pembayaran melalui BCA Virtual Account saat ini sedang tidak dapat digunakan. Kula sarankan Kakak bisa mencoba kembali secara berkala, atau menggunakan metode pembayaran lain seperti transfer Bank selain BCA, Indomaret, atau Alfamart.
+
+Jika Kakak tidak memiliki rekening bank lain, pembayaran juga bisa dilakukan menggunakan rekening milik orang tua, saudara, atau rekan, ya Kak.
+
+Semoga kendala Kakak bisa segera terselesaikan dengan baik. Terima kasih atas pengertiannya 🙏"
+CC-05,289-1821-1822-1217,"严重矛盾
+OVO / DANA / Alfamart / BCA 还款可用性与手续费互相打架（推荐用户改用已停用渠道）
+① 289-1770-1771-1188 因 BCA 维护建议用户改去 Alfamart 还款，但 289-1821-1822-1217 却宣布 Alfamart 还款暂停服务（且 Alfamart 手续费在 872-939-1034-641 为 Rp1.000，在 289-360-517-566 为 Rp4.000）；② 872-1826-1827-1219 / 289-1824-1825-1218 称 OVO 暂停不可用，但 872-1858-1859-1235 提供 7 步 OVO 还款教程，872-1721-1163 还推荐用 OVO 替代 BCA；③ 872-873-968-128 列出支持 DANA 还款，而 872-1760-1761-1183 支持列表中无 DANA。","Konflik serius
+Ketersediaan dan biaya OVO, DANA, Alfamart, dan BCA
+289-1770-1771-1188 menyarankan Alfamart saat BCA dipelihara, tetapi 289-1821-1822-1217 menyebut Alfamart dihentikan sementara. Biayanya Rp1.000 pada 872-939-1034-641 dan Rp4.000 pada 289-360-517-566. OVO disebut berhenti pada 872-1826-1827-1219 dan 289-1824-1825-1218, namun masih dijelaskan dalam tujuh langkah pada 872-1858-1859-1235 dan disarankan sebagai alternatif BCA pada 872-1721-1163. DANA muncul pada 872-873-968-128 tetapi absen dari 872-1760-1761-1183.","☐ 已修改 / Direvisi
+☐ 已复核 / Ditinjau
+
+修订内容 / Perubahan
+
+适用条件 / Syarat",Pinjaman,Tidak bisa bayar tagihan via Alfamart,Kenapa tidak bisa bayar Pinjaman lewat Alfamart?,,"Halo Kak, mohon maaf atas ketidaknyamanannya.
+Saat ini metode pembayaran melalui Alfamart sedang tidak tersedia untuk sementara waktu.
+
+Agar proses pembayaran tagihan tidak terhambat, Kakak dapat menggunakan metode pembayaran lain yang saat ini tersedia di aplikasi. Silakan buka aplikasi dan pilih metode pembayaran yang aktif untuk melanjutkan prosesnya ya, Kak "
+CC-05,872-939-1034-641,"严重矛盾
+OVO / DANA / Alfamart / BCA 还款可用性与手续费互相打架（推荐用户改用已停用渠道）
+① 289-1770-1771-1188 因 BCA 维护建议用户改去 Alfamart 还款，但 289-1821-1822-1217 却宣布 Alfamart 还款暂停服务（且 Alfamart 手续费在 872-939-1034-641 为 Rp1.000，在 289-360-517-566 为 Rp4.000）；② 872-1826-1827-1219 / 289-1824-1825-1218 称 OVO 暂停不可用，但 872-1858-1859-1235 提供 7 步 OVO 还款教程，872-1721-1163 还推荐用 OVO 替代 BCA；③ 872-873-968-128 列出支持 DANA 还款，而 872-1760-1761-1183 支持列表中无 DANA。","Konflik serius
+Ketersediaan dan biaya OVO, DANA, Alfamart, dan BCA
+289-1770-1771-1188 menyarankan Alfamart saat BCA dipelihara, tetapi 289-1821-1822-1217 menyebut Alfamart dihentikan sementara. Biayanya Rp1.000 pada 872-939-1034-641 dan Rp4.000 pada 289-360-517-566. OVO disebut berhenti pada 872-1826-1827-1219 dan 289-1824-1825-1218, namun masih dijelaskan dalam tujuh langkah pada 872-1858-1859-1235 dan disarankan sebagai alternatif BCA pada 872-1721-1163. DANA muncul pada 872-873-968-128 tetapi absen dari 872-1760-1761-1183.","☐ 已修改 / Direvisi
+☐ 已复核 / Ditinjau
+
+修订内容 / Perubahan
+
+适用条件 / Syarat",Installment/Payment Gateway,Bayar tagihan via Alfamart,Bagaimana cara pembayaran tagihan melalui Alfamart,"Baik, Kak. Berikut Kula informasikan cara melakukan pembayaran tagihan melalui Alfamart:
+1. Masuk ke halaman ""PayLater"".
+2. Pilih ""Tagihanku"" untuk melakukan pembayaran tagihan.
+3. Pilih ""Bayar Sekarang"".
+4. Kakak akan masuk ke halaman Pembayaran dan akan melihat jumlah tagihan yang harus dibayar. Pada halaman Pembayaran, klik ""Bayar Sekarang"".
+5. Selanjutnya, Kakak dapat memilih Alfamart sebagai salah satu metode pembayaran.
+6. Setelah memilih metode pembayaran melalui Alfamart, Kakak akan mendapatkan kode pembayaran.
+7. Silahkan Kakak pergi ke Alfamart terdekat untuk menginformasikan kepada kasir kode pembayaran tagihan Akulaku yang ingin dibayarkan. 
+
+Kula informasikan untuk kode VA hanya berlaku 24 jam, sehingga mohon untuk segera melakukan pembayaran. Selain itu, untuk pembayaran melalui Alfamart dikenakan biaya admin sejumlah Rp1.000","Berikut cara melakukan pembayaran tagihan melalui Alfamart:
+1. Masuk ke halaman ""PayLater"".
+2. Pilih ""Tagihanku"" untuk melakukan pembayaran tagihan.
+3. Pilih ""Bayar Sekarang"".
+4. Jumlah tagihan akan muncul pada halaman Pembayaran, lalu klik ""Bayar Sekarang"".
+5. Selanjutnya, Kakak dapat memilih Alfamart sebagai metode pembayaran.
+6. Kode VA akan terbuat untuk pembayaran alfamart. 
+7. Silakan pergi ke Alfamart terdekat untuk menginformasikan kepada kasir kode pembayaran tagihan Akulaku yang ingin dibayarkan. 
+
+Kode VA hanya berlaku 24 jam, dimohon untuk segera melakukan pembayaran. Selain itu, pembayaran melalui Alfamart dikenakan biaya admin Rp1.000"
+CC-05,289-360-517-566,"严重矛盾
+OVO / DANA / Alfamart / BCA 还款可用性与手续费互相打架（推荐用户改用已停用渠道）
+① 289-1770-1771-1188 因 BCA 维护建议用户改去 Alfamart 还款，但 289-1821-1822-1217 却宣布 Alfamart 还款暂停服务（且 Alfamart 手续费在 872-939-1034-641 为 Rp1.000，在 289-360-517-566 为 Rp4.000）；② 872-1826-1827-1219 / 289-1824-1825-1218 称 OVO 暂停不可用，但 872-1858-1859-1235 提供 7 步 OVO 还款教程，872-1721-1163 还推荐用 OVO 替代 BCA；③ 872-873-968-128 列出支持 DANA 还款，而 872-1760-1761-1183 支持列表中无 DANA。","Konflik serius
+Ketersediaan dan biaya OVO, DANA, Alfamart, dan BCA
+289-1770-1771-1188 menyarankan Alfamart saat BCA dipelihara, tetapi 289-1821-1822-1217 menyebut Alfamart dihentikan sementara. Biayanya Rp1.000 pada 872-939-1034-641 dan Rp4.000 pada 289-360-517-566. OVO disebut berhenti pada 872-1826-1827-1219 dan 289-1824-1825-1218, namun masih dijelaskan dalam tujuh langkah pada 872-1858-1859-1235 dan disarankan sebagai alternatif BCA pada 872-1721-1163. DANA muncul pada 872-873-968-128 tetapi absen dari 872-1760-1761-1183.","☐ 已修改 / Direvisi
+☐ 已复核 / Ditinjau
+
+修订内容 / Perubahan
+
+适用条件 / Syarat",Pinjaman,Biaya admin pembayaran Pinjaman,"Ketika saya lakukan pembayaran tagihan Pinjaman, apakah terdapat biaya admin yang harus saya bayar?","Berdasarkan kebijakan dari masing-masing bank & platform pembayaran, setiap pembayaran tagihan akan terkena biaya admin dengan keterangan:
+- Pembayaran melalui bank BNC: Rp0,-
+- Pembayaran melalui kode VA bank (selain BNC): Rp1.000,-
+- Pembayaran melalui Alfamart: Rp4.000,-
+- Pembayaran melalui Indomaret: Rp1.500,-",
+CC-06,1662-1663-1664-996,"严重矛盾
+亲生母亲姓名（Nama Ibu Kandung）能否修改完全相反，且前置条件构成死循环
+1662-1663-1664-996 明确规定“紧急联系人、亲生母亲姓名和家庭住址不可修改（tidak dapat diubah）”；而 1662-1756-1757-1181 却规定“只要账号已通过审核认证，即可联系客服协助修改母亲姓名”（且该条 Q10 问“母亲名字填错是否影响审核通过”，答“审核通过即可帮改”构成悖论）。","Konflik serius
+Ketentuan perubahan nama ibu kandung
+1662-1663-1664-996 menyatakan kontak darurat, nama ibu kandung, dan alamat rumah tidak bisa diubah. 1662-1756-1757-1181 menawarkan bantuan setelah akun lolos verifikasi. Q10 justru menanyakan kemungkinan gagal verifikasi karena nama salah.","☐ 已修改 / Direvisi
+☐ 已复核 / Ditinjau
+
+修订内容 / Perubahan
+
+适用条件 / Syarat",Akun,Perubahan data diri,Ingin merubah data diri sesuai dengan data yang sekarang,"Mohon maaf atas ketidaknyamannya. Terkait dengan perubahan data diri, Kula informasikan bahwa untuk perubahan data seperti perubahan data nomor KTP, tanggal lahir, pekerjaan, jenis kelamin, alamat pekerjaan, nomor kontak darurat, nama Ibu kandung dan alamat rumah, tidak dapat diubah. Khusus untuk perubahan nomor telepon Kakak dapat melakukan perubahan secara mandiri pada aplikasi Akulaku dan mengikuti langkah yang sudah ada pada aplikasi Akulaku.
+
+Untuk data diri yang dapat diubah adalah nama pada akun yang disesuaikan dengan nama di KTP. Untuk update data diri, silakan  menghubungi layanan pengaduan Akulaku melalui fitur Livechat di aplikasi atau hotline Akulaku di nomor 1500920. Tim CS kami akan membantu untuk mengatasi kendala yang Anda alami.","Mohon maaf atas ketidaknyamannya. Terkait dengan perubahan data diri, Kula informasikan bahwa untuk perubahan data seperti perubahan data nomor KTP, tanggal lahir, pekerjaan, jenis kelamin, alamat pekerjaan, nomor kontak darurat, nama Ibu kandung dan alamat rumah, tidak dapat diubah. Khusus untuk perubahan nomor telepon Kakak dapat melakukan perubahan secara mandiri pada aplikasi Akulaku dan mengikuti langkah yang sudah ada pada aplikasi Akulaku.
+
+Untuk data diri yang dapat diubah adalah nama pada akun yang disesuaikan dengan nama di KTP. Untuk update data diri, silakan  menghubungi layanan pengaduan Akulaku melalui fitur Livechat di aplikasi atau hotline Akulaku di nomor 1500920. Tim CS kami akan membantu untuk mengatasi kendala yang Kakak alami."
+CC-06,1662-1756-1757-1181,"严重矛盾
+亲生母亲姓名（Nama Ibu Kandung）能否修改完全相反，且前置条件构成死循环
+1662-1663-1664-996 明确规定“紧急联系人、亲生母亲姓名和家庭住址不可修改（tidak dapat diubah）”；而 1662-1756-1757-1181 却规定“只要账号已通过审核认证，即可联系客服协助修改母亲姓名”（且该条 Q10 问“母亲名字填错是否影响审核通过”，答“审核通过即可帮改”构成悖论）。","Konflik serius
+Ketentuan perubahan nama ibu kandung
+1662-1663-1664-996 menyatakan kontak darurat, nama ibu kandung, dan alamat rumah tidak bisa diubah. 1662-1756-1757-1181 menawarkan bantuan setelah akun lolos verifikasi. Q10 justru menanyakan kemungkinan gagal verifikasi karena nama salah.","☐ 已修改 / Direvisi
+☐ 已复核 / Ditinjau
+
+修订内容 / Perubahan
+
+适用条件 / Syarat",Akun,Cara perubahan nama Ibu kandung,Bagaimana cara melakukan perubahan nama Ibu Kandung?,"Mohon maaf atas ketidaknyamanannya ya, Kak. Kula bantu informasikan untuk perubahan nama Ibu kandung dapat dipastikan untuk status akun pada aplikasi Akulaku lolos verifikasi. Jika status lolos, akan dibantu lakukan perubahan. Kula sarankan Kakak dapat menghubungi Kami melalui Live Chat/Hotline di 1500920 agar dapat ditindaklanjuti ke tim terkait. ","Mohon maaf atas ketidaknyamanannya ya, Kak. Kula bantu informasikan untuk perubahan nama Ibu kandung dapat dipastikan untuk status akun pada aplikasi Akulaku lolos verifikasi. Jika status lolos, akan dibantu lakukan perubahan. Silakan balas chat ini dengan ketik ""Hubungi CS Livechat"" untuk terhubung ke Customer Service atau hubungi Hotline 1500920."
+CC-07,289-321-478-482,"严重矛盾
+能否购买价格超过可用信用额度（Limit）的商品口径完全相反
+289-321-478-482 明确回答可以购买（系统会自动提高首付 DP 差额，并举例 200 万额度可买 300 万商品）；而 289-393-550-639 与 289-344-501-525 则明确回答不可以（只能购买价格不超过可用额度的商品）。","Konflik serius
+Pembelian dengan nilai di atas sisa limit
+289-321-478-482 memperbolehkan dengan penyesuaian uang muka, misalnya limit Rp2 juta untuk barang Rp3 juta. 289-393-550-639 dan 289-344-501-525 membatasi pembelian pada harga di bawah atau setara limit tersedia.","☐ 已修改 / Direvisi
+☐ 已复核 / Ditinjau
+
+修订内容 / Perubahan
+
+适用条件 / Syarat",Pengajuan limit/kredit poin,Belanja produk dengan harga melebihi limit kredit,Apakah saya bisa belanja dengan harga melebihi limit kredit?,"Kakak dapat berbelanja produk dengan harga yang melebihi limit, namun tetap bergantung kepada ketentuan yang telah ditetapkan oleh toko ataupun sistem Akulaku
+
+Jika Kakak bisa berbelanja produk dengan harga yang melebihi limit, maka perhitungannya adalah jika limit kredit Kakak Rp2.000.000, Kakak bisa membeli produk dengan harga sebesar Rp3.000.000 atau lebih besar dan sistem akan merubah penghitungan DP secara otomatis, yang mana terdapat kemungkinan jumlah DP bisa lebih besar dari cicilan yang nantinya akan dibayarkan.",
+CC-07,289-393-550-639,"严重矛盾
+能否购买价格超过可用信用额度（Limit）的商品口径完全相反
+289-321-478-482 明确回答可以购买（系统会自动提高首付 DP 差额，并举例 200 万额度可买 300 万商品）；而 289-393-550-639 与 289-344-501-525 则明确回答不可以（只能购买价格不超过可用额度的商品）。","Konflik serius
+Pembelian dengan nilai di atas sisa limit
+289-321-478-482 memperbolehkan dengan penyesuaian uang muka, misalnya limit Rp2 juta untuk barang Rp3 juta. 289-393-550-639 dan 289-344-501-525 membatasi pembelian pada harga di bawah atau setara limit tersedia.","☐ 已修改 / Direvisi
+☐ 已复核 / Ditinjau
+
+修订内容 / Perubahan
+
+适用条件 / Syarat",Pengajuan limit/kredit poin,Kendala cicilan dengan harga yang lebih besar dari limit,Kendala cicilan dengan harga yang lebih besar dari limit,"Terkait dengan kendala yang saat ini Kakak hadapi, hal tersebut terjadi karena Kakak membeli produk yang nilainya melebihi limit Akulaku Paylater yang Kakak miliki. Maka dari itu, Kula sarankan Kakak untuk membeli produk sesuai dengan nominal limit yang Kakak miliki.",
+CC-07,289-344-501-525,"严重矛盾
+能否购买价格超过可用信用额度（Limit）的商品口径完全相反
+289-321-478-482 明确回答可以购买（系统会自动提高首付 DP 差额，并举例 200 万额度可买 300 万商品）；而 289-393-550-639 与 289-344-501-525 则明确回答不可以（只能购买价格不超过可用额度的商品）。","Konflik serius
+Pembelian dengan nilai di atas sisa limit
+289-321-478-482 memperbolehkan dengan penyesuaian uang muka, misalnya limit Rp2 juta untuk barang Rp3 juta. 289-393-550-639 dan 289-344-501-525 membatasi pembelian pada harga di bawah atau setara limit tersedia.","☐ 已修改 / Direvisi
+☐ 已复核 / Ditinjau
+
+修订内容 / Perubahan
+
+适用条件 / Syarat",Pengajuan limit/kredit poin,Cara menggunakan limit untuk pesanan,Bagaimana cara menggunakan limit untuk membayar pesanan?,"Jika Kakak belum memiliki limit kredit, harap ajukan terlebih dahulu:
+Kakak dapat mengklik icon ""Credit"" yang berada di bagian bawah pada aplikasi untuk masuk ke halaman pengajuan. Cukup isi informasi pribadi, kontak darurat, dan informasi pekerjaan sesuai dengan petunjuk serta selesaikan verifikasi identitas dan rekaman suara, Anda bisa mendapatkan limit kredit hingga 25 JUTA！
+ 
+Jika Kakak sudah memiliki limit, bisa digunakan pada saat bayar:
+Setelah memesan, klik ""Cicilan"", maka Kakak dapat memilih jumlah tenor cicila sesuai kebutuhan Anda, harap dipastikan jumlah pembelian Anda lebih kecil dari pada limit tersedia ya.","Jika Kakak belum memiliki limit kredit, harap ajukan terlebih dahulu:
+Kakak dapat mengklik icon ""Credit"" yang berada di bagian bawah pada aplikasi untuk masuk ke halaman pengajuan. Cukup isi informasi pribadi, kontak darurat, dan informasi pekerjaan sesuai dengan petunjuk serta selesaikan verifikasi identitas dan rekaman suara, Kakak bisa mendapatkan limit kredit hingga 25 JUTA！
+ 
+Jika Kakak sudah memiliki limit, bisa digunakan pada saat bayar:
+Setelah memesan, klik ""Cicilan"", maka Kakak dapat memilih jumlah tenor cicila sesuai kebutuhan Kakak, harap dipastikan jumlah pembelian Kakak lebih kecil dari pada limit tersedia ya."
+CC-08,74-172-279-825,"高优冲突
+Shopee 平台是否支持使用 Akulaku PayLater 前后矛盾
+74-172-279-825 与 872-959-1054-835 仍宣传可在 Shopee 使用 Akulaku PayLater 并指导在 Shopee 结算页开通；而 74-1513-1514-915 与 74-1539-1540-928 明确告知目前 Shopee 上的 Akulaku PayLater 已被限制停用。","Konflik prioritas tinggi
+Ketersediaan Akulaku PayLater di Shopee
+74-172-279-825 dan 872-959-1054-835 memandu aktivasi dari halaman checkout. 74-1513-1514-915 dan 74-1539-1540-928 menyebut layanan dibatasi atau dinonaktifkan.","☐ 已修改 / Direvisi
+☐ 已复核 / Ditinjau
+
+修订内容 / Perubahan
+
+适用条件 / Syarat",Akulaku Paylater,Cara pengajuan Akulaku PayLater,Bagaimana cara mengajukan Akulaku PayLater?,"1. Download aplikasi Akulaku, buka aplikasi dan klik ""Masuk/ Daftar"" pada halaman ""Akun"", lalu klik ""Daftar Akun"" untuk ajukan pendaftaran.
+2. Atau pada saat di halaman pembayaran pada platform lain seperti Shopee, Bukalapak dll, pilih metode pembayaran ""Akulaku PayLater"". Setelah melakukan konfirmasi pembayaran, Anda akan akan masuk ke halaman login Akulaku PayLater. Silakan ajukan pendaftaran dengan klik ""Daftar"".","Kula bantu informasikan berikut langkah-langkah melakukan untuk mengajukan Akulaku PayLater. 
+
+1. Silakan Unduh aplikasi Akulaku melalui Playstore (Untuk pengguna Android) atau Apps Store (Untuk Pengguna Apple).Pilih ""Login/Daftar"" pada halaman ""Akun"" untuk mengajukan pendaftaran. 
+2. Atau dapat melalui platform lain seperti Shopee, Bukalapak dll. Kakak dapat memilih metode pembayaran ""Akulaku"". 
+Setelah melakukan konfirmasi pembayaran, Kakak akan akan masuk ke halaman login Akulaku PayLater. Silakan ajukan pendaftaran dengan klik ""Daftar"""
+CC-08,872-959-1054-835,"高优冲突
+Shopee 平台是否支持使用 Akulaku PayLater 前后矛盾
+74-172-279-825 与 872-959-1054-835 仍宣传可在 Shopee 使用 Akulaku PayLater 并指导在 Shopee 结算页开通；而 74-1513-1514-915 与 74-1539-1540-928 明确告知目前 Shopee 上的 Akulaku PayLater 已被限制停用。","Konflik prioritas tinggi
+Ketersediaan Akulaku PayLater di Shopee
+74-172-279-825 dan 872-959-1054-835 memandu aktivasi dari halaman checkout. 74-1513-1514-915 dan 74-1539-1540-928 menyebut layanan dibatasi atau dinonaktifkan.","☐ 已修改 / Direvisi
+☐ 已复核 / Ditinjau
+
+修订内容 / Perubahan
+
+适用条件 / Syarat",Akulaku Paylater,Pengertian Akulaku PayLater,Apa itu Akulaku PayLater?,"Akulaku PayLater adalah metode pembayaran yang dapat digunakan untuk belanja dengan limit kredit sampai 15 JUTA dan dapat dicicil hingga 12 bulan.
+ Setelah Anda mendapatkan limit di Akulaku PayLater, Anda dapat menggunakan limit tsb di platform e-commerce lainnya dan nikmati pengalaman belanja ""belanja dulu, bayar nanti"". Akulaku PayLater dapat digunakan di: Shopee, Bukalapak, BliBli, JD.ID dan lainnya.","Akulaku PayLater adalah metode pembayaran yang dapat digunakan untuk belanja dengan limit kredit sampai 25 juta dan dapat dicicil hingga 12 bulan.
+Setelah Kakak mendapatkan limit di Akulaku PayLater, Kakak dapat menggunakan limit tersebut di platform e-commerce selain Akulaku, seperti Shopee, Bukalapak, Blibli, Tiket.com, dan platform lainnya.
+
+Nikmati pengalaman ""belanja dulu, bayar nanti"" dengan Akulaku Paylater!"
+CC-08,74-1513-1514-915,"高优冲突
+Shopee 平台是否支持使用 Akulaku PayLater 前后矛盾
+74-172-279-825 与 872-959-1054-835 仍宣传可在 Shopee 使用 Akulaku PayLater 并指导在 Shopee 结算页开通；而 74-1513-1514-915 与 74-1539-1540-928 明确告知目前 Shopee 上的 Akulaku PayLater 已被限制停用。","Konflik prioritas tinggi
+Ketersediaan Akulaku PayLater di Shopee
+74-172-279-825 dan 872-959-1054-835 memandu aktivasi dari halaman checkout. 74-1513-1514-915 dan 74-1539-1540-928 menyebut layanan dibatasi atau dinonaktifkan.","☐ 已修改 / Direvisi
+☐ 已复核 / Ditinjau
+
+修订内容 / Perubahan
+
+适用条件 / Syarat",Akulaku Paylater,Cara belanja di Shopee pakai Akulaku,Bagaimana cara belanja di shopee menggunakan akulaku paylater?,"Kula bantu informasikan terkait dengan pertanyaan Kakak, untuk saat ini penggunaan metode pembayaran dengan menggunakan Akulaku PayLater di Shopee dibatasi. Oleh karena itu, Kula sarankan Kakak untuk berbelanja dengan metode pembayaran dengan menggunakan Akulaku PayLater di platform atau merchant online lain ya, Kak. ",
+CC-08,74-1539-1540-928,"高优冲突
+Shopee 平台是否支持使用 Akulaku PayLater 前后矛盾
+74-172-279-825 与 872-959-1054-835 仍宣传可在 Shopee 使用 Akulaku PayLater 并指导在 Shopee 结算页开通；而 74-1513-1514-915 与 74-1539-1540-928 明确告知目前 Shopee 上的 Akulaku PayLater 已被限制停用。","Konflik prioritas tinggi
+Ketersediaan Akulaku PayLater di Shopee
+74-172-279-825 dan 872-959-1054-835 memandu aktivasi dari halaman checkout. 74-1513-1514-915 dan 74-1539-1540-928 menyebut layanan dibatasi atau dinonaktifkan.","☐ 已修改 / Direvisi
+☐ 已复核 / Ditinjau
+
+修订内容 / Perubahan
+
+适用条件 / Syarat",Akulaku Paylater,Kendala metode bayar Akulaku di Shopee,Kenapa di aplikasi Shopee tidak ada metode pembayaran Akulaku?,"Sebelumnya, mohon maaf atas ketidaknyamanannya ya, Kak. Kula bantu informasikan untuk saat ini penggunaan metode pembayaran dengan menggunakan Akulaku PayLater di Shopee dibatasi. Oleh karena itu, Kula sarankan Kakak untuk berbelanja dengan metode pembayaran dengan menggunakan Akulaku PayLater di platform atau merchant online lain ya, Kak. ",
+CC-09,74-153-260-783,"高优冲突
+线下 Barcode 付款码“系统升级停用”与多条正常使用指南冲突
+74-153-260-783 告知用户线下 Barcode 功能因系统升级暂时停用；但 74-149-256-760、74-152-259-782、74-174-281-829、74-176-283-838 仍指导用户在线下便利店（Alfamart/Alfamidi/Dan+Dan）打开 Barcode 付款。","Konflik prioritas tinggi
+Kode pembayaran barcode sedang dinonaktifkan atau tetap tersedia
+74-153-260-783 menyebut penghentian sementara karena pemutakhiran sistem. 74-149-256-760, 74-152-259-782, 74-174-281-829 dan 74-176-283-838 masih memberi panduan untuk Alfamart, Alfamidi, atau Dan+Dan.","☐ 已修改 / Direvisi
+☐ 已复核 / Ditinjau
+
+修订内容 / Perubahan
+
+适用条件 / Syarat",Akulaku Paylater,Tidak bisa menggunakan fitur Barcode,Kenapa saya tidak bisa menggunakan fitur Barcode atau QRIS?,"Halo Kak, Maaf untuk fitur Barcode/QRIS saat ini baru bisa dipakai oleh pelanggan terpilih saja. Tunggu ya kak, karena kami akan informasikan jika kakak menjadi pelanggan terpilih dan bisa memakai fitur Barcode/QRIS.","Sebelumnya, mohon maaf atas kendalanya ya, Kak. Terkait kendala yang Kakak alami saat ini, dapat Kula informasikan bahwa metode pembayaran menggunakan Barcode untuk transaksi offline sedang tidak dapat digunakan untuk sementara waktu. Hal ini berkaitan dengan sistem Akulaku yang saat ini sedang dalam proses penyempurnaan. Oleh karena itu, Kula sarankan Kakak untuk dapat menggunakan metode pembayaran lainnya yang tersedia untuk sementara waktu ya kak."
+CC-09,74-149-256-760,"高优冲突
+线下 Barcode 付款码“系统升级停用”与多条正常使用指南冲突
+74-153-260-783 告知用户线下 Barcode 功能因系统升级暂时停用；但 74-149-256-760、74-152-259-782、74-174-281-829、74-176-283-838 仍指导用户在线下便利店（Alfamart/Alfamidi/Dan+Dan）打开 Barcode 付款。","Konflik prioritas tinggi
+Kode pembayaran barcode sedang dinonaktifkan atau tetap tersedia
+74-153-260-783 menyebut penghentian sementara karena pemutakhiran sistem. 74-149-256-760, 74-152-259-782, 74-174-281-829 dan 74-176-283-838 masih memberi panduan untuk Alfamart, Alfamidi, atau Dan+Dan.","☐ 已修改 / Direvisi
+☐ 已复核 / Ditinjau
+
+修订内容 / Perubahan
+
+适用条件 / Syarat",Akulaku Paylater,Ingin belanja pakai paylater ditoko ofline,Apakah bisa berbelanja paylater ditoko ofline akulaku?,"Kula bantu informasikan ya, Kak. Kakak dapat berbelanja di toko offline yang bekerjasama dengan Akulaku. Selain itu, Kakak juga dapat melihat toko offline yang bekerja sama dengan Akulaku di halaman PayLater yang ada di aplikasi Akulaku. Metode transaksi yang dapat digunakan saat berbelanja offline yaitu scan kode QRIS dan juga Barcode dengan cara sebagai berikut:
+
+1. Scan kode QR: Buka fitur scan, lalu konfirmasikan kepada kasir bahwa Kakak ingin bayar menggunakan Akulaku, kemudian scan kode QR yang ditunjukan oleh kasir, konfirmasi pesanan, dan pembayaran berhasil.
+
+2. Barcode: Buka barcode, lalu konfirmasikan kepada kasir bahwa Kakak ingin bayar menggunakan Akulaku. Kode pembayaran akan di scan oleh kasir toko, dan pembayaran berhasil.","Kakak dapat berbelanja di toko offline yang bekerjasama dengan Akulaku dan dapat melihat list tokonya di halaman PayLater di aplikasi Akulaku. Metode transaksi yang dapat digunakan saat berbelanja offline yaitu scan kode QRIS dan juga Barcode dengan cara sebagai berikut:
+
+1. Scan kode QR: Buka fitur scan, lalu konfirmasikan kepada kasir bahwa Kakak ingin bayar menggunakan Akulaku, kemudian scan kode QR yang ditunjukan oleh kasir, konfirmasi pesanan, dan pembayaran berhasil.
+
+2. Barcode: Buka barcode, lalu konfirmasikan kepada kasir bahwa Kakak ingin bayar menggunakan Akulaku. Kode pembayaran akan di scan oleh kasir toko, dan pembayaran berhasil."
+CC-09,74-152-259-782,"高优冲突
+线下 Barcode 付款码“系统升级停用”与多条正常使用指南冲突
+74-153-260-783 告知用户线下 Barcode 功能因系统升级暂时停用；但 74-149-256-760、74-152-259-782、74-174-281-829、74-176-283-838 仍指导用户在线下便利店（Alfamart/Alfamidi/Dan+Dan）打开 Barcode 付款。","Konflik prioritas tinggi
+Kode pembayaran barcode sedang dinonaktifkan atau tetap tersedia
+74-153-260-783 menyebut penghentian sementara karena pemutakhiran sistem. 74-149-256-760, 74-152-259-782, 74-174-281-829 dan 74-176-283-838 masih memberi panduan untuk Alfamart, Alfamidi, atau Dan+Dan.","☐ 已修改 / Direvisi
+☐ 已复核 / Ditinjau
+
+修订内容 / Perubahan
+
+适用条件 / Syarat",Akulaku Paylater,Pengertian fitur Barcode,Fitur Barcode itu apa?,"Fitur Barcode pada menu PayLater adalah metode pembayaran menggunakan Barcode yang dapat digunakan untuk bertransaksi di toko/minimarket seperti Alfamart, Alfamidi, serta Dan+Dan.
+",
+CC-09,74-174-281-829,"高优冲突
+线下 Barcode 付款码“系统升级停用”与多条正常使用指南冲突
+74-153-260-783 告知用户线下 Barcode 功能因系统升级暂时停用；但 74-149-256-760、74-152-259-782、74-174-281-829、74-176-283-838 仍指导用户在线下便利店（Alfamart/Alfamidi/Dan+Dan）打开 Barcode 付款。","Konflik prioritas tinggi
+Kode pembayaran barcode sedang dinonaktifkan atau tetap tersedia
+74-153-260-783 menyebut penghentian sementara karena pemutakhiran sistem. 74-149-256-760, 74-152-259-782, 74-174-281-829 dan 74-176-283-838 masih memberi panduan untuk Alfamart, Alfamidi, atau Dan+Dan.","☐ 已修改 / Direvisi
+☐ 已复核 / Ditinjau
+
+修订内容 / Perubahan
+
+适用条件 / Syarat",Akulaku Paylater,QRIS hanya bisa di beberapa merchant,Kenapa pembayaran pakai QRIS hanya bisa dipakai sebagian di merchant tertentu?,"Mohon maaf atas ketidaknyamannya. Kode pembayaran offline dan kode scan saat ini hanya berlaku untuk beberapa merchant tertentu yang memiliki batas jumlah transaksi maksimum.
+
+1. Untuk pembayaran kode pembayaran offline, kami mendukung pembayaran kode pembayaran offline seperti Alfamart, Alfamidi, Dandan dll. Ketiga merchant ini memiliki batas jumlah transaksi maksimum terbesar dengan total 500K. Harap lihat ketentuan penggunaan.
+2. Untuk pembayaran kode pembayaran offline, kami mendukung semua merchant yang memiliki akses pembayaran QRIS, namun hanya beberapa merchant yang memiliki batas jumlah transaksi maksimum. Harap lihat ketentuan penggunaan.","Mohon maaf atas ketidaknyamannya. Kode pembayaran offline dan kode scan saat ini hanya berlaku untuk beberapa merchant tertentu yang memiliki batas jumlah transaksi maksimum.
+
+1. Untuk pembayaran kode pembayaran offline, Akulaku mendukung pembayaran kode pembayaran offline seperti Alfamart, Alfamidi, Dandan dll. Ketiga merchant ini memiliki batas jumlah transaksi maksimum terbesar dengan total 500K. Harap lihat ketentuan penggunaan.
+2. Untuk pembayaran kode pembayaran offline, Akulaku mendukung semua merchant yang memiliki akses pembayaran QRIS, namun hanya beberapa merchant yang memiliki batas jumlah transaksi maksimum. Harap lihat ketentuan penggunaan."
+CC-09,74-176-283-838,"高优冲突
+线下 Barcode 付款码“系统升级停用”与多条正常使用指南冲突
+74-153-260-783 告知用户线下 Barcode 功能因系统升级暂时停用；但 74-149-256-760、74-152-259-782、74-174-281-829、74-176-283-838 仍指导用户在线下便利店（Alfamart/Alfamidi/Dan+Dan）打开 Barcode 付款。","Konflik prioritas tinggi
+Kode pembayaran barcode sedang dinonaktifkan atau tetap tersedia
+74-153-260-783 menyebut penghentian sementara karena pemutakhiran sistem. 74-149-256-760, 74-152-259-782, 74-174-281-829 dan 74-176-283-838 masih memberi panduan untuk Alfamart, Alfamidi, atau Dan+Dan.","☐ 已修改 / Direvisi
+☐ 已复核 / Ditinjau
+
+修订内容 / Perubahan
+
+适用条件 / Syarat",Akulaku Paylater,Cara penggunaan pembayaran offline,Bagaimana cara menggunakan layanan kode pembayaran offline?,"1. Jika menggunakan kode pembayaran: Buka kode pembayaran, lalu konfirmasikan kepada kasir bahwa Anda ingin bayar menggunakan Akulaku. Kode pembayaran akan di scan oleh kasir toko dan pembayaran akan berhasil.
+ 
+ 2. Jika scan kode QR: Buka fitur scan, lalu konfirmasikan kepada kasir bahwa Anda ingin bayar menggunakan Akulaku, kemudian scan kode QR yang ditunjukan oleh kasir, konfirmasi pesanan, dan pembayaran akan berhasil.","1. Jika menggunakan kode pembayaran: Buka kode pembayaran, lalu konfirmasikan kepada kasir bahwa Kakak ingin bayar menggunakan Akulaku. Kode pembayaran akan di scan oleh kasir toko dan pembayaran akan berhasil.
+ 
+ 2. Jika scan kode QR: Buka fitur scan, lalu konfirmasikan kepada kasir bahwa Kakak ingin bayar menggunakan Akulaku, kemudian scan kode QR yang ditunjukan oleh kasir, konfirmasi pesanan, dan pembayaran akan berhasil."
+CC-10,1662-1862-1863-1237,"严重矛盾
+Akulaku App 内置 Bank BNC 服务“已下线”公告与“更新 App 同步使用”旧话术冲突
+1662-1862-1863-1237 明确公告通过 Akulaku App 访问 Bank BNC 服务已下线停止提供，需下载独立 BNC App；而 620-638-675-389 仍在引导用户更新 Akulaku App 以便在内置 BNC 菜单同步收验证码和转账。","Konflik serius
+Layanan BNC di aplikasi Akulaku
+1662-1862-1863-1237 menyebut layanan BNC di Akulaku dihentikan dan meminta pengguna mengunduh aplikasi BNC. 620-638-675-389 masih menyarankan memperbarui Akulaku agar menerima kode verifikasi dan dapat transfer lewat menu BNC bawaan.","☐ 已修改 / Direvisi
+☐ 已复核 / Ditinjau
+
+修订内容 / Perubahan
+
+适用条件 / Syarat",Akun,Cannot access BNC Bank services on the Akulaku application.,Tidak bisa akses layanan Bank BNC di aplikasi Akulaku,"Kula informasikan saat ini akses layanan Bank BNC melalui aplikasi Akulaku sudah tidak tersedia. 
+Untuk melakukan pengecekan informasi akun maupun mengakses layanan perbankan lainnya, Kakak dapat mengunduh dan menggunakan aplikasi resmi Bank BNC melalui Play Store atau App Store.
+Jika ada pertanyaan lebih lanjut terkait layanan Bank BNC, Apabila terdapat pertanyaan lebih lanjut terkait layanan Bank BNC, Bapak/lbu dapat menghubung Customer Service Bank BNC di nomor 1500-190.",
+CC-10,620-638-675-389,"严重矛盾
+Akulaku App 内置 Bank BNC 服务“已下线”公告与“更新 App 同步使用”旧话术冲突
+1662-1862-1863-1237 明确公告通过 Akulaku App 访问 Bank BNC 服务已下线停止提供，需下载独立 BNC App；而 620-638-675-389 仍在引导用户更新 Akulaku App 以便在内置 BNC 菜单同步收验证码和转账。","Konflik serius
+Layanan BNC di aplikasi Akulaku
+1662-1862-1863-1237 menyebut layanan BNC di Akulaku dihentikan dan meminta pengguna mengunduh aplikasi BNC. 620-638-675-389 masih menyarankan memperbarui Akulaku agar menerima kode verifikasi dan dapat transfer lewat menu BNC bawaan.","☐ 已修改 / Direvisi
+☐ 已复核 / Ditinjau
+
+修订内容 / Perubahan
+
+适用条件 / Syarat",Bug,Kendala tidak terima OTP atau blank saat akses BNC,Kenapa ketika ingin akses BNC tidak terima kode OTP///kenapa ketika ingin akses BNC kode OTP hanya blank?,"Mengenai kendala fitur BNC, kami sarankan agar Kakak melakukan pembaharuan aplikasi Akulaku terlebih dahulu. Pastikan nomor telepon yang terdaftar di aplikasi dengan nomor telepon yang terdaftar di BNC telah sesuai ya Kak. Karena sistem secara otomatis akan sinkronisasi.","Mengenai kendala fitur BNC, Kula sarankan agar Kakak melakukan pembaharuan aplikasi Akulaku terlebih dahulu. Pastikan nomor telepon yang terdaftar di aplikasi dengan nomor telepon yang terdaftar di BNC telah sesuai ya Kak. Karena sistem secara otomatis akan sinkronisasi."
+CC-11,289-365-522-571,"高优冲突
+现金贷（Pinjaman）必填材料（是否强制要求 BPJS/NPWP）与审核时效（48h vs 3x24h）冲突
+① 材料：289-365-522-571 等3条明确首次借款仅需 KTP + 银行卡号（BPJS/NPWP 非必填，仅用于提额提分），但 289-1598-1599-962 与 289-1517-1518-917 却称 BPJS Ketenagakerjaan 和 NPWP 是申请借款的必要条件；② 时效：289-303-460-349 称借款审核约 48 小时，而 289-335-492-513 等称需 3x24 小时（72 小时）；PayLater 额度审核在 289-431-588-831 为 2-3 天，在 289-1834-1835-1223 为 1x24 小时。","Konflik prioritas tinggi
+Persyaratan BPJS/NPWP serta estimasi penilaian
+289-365-522-571 dan entri terkait menyebut pengajuan pertama cukup dengan KTP dan rekening, dengan BPJS/NPWP sebagai dokumen pendukung. 289-1598-1599-962 dan 289-1517-1518-917 mencantumkannya sebagai syarat. Penilaian Pinjaman disebut 48 jam pada 289-303-460-349 dan 3×24 jam pada 289-335-492-513. Penilaian limit PayLater disebut 2–3 hari pada 289-431-588-831 dan 1×24 jam pada 289-1834-1835-1223.","☐ 已修改 / Direvisi
+☐ 已复核 / Ditinjau
+
+修订内容 / Perubahan
+
+适用条件 / Syarat",Pinjaman,Tidak memiliki BPJS/NPWP untuk Pinjaman,"Saya tidak memiliki BPJS/NPWP, apakah saya tetap dapat mengajukan Pinjaman?","Halo Kak, Untuk NPWP dan BPJS merupakan salah satu syarat yang sangat diperlukan untuk mengajukan transaksi baik berupa cicilan atau pinjaman di Akulaku. Kula sarankan kakak untuk membuat NPWP dan BPJS dulu sebelum mengajukan pinjaman atau cicilan di Akulaku.","Halo Kak, untuk pengajuan pertama hanya membutuhkan KTP dan nomor rekening saja ya. BPJS Ketenagakerjaan dibutuhkan untuk meningkatkan skor kredit dan NPWP dibutuhkan untuk meningkatkan limit pinjaman yang Kakak miliki. Jadinya, hanya membutuhkan KTP dan Nomor rekening saja ya untuk pengajuan pinjaman pertama."
+CC-11,289-375-532-614,"高优冲突
+现金贷（Pinjaman）必填材料（是否强制要求 BPJS/NPWP）与审核时效（48h vs 3x24h）冲突
+① 材料：289-365-522-571 等3条明确首次借款仅需 KTP + 银行卡号（BPJS/NPWP 非必填，仅用于提额提分），但 289-1598-1599-962 与 289-1517-1518-917 却称 BPJS Ketenagakerjaan 和 NPWP 是申请借款的必要条件；② 时效：289-303-460-349 称借款审核约 48 小时，而 289-335-492-513 等称需 3x24 小时（72 小时）；PayLater 额度审核在 289-431-588-831 为 2-3 天，在 289-1834-1835-1223 为 1x24 小时。","Konflik prioritas tinggi
+Persyaratan BPJS/NPWP serta estimasi penilaian
+289-365-522-571 dan entri terkait menyebut pengajuan pertama cukup dengan KTP dan rekening, dengan BPJS/NPWP sebagai dokumen pendukung. 289-1598-1599-962 dan 289-1517-1518-917 mencantumkannya sebagai syarat. Penilaian Pinjaman disebut 48 jam pada 289-303-460-349 dan 3×24 jam pada 289-335-492-513. Penilaian limit PayLater disebut 2–3 hari pada 289-431-588-831 dan 1×24 jam pada 289-1834-1835-1223.","☐ 已修改 / Direvisi
+☐ 已复核 / Ditinjau
+
+修订内容 / Perubahan
+
+适用条件 / Syarat",Pinjaman,Pengajuan pinjaman menggunakan BPJS Ketenagakerjaan ,Kenapa pengajuan pinjaman wajib menghubungkan BPJS?,"Kula informasikan bahwa NPWP dan BPJS merupakan salah satu syarat yang diperlukan untuk mengajukan transaksi di aplikasi Akulaku, baik untuk transaksi cicilan maupun pinjaman. Hal ini diperlukan agar dapat memastikan kelancaran aplikasi/pengajuan yang sudah dilakukan. Maka Kula sarankan kepada Kakak untuk mendaftarkan diri atau membuat pengajuan NPWP dan BPJS terlebih dahulu agar dapat melakukan transaksi di Akulaku ya, Kak.
+","Kula informasikan bahwa pengajuan pinjaman hanya membutuhkan KTP dan Nomor Rekening Kakak. Terkait BPJS Ketenagakerjaan dan NPWP, Kedua dokumen tersebut memiliki fungsi yang berbeda. BPJS Ketenagakerjaan dapat Kakak gunakan untuk meningkatkan skor kredit yang Kakak miliki. Sedangkan NPWP dapat Kakak gunakan untuk meningkatkan limit pinjaman. Jadi untuk pengajuan pertama, Kakak hanya membutuhkan KTP dan Nomor Rekening."
+CC-11,289-413-570-734,"高优冲突
+现金贷（Pinjaman）必填材料（是否强制要求 BPJS/NPWP）与审核时效（48h vs 3x24h）冲突
+① 材料：289-365-522-571 等3条明确首次借款仅需 KTP + 银行卡号（BPJS/NPWP 非必填，仅用于提额提分），但 289-1598-1599-962 与 289-1517-1518-917 却称 BPJS Ketenagakerjaan 和 NPWP 是申请借款的必要条件；② 时效：289-303-460-349 称借款审核约 48 小时，而 289-335-492-513 等称需 3x24 小时（72 小时）；PayLater 额度审核在 289-431-588-831 为 2-3 天，在 289-1834-1835-1223 为 1x24 小时。","Konflik prioritas tinggi
+Persyaratan BPJS/NPWP serta estimasi penilaian
+289-365-522-571 dan entri terkait menyebut pengajuan pertama cukup dengan KTP dan rekening, dengan BPJS/NPWP sebagai dokumen pendukung. 289-1598-1599-962 dan 289-1517-1518-917 mencantumkannya sebagai syarat. Penilaian Pinjaman disebut 48 jam pada 289-303-460-349 dan 3×24 jam pada 289-335-492-513. Penilaian limit PayLater disebut 2–3 hari pada 289-431-588-831 dan 1×24 jam pada 289-1834-1835-1223.","☐ 已修改 / Direvisi
+☐ 已复核 / Ditinjau
+
+修订内容 / Perubahan
+
+适用条件 / Syarat",Pinjaman,Beda BPJS Ketenagakerjaan dengan BPJS Kesehatan untuk pinjaman,Apa perbedaan BPJS Ketenagakerjaan dengan BPJS Kesehatan untuk melakukan pengajuan pinjaman?,"Terkait dengan pertanyaan yang Kakak ajukan, Kula informasikan BPJS Kesehatan adalah penjamin pertanggungan kesehatan bagi seluruh masyarakat Indonesia sedangkan BPJS Ketenagakerjaan adalah penjamin perlindungan sosial untuk seluruh tenaga kerja Indonesia. 
+
+BPJS Ketenagakerjaan merupakan salah satu syarat yang diperlukan untuk mengajukan transaksi di aplikasi Akulaku, baik untuk transaksi cicilan maupun pinjaman. Hal ini diperlukan agar dapat memastikan kelancaran aplikasi/pengajuan yang sudah dilakukan. Aku sarankan kepada Kakak untuk mendaftarkan diri atau membuat pengajuan BPJS Ketenagakerjaan terlebih dahulu agar dapat melakukan transaksi di Akulaku ya, Kak.","Halo Kak, Kula informasikan bahwa syarat pengajuan pinjaman adalah Kartu Tanda Penduduk (KTP) dan nomor rekening bank atas nama yang sesuai dengan yang tertera di KTP. Sehingga, BPJS Kesehatan tidak dapat digunakan sebagai syarat untuk mengajukan pinjaman.
+"
+CC-11,289-1598-1599-962,"高优冲突
+现金贷（Pinjaman）必填材料（是否强制要求 BPJS/NPWP）与审核时效（48h vs 3x24h）冲突
+① 材料：289-365-522-571 等3条明确首次借款仅需 KTP + 银行卡号（BPJS/NPWP 非必填，仅用于提额提分），但 289-1598-1599-962 与 289-1517-1518-917 却称 BPJS Ketenagakerjaan 和 NPWP 是申请借款的必要条件；② 时效：289-303-460-349 称借款审核约 48 小时，而 289-335-492-513 等称需 3x24 小时（72 小时）；PayLater 额度审核在 289-431-588-831 为 2-3 天，在 289-1834-1835-1223 为 1x24 小时。","Konflik prioritas tinggi
+Persyaratan BPJS/NPWP serta estimasi penilaian
+289-365-522-571 dan entri terkait menyebut pengajuan pertama cukup dengan KTP dan rekening, dengan BPJS/NPWP sebagai dokumen pendukung. 289-1598-1599-962 dan 289-1517-1518-917 mencantumkannya sebagai syarat. Penilaian Pinjaman disebut 48 jam pada 289-303-460-349 dan 3×24 jam pada 289-335-492-513. Penilaian limit PayLater disebut 2–3 hari pada 289-431-588-831 dan 1×24 jam pada 289-1834-1835-1223.","☐ 已修改 / Direvisi
+☐ 已复核 / Ditinjau
+
+修订内容 / Perubahan
+
+适用条件 / Syarat",Pinjaman,Wajib menggunakan BPJSKU,Apakah sekarang wajib pakai BPJSTKU? /// Apakah sekarang wajib menggunakan BJPSKU untuk pengajuan pinjaman?,"Terkait dengan pertanyaan yang Kakak ajukan, Kula informasikan BPJS Ketenagakerjaan merupakan salah satu syarat yang diperlukan untuk mengajukan pinjaman di aplikasi Akulaku. Hal ini diperlukan agar dapat memastikan kelancaran pengajuan pinjaman yang sudah dilakukan. Kula sarankan kepada Kakak untuk mendaftarkan diri atau membuat pengajuan BPJS Ketenagakerjaan terlebih dahulu agar dapat mengajukan pinjaman di Akulaku ya, Kak. ",
+CC-11,289-1517-1518-917,"高优冲突
+现金贷（Pinjaman）必填材料（是否强制要求 BPJS/NPWP）与审核时效（48h vs 3x24h）冲突
+① 材料：289-365-522-571 等3条明确首次借款仅需 KTP + 银行卡号（BPJS/NPWP 非必填，仅用于提额提分），但 289-1598-1599-962 与 289-1517-1518-917 却称 BPJS Ketenagakerjaan 和 NPWP 是申请借款的必要条件；② 时效：289-303-460-349 称借款审核约 48 小时，而 289-335-492-513 等称需 3x24 小时（72 小时）；PayLater 额度审核在 289-431-588-831 为 2-3 天，在 289-1834-1835-1223 为 1x24 小时。","Konflik prioritas tinggi
+Persyaratan BPJS/NPWP serta estimasi penilaian
+289-365-522-571 dan entri terkait menyebut pengajuan pertama cukup dengan KTP dan rekening, dengan BPJS/NPWP sebagai dokumen pendukung. 289-1598-1599-962 dan 289-1517-1518-917 mencantumkannya sebagai syarat. Penilaian Pinjaman disebut 48 jam pada 289-303-460-349 dan 3×24 jam pada 289-335-492-513. Penilaian limit PayLater disebut 2–3 hari pada 289-431-588-831 dan 1×24 jam pada 289-1834-1835-1223.","☐ 已修改 / Direvisi
+☐ 已复核 / Ditinjau
+
+修订内容 / Perubahan
+
+适用条件 / Syarat",Pinjaman,Tidak memiliki buku tabungan untuk Pinjaman,Bagaimana solusinya jika mau ajukan Pinjaman tapi buku tabungannya tidak tahu disimpan dimana?,"Kula informasikan bahwa untuk mengajukan pinjaman, pengguna harus menyiapkan dokumen seperti NIK, NPWP, dan BPJS karena dokumen tersebut menjadi syarat yang diperlukan untuk mengajukan pinjaman di Akulaku. Sehingga, Kakak tidak memerlukan buku tabungan pada saat pengajuan pinjaman di Akulaku.",
+CC-11,289-303-460-349,"高优冲突
+现金贷（Pinjaman）必填材料（是否强制要求 BPJS/NPWP）与审核时效（48h vs 3x24h）冲突
+① 材料：289-365-522-571 等3条明确首次借款仅需 KTP + 银行卡号（BPJS/NPWP 非必填，仅用于提额提分），但 289-1598-1599-962 与 289-1517-1518-917 却称 BPJS Ketenagakerjaan 和 NPWP 是申请借款的必要条件；② 时效：289-303-460-349 称借款审核约 48 小时，而 289-335-492-513 等称需 3x24 小时（72 小时）；PayLater 额度审核在 289-431-588-831 为 2-3 天，在 289-1834-1835-1223 为 1x24 小时。","Konflik prioritas tinggi
+Persyaratan BPJS/NPWP serta estimasi penilaian
+289-365-522-571 dan entri terkait menyebut pengajuan pertama cukup dengan KTP dan rekening, dengan BPJS/NPWP sebagai dokumen pendukung. 289-1598-1599-962 dan 289-1517-1518-917 mencantumkannya sebagai syarat. Penilaian Pinjaman disebut 48 jam pada 289-303-460-349 dan 3×24 jam pada 289-335-492-513. Penilaian limit PayLater disebut 2–3 hari pada 289-431-588-831 dan 1×24 jam pada 289-1834-1835-1223.","☐ 已修改 / Direvisi
+☐ 已复核 / Ditinjau
+
+修订内容 / Perubahan
+
+适用条件 / Syarat",Pinjaman,Status verifikasi pengajuan Pinjaman,Kenapa status pengajuan Pinjaman saya masih dalam verifikasi?,Kami informasikan bahwa untuk pengajuan Pinjaman akan dilakukan verifikasi kurang lebih 48 jam.,Kula informasikan bahwa untuk pengajuan Pinjaman akan dilakukan verifikasi kurang lebih 48 jam.
+CC-11,289-335-492-513,"高优冲突
+现金贷（Pinjaman）必填材料（是否强制要求 BPJS/NPWP）与审核时效（48h vs 3x24h）冲突
+① 材料：289-365-522-571 等3条明确首次借款仅需 KTP + 银行卡号（BPJS/NPWP 非必填，仅用于提额提分），但 289-1598-1599-962 与 289-1517-1518-917 却称 BPJS Ketenagakerjaan 和 NPWP 是申请借款的必要条件；② 时效：289-303-460-349 称借款审核约 48 小时，而 289-335-492-513 等称需 3x24 小时（72 小时）；PayLater 额度审核在 289-431-588-831 为 2-3 天，在 289-1834-1835-1223 为 1x24 小时。","Konflik prioritas tinggi
+Persyaratan BPJS/NPWP serta estimasi penilaian
+289-365-522-571 dan entri terkait menyebut pengajuan pertama cukup dengan KTP dan rekening, dengan BPJS/NPWP sebagai dokumen pendukung. 289-1598-1599-962 dan 289-1517-1518-917 mencantumkannya sebagai syarat. Penilaian Pinjaman disebut 48 jam pada 289-303-460-349 dan 3×24 jam pada 289-335-492-513. Penilaian limit PayLater disebut 2–3 hari pada 289-431-588-831 dan 1×24 jam pada 289-1834-1835-1223.","☐ 已修改 / Direvisi
+☐ 已复核 / Ditinjau
+
+修订内容 / Perubahan
+
+适用条件 / Syarat",Pinjaman,Belum terima dana Pinjaman,Mengapa dana Pinjama saya belum masuk ke rekening?,Jika pengajuan Pinjaman Kakak sudah berhasil silakan lakukan pengecekan pada rekening Kakak secara berkala estimasi 3x24 jam.,"Mohon maaf atas kendala yang dialami. Kula informasikan terkait dengan pengajuan pinjaman, saat ini sistem sedang melakukan verifikasi pinjaman dan membutuhkan waktu yang lebih lama. Kula harap kamu dapat menunggu dengan estimasi 3x24 jam setelah melakukan pengajuan pinjaman. Jika pengajuan pinjaman kamu berhasil, nantinya akan muncul pemberitahuan di aplikasi Akulaku. 
+"
+CC-11,289-431-588-831,"高优冲突
+现金贷（Pinjaman）必填材料（是否强制要求 BPJS/NPWP）与审核时效（48h vs 3x24h）冲突
+① 材料：289-365-522-571 等3条明确首次借款仅需 KTP + 银行卡号（BPJS/NPWP 非必填，仅用于提额提分），但 289-1598-1599-962 与 289-1517-1518-917 却称 BPJS Ketenagakerjaan 和 NPWP 是申请借款的必要条件；② 时效：289-303-460-349 称借款审核约 48 小时，而 289-335-492-513 等称需 3x24 小时（72 小时）；PayLater 额度审核在 289-431-588-831 为 2-3 天，在 289-1834-1835-1223 为 1x24 小时。","Konflik prioritas tinggi
+Persyaratan BPJS/NPWP serta estimasi penilaian
+289-365-522-571 dan entri terkait menyebut pengajuan pertama cukup dengan KTP dan rekening, dengan BPJS/NPWP sebagai dokumen pendukung. 289-1598-1599-962 dan 289-1517-1518-917 mencantumkannya sebagai syarat. Penilaian Pinjaman disebut 48 jam pada 289-303-460-349 dan 3×24 jam pada 289-335-492-513. Penilaian limit PayLater disebut 2–3 hari pada 289-431-588-831 dan 1×24 jam pada 289-1834-1835-1223.","☐ 已修改 / Direvisi
+☐ 已复核 / Ditinjau
+
+修订内容 / Perubahan
+
+适用条件 / Syarat",Pengajuan limit/kredit poin,Status pengajuan limit Akulaku belum terverifikasi,Mengapa pengajuan limit saya di Akulaku sudah lewat beberapa jam/beberapa waktu masih belum mendapatkan hasilnya?,"Dikarenakan saat ini jumlah pengguna yang mengajukan kredit di Akulaku sedang banyak, jadi waktu verifikasi yang dibutuhkan akan lebih lama. Waktu umum verifikasi 2-3 hari. Harap perhatikan status verifikasi limit kredit Anda dalam waktu 2-3 hari setelah pengajuan limit. Kami mohon maaf atas ketidaknyamanan yang ditimbulkan.","Dikarenakan saat ini jumlah pengguna yang mengajukan kredit di Akulaku sedang banyak, jadi waktu verifikasi yang dibutuhkan akan lebih lama. Waktu umum verifikasi 2-3 hari. Harap perhatikan status verifikasi limit kredit Kakak dalam waktu 2-3 hari setelah pengajuan limit. Kula mohon maaf atas ketidaknyamanan yang ditimbulkan."
+CC-11,289-1834-1835-1223,"高优冲突
+现金贷（Pinjaman）必填材料（是否强制要求 BPJS/NPWP）与审核时效（48h vs 3x24h）冲突
+① 材料：289-365-522-571 等3条明确首次借款仅需 KTP + 银行卡号（BPJS/NPWP 非必填，仅用于提额提分），但 289-1598-1599-962 与 289-1517-1518-917 却称 BPJS Ketenagakerjaan 和 NPWP 是申请借款的必要条件；② 时效：289-303-460-349 称借款审核约 48 小时，而 289-335-492-513 等称需 3x24 小时（72 小时）；PayLater 额度审核在 289-431-588-831 为 2-3 天，在 289-1834-1835-1223 为 1x24 小时。","Konflik prioritas tinggi
+Persyaratan BPJS/NPWP serta estimasi penilaian
+289-365-522-571 dan entri terkait menyebut pengajuan pertama cukup dengan KTP dan rekening, dengan BPJS/NPWP sebagai dokumen pendukung. 289-1598-1599-962 dan 289-1517-1518-917 mencantumkannya sebagai syarat. Penilaian Pinjaman disebut 48 jam pada 289-303-460-349 dan 3×24 jam pada 289-335-492-513. Penilaian limit PayLater disebut 2–3 hari pada 289-431-588-831 dan 1×24 jam pada 289-1834-1835-1223.","☐ 已修改 / Direvisi
+☐ 已复核 / Ditinjau
+
+修订内容 / Perubahan
+
+适用条件 / Syarat",Pengajuan limit/kredit poin,Tolong ACC Paylater,Tolong ACC Paylater saya,,"Kula informasikan proses verifikasi pengajuan limit Akulaku Paylater dapat membutuhkan waktu 1x24 jam atau bahkan lebih cepat. Apabila proses verifikasi sudah berhasil, Kakak akan mendapatkan notifikasi pengajuan limit. Mohon menunggu dengan sabar ya, Kak"
+CC-12,1210-1223-1270-284,"高优冲突
+Saldo 账户余额提现免审额度（300万 vs 200万）、时效（1x24h vs 3x24h）与人工门槛冲突
+1210-1223-1270-284 称提现 ≤ Rp3.000.000 自动入账、超额审核 3x24h；1210-1212-1258-135 却称 ≤ Rp2.000.000 自动入账、超额审核 3x24h；1210-1239-1294-330 / 1210-1213-1259-136 统称预计 1x24h；而 620-630-667-331 / 1210-1256-1320-890 又规定可用余额 ≥ Rp50.000 须联系客服申请提现。","Konflik prioritas tinggi
+Batas penarikan otomatis dan waktu pemrosesan
+1210-1223-1270-284 menyebut penarikan otomatis hingga Rp3 juta, sedangkan 1210-1212-1258-135 menyebut Rp2 juta. Keduanya menyebut pemeriksaan 3×24 jam di atas batas. 1210-1239-1294-330 dan 1210-1213-1259-136 menyebut 1×24 jam. 620-630-667-331 dan 1210-1256-1320-890 meminta pengguna menghubungi petugas jika saldo minimal Rp50.000.","☐ 已修改 / Direvisi
+☐ 已复核 / Ditinjau
+
+修订内容 / Perubahan
+
+适用条件 / Syarat",Refund,Refund E-Wallet DANA belum diterima,Melakukan transaksi di E-Wallet DANA namun sudah direfund dan belum kembali ,Kami informasikan bahwa jika saldo refund dengan jumlah penarikan maksimal Rp.3.000.000 maka bisa dilakukan proses penarikan ke rekening dan akan masuk ke rekening secara otomatis. Jika lebih dari nominal tersebut maka akan dilakukan proses verifikasi terlebih dahulu. Namun jika dalam 3x24 jam Kakak belum terima dana tersebut di rekening maka dapat menghubungi kami kembali ya Kak.,Kula informasikan bahwa jika saldo refund dengan jumlah penarikan maksimal Rp3.000.000 maka bisa dilakukan proses penarikan ke rekening dan akan masuk ke rekening secara otomatis. Jika lebih dari nominal tersebut maka akan dilakukan proses verifikasi terlebih dahulu. Namun jika dalam 3x24 jam Kakak belum terima dana tersebut di rekening maka dapat menghubungi kami kembali ya Kak.
+CC-12,1210-1212-1258-135,"高优冲突
+Saldo 账户余额提现免审额度（300万 vs 200万）、时效（1x24h vs 3x24h）与人工门槛冲突
+1210-1223-1270-284 称提现 ≤ Rp3.000.000 自动入账、超额审核 3x24h；1210-1212-1258-135 却称 ≤ Rp2.000.000 自动入账、超额审核 3x24h；1210-1239-1294-330 / 1210-1213-1259-136 统称预计 1x24h；而 620-630-667-331 / 1210-1256-1320-890 又规定可用余额 ≥ Rp50.000 须联系客服申请提现。","Konflik prioritas tinggi
+Batas penarikan otomatis dan waktu pemrosesan
+1210-1223-1270-284 menyebut penarikan otomatis hingga Rp3 juta, sedangkan 1210-1212-1258-135 menyebut Rp2 juta. Keduanya menyebut pemeriksaan 3×24 jam di atas batas. 1210-1239-1294-330 dan 1210-1213-1259-136 menyebut 1×24 jam. 620-630-667-331 dan 1210-1256-1320-890 meminta pengguna menghubungi petugas jika saldo minimal Rp50.000.","☐ 已修改 / Direvisi
+☐ 已复核 / Ditinjau
+
+修订内容 / Perubahan
+
+适用条件 / Syarat",Refund,Belum terima Saldo Refund,Pesanan sudah dibatalkan namun pengembalian dana belum masuk ke Saldo,"Kami informasikan bahwa jika saldo refund dengan jumlah penarikan maksimal Rp.2.000.000 maka bisa dilakukan proses penarikan ke rekening dan akan masuk ke rekening secara otomatis. Namun, untuk jumlah lebih dari Rp.2000.000 memerlukan proses verifikasi lebih lanjut biasanya estimasi 3x24 jam.","Kula informasikan bahwa jika saldo refund dengan jumlah penarikan maksimal Rp2.000.000 maka bisa dilakukan proses penarikan ke rekening dan akan masuk ke rekening secara otomatis. Namun, untuk jumlah lebih dari Rp2000.000 memerlukan proses verifikasi lebih lanjut biasanya estimasi 3x24 jam."
+CC-12,1210-1239-1294-330,"高优冲突
+Saldo 账户余额提现免审额度（300万 vs 200万）、时效（1x24h vs 3x24h）与人工门槛冲突
+1210-1223-1270-284 称提现 ≤ Rp3.000.000 自动入账、超额审核 3x24h；1210-1212-1258-135 却称 ≤ Rp2.000.000 自动入账、超额审核 3x24h；1210-1239-1294-330 / 1210-1213-1259-136 统称预计 1x24h；而 620-630-667-331 / 1210-1256-1320-890 又规定可用余额 ≥ Rp50.000 须联系客服申请提现。","Konflik prioritas tinggi
+Batas penarikan otomatis dan waktu pemrosesan
+1210-1223-1270-284 menyebut penarikan otomatis hingga Rp3 juta, sedangkan 1210-1212-1258-135 menyebut Rp2 juta. Keduanya menyebut pemeriksaan 3×24 jam di atas batas. 1210-1239-1294-330 dan 1210-1213-1259-136 menyebut 1×24 jam. 620-630-667-331 dan 1210-1256-1320-890 meminta pengguna menghubungi petugas jika saldo minimal Rp50.000.","☐ 已修改 / Direvisi
+☐ 已复核 / Ditinjau
+
+修订内容 / Perubahan
+
+适用条件 / Syarat",Refund,Penarikan Refund saldo tersedia,Kenapa tidak bisa melakukan penarikan saldo tersedia di aplikasi Akulaku?,"Untuk penarikan dana pada saldo mohon dipastikan jaringan Kakak stabil, dan untuk nomor rekening sudah sesuai. Mohon ditunggu dalam estimasi waktu 1x24 Jam. Jika sudah melewati estimasi, silakan konfirmasikan melalui layanan customer service Akulaku hanya di nomor hotline 1500920 dan layanan live chat pada aplikasi Akulaku.",
+CC-12,1210-1213-1259-136,"高优冲突
+Saldo 账户余额提现免审额度（300万 vs 200万）、时效（1x24h vs 3x24h）与人工门槛冲突
+1210-1223-1270-284 称提现 ≤ Rp3.000.000 自动入账、超额审核 3x24h；1210-1212-1258-135 却称 ≤ Rp2.000.000 自动入账、超额审核 3x24h；1210-1239-1294-330 / 1210-1213-1259-136 统称预计 1x24h；而 620-630-667-331 / 1210-1256-1320-890 又规定可用余额 ≥ Rp50.000 须联系客服申请提现。","Konflik prioritas tinggi
+Batas penarikan otomatis dan waktu pemrosesan
+1210-1223-1270-284 menyebut penarikan otomatis hingga Rp3 juta, sedangkan 1210-1212-1258-135 menyebut Rp2 juta. Keduanya menyebut pemeriksaan 3×24 jam di atas batas. 1210-1239-1294-330 dan 1210-1213-1259-136 menyebut 1×24 jam. 620-630-667-331 dan 1210-1256-1320-890 meminta pengguna menghubungi petugas jika saldo minimal Rp50.000.","☐ 已修改 / Direvisi
+☐ 已复核 / Ditinjau
+
+修订内容 / Perubahan
+
+适用条件 / Syarat",Refund,Belum terima dana tarik dari saldo,Sudah melakukan penarikan namun kenapa belum terima dana di rekening?,"Untuk estimasi penarikan dana saldo ke rekening mohon dapat menunggu estimasi dalam waktu 1x24 Jam dan untuk hal terserbut tidak menutup kemungkinan bisa lebih cepat. Hal tersebut tergantung dari waktu bank yang digunakan. Silakan melakukan pengecekan secara berkala pada rekening dan aplikasi Akulaku. Jika sudah melebihi estimasi dana belum masuk ke rekening pribadi, silakan hubungi layanan customer service Akulaku hanya di nomor hotline 1500920 dan layanan live chat pada aplikasi Akulaku.","Untuk estimasi penarikan dana saldo ke rekening mohon dapat menunggu estimasi dalam waktu 1x24 Jam dan untuk hal terserbut tidak menutup kemungkinan bisa lebih cepat. Hal tersebut tergantung dari waktu bank yang digunakan. Silakan melakukan pengecekan secara berkala pada rekening dan aplikasi Akulaku. Jika sudah melebihi estimasi dana belum masuk ke rekening pribadi, Silakan balas chat ini dengan ketik ""Hubungi CS Livechat"" untuk terhubung ke Customer Service atau hubungi Hotline 1500920."
+CC-12,620-630-667-331,"高优冲突
+Saldo 账户余额提现免审额度（300万 vs 200万）、时效（1x24h vs 3x24h）与人工门槛冲突
+1210-1223-1270-284 称提现 ≤ Rp3.000.000 自动入账、超额审核 3x24h；1210-1212-1258-135 却称 ≤ Rp2.000.000 自动入账、超额审核 3x24h；1210-1239-1294-330 / 1210-1213-1259-136 统称预计 1x24h；而 620-630-667-331 / 1210-1256-1320-890 又规定可用余额 ≥ Rp50.000 须联系客服申请提现。","Konflik prioritas tinggi
+Batas penarikan otomatis dan waktu pemrosesan
+1210-1223-1270-284 menyebut penarikan otomatis hingga Rp3 juta, sedangkan 1210-1212-1258-135 menyebut Rp2 juta. Keduanya menyebut pemeriksaan 3×24 jam di atas batas. 1210-1239-1294-330 dan 1210-1213-1259-136 menyebut 1×24 jam. 620-630-667-331 dan 1210-1256-1320-890 meminta pengguna menghubungi petugas jika saldo minimal Rp50.000.","☐ 已修改 / Direvisi
+☐ 已复核 / Ditinjau
+
+修订内容 / Perubahan
+
+适用条件 / Syarat",Bug,Refund saldo dibekukan,Apa itu Frozen balance?///Mengapa frozen balance saya tidak bisa ditarik?,"Frozen balance mengacu kepada jika akun Kakak memiliki tagihan yang belum dibayar, saldo lebih kecil atau sama dengan tagihan yang belum dibayar, maka akan dibekukan sementara dan digunakan sebagai jaminan untuk pembayaran tagihan selanjutnya. Frozen balance tidak dapat ditarik.
+
+Jika saldo lebih besar dengan tagihan yang belum dibayar, maka kelebihan akan termasuk ""Available balance"". Jika ""Available balance"" lebih besar atau sama dengan 50.000, Kakak bisa menghubungi Layanan Pelanggan untuk mengajukan penarikan dana. 
+
+Jika Kakak memiliki pertanyaan, silahkan klik tanda tanya kecil yang ditunjukkan dalam gambar, dapat melihat deskripsi rinci.","Frozen balance mengacu kepada jika akun Kakak memiliki tagihan yang belum dibayar, saldo lebih kecil atau sama dengan tagihan yang belum dibayar, maka akan dibekukan sementara dan digunakan sebagai jaminan untuk pembayaran tagihan selanjutnya. Frozen balance tidak dapat ditarik.
+
+Jika saldo lebih besar dengan tagihan yang belum dibayar, maka kelebihan akan termasuk ""Available balance"". Jika ""Available balance"" lebih besar atau sama dengan Rp50.000, Kakak bisa menghubungi Layanan Pelanggan untuk mengajukan penarikan dana. 
+
+Jika Kakak memiliki pertanyaan, silakan klik tanda tanya kecil yang ditunjukkan dalam gambar, dapat melihat deskripsi rinci."
+CC-12,1210-1256-1320-890,"高优冲突
+Saldo 账户余额提现免审额度（300万 vs 200万）、时效（1x24h vs 3x24h）与人工门槛冲突
+1210-1223-1270-284 称提现 ≤ Rp3.000.000 自动入账、超额审核 3x24h；1210-1212-1258-135 却称 ≤ Rp2.000.000 自动入账、超额审核 3x24h；1210-1239-1294-330 / 1210-1213-1259-136 统称预计 1x24h；而 620-630-667-331 / 1210-1256-1320-890 又规定可用余额 ≥ Rp50.000 须联系客服申请提现。","Konflik prioritas tinggi
+Batas penarikan otomatis dan waktu pemrosesan
+1210-1223-1270-284 menyebut penarikan otomatis hingga Rp3 juta, sedangkan 1210-1212-1258-135 menyebut Rp2 juta. Keduanya menyebut pemeriksaan 3×24 jam di atas batas. 1210-1239-1294-330 dan 1210-1213-1259-136 menyebut 1×24 jam. 620-630-667-331 dan 1210-1256-1320-890 meminta pengguna menghubungi petugas jika saldo minimal Rp50.000.","☐ 已修改 / Direvisi
+☐ 已复核 / Ditinjau
+
+修订内容 / Perubahan
+
+适用条件 / Syarat",Refund,Tarik saldo dibekukan,Bagaimana jika ingin menarik saldo yg di bekukan ke rekening?,"Saldo dibekukan karena akun memiliki tagihan yang belum dibayar, saldo lebih kecil atau sama dengan tagihan yang belum dibayar, maka akan dibekukan sementara dan digunakan sebagai jaminan untuk pembayaran tagihan selanjutnya. Saldo yang dibekukan tidak dapat ditarik.
+
+Jika saldo lebih besar dengan tagihan yang belum dibayar, maka kelebihan akan termasuk ""Available balance"". Jika ""Available balance"" lebih besar atau sama dengan 50.000, bisa menghubungi Layanan Pelanggan untuk mengajukan penarikan dana.
+
+Jika memiliki pertanyaan, silahkan klik tanda tanya kecil yang ditunjukkan dalam gambar, dapat melihat deskripsi rinci.","Saldo dibekukan karena akun memiliki tagihan yang belum dibayar, saldo lebih kecil atau sama dengan tagihan yang belum dibayar, maka akan dibekukan sementara dan digunakan sebagai jaminan untuk pembayaran tagihan selanjutnya. Saldo yang dibekukan tidak dapat ditarik.
+
+Jika saldo lebih besar dengan tagihan yang belum dibayar, maka kelebihan akan termasuk ""Available balance"". Jika ""Available balance"" lebih besar atau sama dengan Rp50.000, bisa menghubungi Layanan Pelanggan untuk mengajukan penarikan dana.
+
+Jika memiliki pertanyaan, silakan klik tanda tanya kecil yang ditunjukkan dalam gambar, dapat melihat deskripsi rinci."
+CC-13,872-898-993-364,"高优冲突
+逾期罚息与本息减免口径三方打架（完全不可减免 vs 仅减罚息且须一次结清 vs 可减本息罚息）
+872-898-993-364 称贷款逾期罚息无法减免；872-891-986-247 / 695-1515-1516-916 / 289-1852-1853-1232 称逾期后仅可申请减免罚息（不含本金利息）且获批须当场一次性结清；而 695-701-708-740 却建议用户联系客服申请账单、罚息或利息减免（keringanan tagihan dan denda atau bunga）。","Konflik prioritas tinggi
+Cakupan pengurangan denda, bunga, atau tagihan
+872-898-993-364 menyatakan denda tidak dapat dikurangi. 872-891-986-247, 695-1515-1516-916 dan 289-1852-1853-1232 membatasi keringanan pada denda dengan pelunasan sekaligus setelah disetujui. 695-701-708-740 menyebut pengajuan keringanan tagihan, denda atau bunga.","☐ 已修改 / Direvisi
+☐ 已复核 / Ditinjau
+
+修订内容 / Perubahan
+
+适用条件 / Syarat",Pinjaman,Penghapusan denda Pinjaman,Bagaimana cara menghilangkan denda keterlambatan tagihan Pinjaman?,Jika Kakak terlambat melakukan pembayaran tagihan Pinjaman maka akan dikenakan biaya keterlambatan 1% per hari dari total tagihan Kakak. Dan tidak bisa dihapuskan. Kula sarankan agar Kakak melakukan pembayaran tepat waktu untuk meningkatkan penilaian kredit Kakak.,"Jika Kakak terlambat melakukan pembayaran tagihan Pinjaman untuk denda tagihan Pinjaman akan dikenakan mulai hari pertama keterlambatan pembayaran dengan nilai denda 0,6% setiap harinya. Nilai maksimal jumlah denda keterlambatan yang harus dibayarkan oleh Bapak/Ibu tidak akan melebihi 36% dari nilai pinjaman dan denda akan berhenti setelah 90 hari keterlambatan pembayaran ya, Kak. Jadi denda tidak bisa dihapuskan."
+CC-13,872-891-986-247,"高优冲突
+逾期罚息与本息减免口径三方打架（完全不可减免 vs 仅减罚息且须一次结清 vs 可减本息罚息）
+872-898-993-364 称贷款逾期罚息无法减免；872-891-986-247 / 695-1515-1516-916 / 289-1852-1853-1232 称逾期后仅可申请减免罚息（不含本金利息）且获批须当场一次性结清；而 695-701-708-740 却建议用户联系客服申请账单、罚息或利息减免（keringanan tagihan dan denda atau bunga）。","Konflik prioritas tinggi
+Cakupan pengurangan denda, bunga, atau tagihan
+872-898-993-364 menyatakan denda tidak dapat dikurangi. 872-891-986-247, 695-1515-1516-916 dan 289-1852-1853-1232 membatasi keringanan pada denda dengan pelunasan sekaligus setelah disetujui. 695-701-708-740 menyebut pengajuan keringanan tagihan, denda atau bunga.","☐ 已修改 / Direvisi
+☐ 已复核 / Ditinjau
+
+修订内容 / Perubahan
+
+适用条件 / Syarat",Pinjaman,Penundaan bayar tagihan Pinjaman,Bagaimana cara untuk melakukan penundaan pembayaran tagihan Pinjaman/Dana cicil?,"Kami sarankan kepada Anda untuk melakukan negosiasi atau melakukan kesepakatan janji bayar dengan tim penagihan yang nantinya akan menghubungi Anda. Apabila Anda memiliki pertanyaan lain, silahkan hubungi hotline kami di nomor 021-1500920.","Mohon maaf sebelumnya, Kak. Aku informasikan bahwa keringanan hanya bisa memotong denda saja, tidak termasuk tagihan pokok ataupun bunganya. Apakah Kakak tetap bersedia untuk melanjutkan pengajuan keringanan/diskon denda? 
+
+Karena untuk saat ini aku sarankan Kakak untuk melakukan pembayaran secara menyicil terlebih dahulu dengan mengubah nominal pembayaran yang ingin Kakak bayarkan melalui aplikasi ya, Kak. Sebagai informasi tambahan, maka tagihan tetap harus dibayarkan disertai dengan denda yang berjalan.
+
+Namun jika Kakak bersedia, untuk menindaklanjuti kendala yang Kakak alami, mohon kesediaannya untuk menyediakan informasi berikut ini:
+- Surat keterangan tidak mampu (SKTM) dari Kelurahan atau Surat Pemutusan Hubungan Kerja (PHK) (salah satu saja)
+- Surat Kematian (untuk pemilik akun yang sudah meninggal dunia)
+
+Mohon untuk mengirimkan dokumen tersebut ke email collection.indonesia@akulaku.com.
+
+Sebagai informasi tambahan, apabila nantinya keringanan/diskon denda disetujui, maka Kakak perlu melakukan pembayaran secara lunas atas tagihan yang sudah diringankan. 
+
+Kendala yang dialami oleh Kakak akan Aku tindak lanjuti dan laporkan ke tim terkait. 
+Mohon untuk menunggu informasi lebih lanjut dari tim terkait yang akan menghubungi Kakak melalui telepon atau email.
+
+"
+CC-13,695-1515-1516-916,"高优冲突
+逾期罚息与本息减免口径三方打架（完全不可减免 vs 仅减罚息且须一次结清 vs 可减本息罚息）
+872-898-993-364 称贷款逾期罚息无法减免；872-891-986-247 / 695-1515-1516-916 / 289-1852-1853-1232 称逾期后仅可申请减免罚息（不含本金利息）且获批须当场一次性结清；而 695-701-708-740 却建议用户联系客服申请账单、罚息或利息减免（keringanan tagihan dan denda atau bunga）。","Konflik prioritas tinggi
+Cakupan pengurangan denda, bunga, atau tagihan
+872-898-993-364 menyatakan denda tidak dapat dikurangi. 872-891-986-247, 695-1515-1516-916 dan 289-1852-1853-1232 membatasi keringanan pada denda dengan pelunasan sekaligus setelah disetujui. 695-701-708-740 menyebut pengajuan keringanan tagihan, denda atau bunga.","☐ 已修改 / Direvisi
+☐ 已复核 / Ditinjau
+
+修订内容 / Perubahan
+
+适用条件 / Syarat",Pinjaman,Keringanan pembayaran tagihan Pinjaman,Bagaimana jika ingin bertanya tentang keringanan pembayaran tagihan Pinjaman?,"Kula bantu informasikan untuk melakukan proses pengajuan keringanan/diskon denda ada dua informasi yang harus diketahui, yaitu:
+1. Keringanan/diskon denda dapat diajukan setelah melewati jatuh tempo dan tagihan kakak telah dikenakan denda.
+2. Jika nantinya pengajuan keringanan/diskon denda disetujui, maka kakak harus membayarkan nominal tagihan yang sudah diringankan secara sekaligus pada saat itu juga. Pembayaran tidak dapat dicicil apabila keringanan/diskon denda sudah diberikan.
+
+Untuk informasi lebih lengkapnya, Kakak bisa klik tombol transfer ke CS dibawah ini, atau hubungi kami di 1500920.","Kula bantu informasikan untuk melakukan proses pengajuan keringanan/diskon denda ada dua informasi yang harus diketahui, yaitu:
+1. Keringanan/diskon denda dapat diajukan setelah melewati jatuh tempo dan tagihan kakak telah dikenakan denda.
+2. Jika nantinya pengajuan keringanan/diskon denda disetujui, maka kakak harus membayarkan nominal tagihan yang sudah diringankan secara sekaligus pada saat itu juga. Pembayaran tidak dapat dicicil apabila keringanan/diskon denda sudah diberikan.
+
+Jika kendala masih terjadi, silakan balas chat ini dengan ketik ""Hubungi CS Livechat"" untuk terhubung ke Customer Service atau hubungi Hotline 1500920."
+CC-13,289-1852-1853-1232,"高优冲突
+逾期罚息与本息减免口径三方打架（完全不可减免 vs 仅减罚息且须一次结清 vs 可减本息罚息）
+872-898-993-364 称贷款逾期罚息无法减免；872-891-986-247 / 695-1515-1516-916 / 289-1852-1853-1232 称逾期后仅可申请减免罚息（不含本金利息）且获批须当场一次性结清；而 695-701-708-740 却建议用户联系客服申请账单、罚息或利息减免（keringanan tagihan dan denda atau bunga）。","Konflik prioritas tinggi
+Cakupan pengurangan denda, bunga, atau tagihan
+872-898-993-364 menyatakan denda tidak dapat dikurangi. 872-891-986-247, 695-1515-1516-916 dan 289-1852-1853-1232 membatasi keringanan pada denda dengan pelunasan sekaligus setelah disetujui. 695-701-708-740 menyebut pengajuan keringanan tagihan, denda atau bunga.","☐ 已修改 / Direvisi
+☐ 已复核 / Ditinjau
+
+修订内容 / Perubahan
+
+适用条件 / Syarat",Pinjaman,Keringanan/diskon denda Pinjaman,Apakah bisa meminta keringanan tagihan dan denda atau bunga tagihan Pinjaman? ,,"Kula bantu informasikan untuk melakukan proses pengajuan keringanan/diskon denda ada dua informasi yang harus diketahui, yaitu:
+1. Keringanan/diskon denda dapat diajukan setelah melewati jatuh tempo dan tagihan kakak telah dikenakan denda.
+2. Jika nantinya pengajuan keringanan/diskon denda disetujui, maka kakak harus membayarkan nominal tagihan yang sudah diringankan secara sekaligus pada saat itu juga. Pembayaran tidak dapat dicicil apabila keringanan/diskon denda sudah diberikan.
+
+Untuk informasi lebih lengkapnya, Kakak bisa klik tombol transfer ke CS dibawah ini, atau hubungi kami di 1500920."
+CC-13,695-701-708-740,"高优冲突
+逾期罚息与本息减免口径三方打架（完全不可减免 vs 仅减罚息且须一次结清 vs 可减本息罚息）
+872-898-993-364 称贷款逾期罚息无法减免；872-891-986-247 / 695-1515-1516-916 / 289-1852-1853-1232 称逾期后仅可申请减免罚息（不含本金利息）且获批须当场一次性结清；而 695-701-708-740 却建议用户联系客服申请账单、罚息或利息减免（keringanan tagihan dan denda atau bunga）。","Konflik prioritas tinggi
+Cakupan pengurangan denda, bunga, atau tagihan
+872-898-993-364 menyatakan denda tidak dapat dikurangi. 872-891-986-247, 695-1515-1516-916 dan 289-1852-1853-1232 membatasi keringanan pada denda dengan pelunasan sekaligus setelah disetujui. 695-701-708-740 menyebut pengajuan keringanan tagihan, denda atau bunga.","☐ 已修改 / Direvisi
+☐ 已复核 / Ditinjau
+
+修订内容 / Perubahan
+
+适用条件 / Syarat",Collection,Kesulitan melunasi cicilan tagihan ,Saya kesulitan untuk pembayaran cicilan agar lunas,"Kula bantu informasikan terkait dengan keluhan yang Kakak alami dalam melunasi cicilan tagihan, Kula sarankan Kakak untuk mengajukan keringanan tagihan dan denda atau bunga tagihan dengan menghubungi Kami melalui Live Chat/Hotline di 1500920 agar dapat dibantu prosesnya oleh tim terkait.",
+CC-14,289-1572-948,"高优冲突
+SLIK OJK 官网链接新旧不一（含失效链接），且合作放款银行名单三处不一致
+① 289-1572-948 给出已废弃的 konsumen.ojk.go.id/minisitedplk/registrasi（且把平台内信用分误答为查央行征信），而 1321-1323-1329-576 / 1321-1777-1778-1195 为现行 idebku.ojk.go.id；② 征信报送合作银行在 1321-1325-1331-578 列 4 家（含 Supra），1321-1910-1911-1260（AFI）列 5 家（含 Shinhan/CIMB Niaga），1321-1916-1917-1264（ASI）列 6 家（含 Permata/SuperBank）。","Konflik prioritas tinggi
+Tautan SLIK dan daftar bank mitra berbeda
+289-1572-948 memberikan konsumen.ojk.go.id/minisitedplk/registrasi, yang ditandai lama, dan menyamakan kredit poin internal dengan SLIK. 1321-1323-1329-576 dan 1321-1777-1778-1195 mencantumkan idebku.ojk.go.id. Daftar bank memuat empat nama pada 1321-1325-1331-578 (termasuk Supra), lima nama pada 1321-1910-1911-1260 untuk AFI (termasuk Shinhan dan CIMB Niaga), serta enam nama pada 1321-1916-1917-1264 untuk ASI (termasuk Permata dan SuperBank).","☐ 已修改 / Direvisi
+☐ 已复核 / Ditinjau
+
+修订内容 / Perubahan
+
+适用条件 / Syarat",Pengajuan limit/kredit poin,Cek kredit poin,Berapa kredit point saya // Berapa kredit point saya // Saya mau cek kredit poin,"Kula informasikan ya, Kak bahwa untuk mengetahui nilai Skor Kredit, Kakak dapat melakukan pengecekan pada SLIK OJK. Berikut panduan atau cara mendapatkan data SLIK ya, Kak :
+Link Poster : 
+https://drive.google.com/file/d/1lf9Sy8Q9aMQoQy7_Mdpj1g3F-KQP1j2s/view?usp=sharing  ","Kula informasikan, Kakak dapat melakukan pengecekan kredit poin Kakak pada SLIK OJK, berikut panduan untuk mendapatkan SLIK nya : 
+
+1. Pemohon SLIK melakukan registrasi melalui laman : https://konsumen.ojk.go.id/minisitedplk/registrasi
+2. Pemohon SLIK memilih ""Jenis Pemohon"" dan tanggal antrian
+3. Pemohon SLIK mengisi seluruh kolom pada halaman dengan lengkap dan benar sesuai dengan identitas pemohon SLIK yang dilampirkan
+4. Pemohon SLIK wajib mengunggah (upload) foto/scan dokumen asli yang dibutuhkan 
+a. KTP untuk debitur WNI
+b. Paspor untuk debitur WNA
+5. Setelah registrasi pengisian formular SLIK secara online, Pemohon SLIK akan menerima bukti registrasi antrian melalui email yang didaftarkan
+6. OJK akan melakukan pemeriksaan data, Apabila data telah sesuai, Pemohon SLIK akan memperoleh e-mail validasi dari OJK paling lama H-3 dari tanggal antrian."
+CC-14,1321-1323-1329-576,"高优冲突
+SLIK OJK 官网链接新旧不一（含失效链接），且合作放款银行名单三处不一致
+① 289-1572-948 给出已废弃的 konsumen.ojk.go.id/minisitedplk/registrasi（且把平台内信用分误答为查央行征信），而 1321-1323-1329-576 / 1321-1777-1778-1195 为现行 idebku.ojk.go.id；② 征信报送合作银行在 1321-1325-1331-578 列 4 家（含 Supra），1321-1910-1911-1260（AFI）列 5 家（含 Shinhan/CIMB Niaga），1321-1916-1917-1264（ASI）列 6 家（含 Permata/SuperBank）。","Konflik prioritas tinggi
+Tautan SLIK dan daftar bank mitra berbeda
+289-1572-948 memberikan konsumen.ojk.go.id/minisitedplk/registrasi, yang ditandai lama, dan menyamakan kredit poin internal dengan SLIK. 1321-1323-1329-576 dan 1321-1777-1778-1195 mencantumkan idebku.ojk.go.id. Daftar bank memuat empat nama pada 1321-1325-1331-578 (termasuk Supra), lima nama pada 1321-1910-1911-1260 untuk AFI (termasuk Shinhan dan CIMB Niaga), serta enam nama pada 1321-1916-1917-1264 untuk ASI (termasuk Permata dan SuperBank).","☐ 已修改 / Direvisi
+☐ 已复核 / Ditinjau
+
+修订内容 / Perubahan
+
+适用条件 / Syarat",SLIK,Cara mendapatkan SLIK OJK,Bagaimana cara mendapatkan SLIK OJK?,"Kula bantu informasikan apabila Kakak ingin mendapatkan SLIK OJK atau BI Checking, Kakak dapat mengunjungi tautan berikut:
+
+https://www.ojk.go.id/id/kanal/perbankan/Documents/Pages/Sistem-Layanan-Informasi-Keuangan-SLIK/Tata%20Cara%20Permohonan%20Informasi%20Debitur%20SLIK%20Online%20pada%20Aplikasi%20iDebku.pdf 
+
+
+Selain itu, jika Kakak mengalami kesulitan dalam proses mendapatkan SLIK OJK Kakak juga dapat menghubungi """"Kontak OJK 157"""" di nomor 157 atau layanan Whatsapp OJK di 081 157 157 157.","Kula informasikan, Kakak bisa mendapatkan SLIK OJK dengan cara berikut ini:
+1. Pemohon SLIK melakukan registrasi melalui laman : https://idebku.ojk.go.id/ 
+2. Pemohon SLIK memilih ""Jenis Pemohon"" dan tanggal antrian
+3. Pemohon SLIK mengisi seluruh kolom pada halaman dengan lengkap dan benar sesuai dengan identitas pemohon SLIK yang dilampirkan
+4. Pemohon SLIK wajib mengunggah (upload) foto/scan dokumen asli yang dibutuhkan 
+a. KTP untuk debitur WNI
+b. Paspor untuk debitur WNA
+5. Setelah registrasi pengisian formular SLIK secara online, Pemohon SLIK akan menerima bukti registrasi antrian melalui email yang didaftarkan
+6. OJK akan melakukan pemeriksaan data, Apabila data telah sesuai, Pemohon SLIK akan memperoleh e-mail validasi dari OJK paling lama H-3 dari tanggal antrian."
+CC-14,1321-1777-1778-1195,"高优冲突
+SLIK OJK 官网链接新旧不一（含失效链接），且合作放款银行名单三处不一致
+① 289-1572-948 给出已废弃的 konsumen.ojk.go.id/minisitedplk/registrasi（且把平台内信用分误答为查央行征信），而 1321-1323-1329-576 / 1321-1777-1778-1195 为现行 idebku.ojk.go.id；② 征信报送合作银行在 1321-1325-1331-578 列 4 家（含 Supra），1321-1910-1911-1260（AFI）列 5 家（含 Shinhan/CIMB Niaga），1321-1916-1917-1264（ASI）列 6 家（含 Permata/SuperBank）。","Konflik prioritas tinggi
+Tautan SLIK dan daftar bank mitra berbeda
+289-1572-948 memberikan konsumen.ojk.go.id/minisitedplk/registrasi, yang ditandai lama, dan menyamakan kredit poin internal dengan SLIK. 1321-1323-1329-576 dan 1321-1777-1778-1195 mencantumkan idebku.ojk.go.id. Daftar bank memuat empat nama pada 1321-1325-1331-578 (termasuk Supra), lima nama pada 1321-1910-1911-1260 untuk AFI (termasuk Shinhan dan CIMB Niaga), serta enam nama pada 1321-1916-1917-1264 untuk ASI (termasuk Permata dan SuperBank).","☐ 已修改 / Direvisi
+☐ 已复核 / Ditinjau
+
+修订内容 / Perubahan
+
+适用条件 / Syarat",SLIK,Cara cek BI Checking,Bagaimana cara cek BI Checking?,"Kula bantu informasikan apabila Kakak ingin mendapatkan SLIK OJK atau BI Checking, Kakak dapat mengunjungi tautan berikut:
+
+https://www.ojk.go.id/id/kanal/perbankan/Documents/Pages/Sistem-Layanan-Informasi-Keuangan-SLIK/Tata%20Cara%20Permohonan%20Informasi%20Debitur%20SLIK%20Online%20pada%20Aplikasi%20iDebku.pdf 
+
+
+Selain itu, jika Kakak mengalami kesulitan dalam proses mendapatkan SLIK OJK Kakak juga dapat menghubungi """"Kontak OJK 157"""" di nomor 157 atau layanan Whatsapp OJK di 081 157 157 157.","Kula bantu informasikan apabila Kakak ingin mendapatkan SLIK OJK atau BI Checking, Kakak dapat mengikuti panduan berikut : 
+
+1. Pemohon SLIK melakukan registrasi melalui laman : https://idebku.ojk.go.id/
+2. Pemohon SLIK memilih """"Jenis Pemohon"""" dan tanggal antrian
+3. Pemohon SLIK mengisi seluruh kolom pada halaman dengan lengkap dan benar sesuai dengan identitas pemohon SLIK yang dilampirkan
+4. Pemohon SLIK wajib mengunggah (upload) foto/scan dokumen asli yang dibutuhkan 
+a. KTP untuk debitur WNI
+b. Paspor untuk debitur WNA
+5. Setelah registrasi pengisian formular SLIK secara online, Pemohon SLIK akan menerima bukti registrasi antrian melalui email yang didaftarkan
+6. OJK akan melakukan pemeriksaan data, Apabila data telah sesuai, Pemohon SLIK akan memperoleh e-mail validasi dari OJK paling lama H-3 dari tanggal antrian."
+CC-14,1321-1325-1331-578,"高优冲突
+SLIK OJK 官网链接新旧不一（含失效链接），且合作放款银行名单三处不一致
+① 289-1572-948 给出已废弃的 konsumen.ojk.go.id/minisitedplk/registrasi（且把平台内信用分误答为查央行征信），而 1321-1323-1329-576 / 1321-1777-1778-1195 为现行 idebku.ojk.go.id；② 征信报送合作银行在 1321-1325-1331-578 列 4 家（含 Supra），1321-1910-1911-1260（AFI）列 5 家（含 Shinhan/CIMB Niaga），1321-1916-1917-1264（ASI）列 6 家（含 Permata/SuperBank）。","Konflik prioritas tinggi
+Tautan SLIK dan daftar bank mitra berbeda
+289-1572-948 memberikan konsumen.ojk.go.id/minisitedplk/registrasi, yang ditandai lama, dan menyamakan kredit poin internal dengan SLIK. 1321-1323-1329-576 dan 1321-1777-1778-1195 mencantumkan idebku.ojk.go.id. Daftar bank memuat empat nama pada 1321-1325-1331-578 (termasuk Supra), lima nama pada 1321-1910-1911-1260 untuk AFI (termasuk Shinhan dan CIMB Niaga), serta enam nama pada 1321-1916-1917-1264 untuk ASI (termasuk Permata dan SuperBank).","☐ 已修改 / Direvisi
+☐ 已复核 / Ditinjau
+
+修订内容 / Perubahan
+
+适用条件 / Syarat",SLIK,Laporan SLIK OJK tidak sesuai,"Mengapa pelapor yang tertera di SLIK saya bukan berasal dari Akulaku, namun disebutkan bahwa riwayat tagihan tersebut berasal dari Akulaku?","Akulaku bekerjasama dengan beberapa bank, yaitu BNC, Shinhan, OCBC, Ganesha, CTBC, dan Permata. Apabila keterangan pelapor di SLIK Anda tertera salah satu nama bank yang sudah disebutkan, maka terdapat kemungkinan bahwa bank tersebut mewakili tagihan yang dimiliki di Akulaku. Namun, apabila tidak tertera nama bank yang sudah disebutkan di keterangan pelapor, maka dapat dipastikan bahwa tagihan tersebut bukan tagihan Akulaku.","Kula informasikan bahwa Akulaku bekerjasama dengan beberapa bank channeling, yaitu Bank Neo Commerce (BNC), Supra, CTBC, dan Ganesha. Apabila di keterangan pelapor Kakak tertera salah satu nama bank yang sudah disebutkan, maka terdapat kemungkinan bahwa channel tersebut mewakili tagihan Kakak yang dimiliki di Akulaku. Namun, apabila tidak tertera nama bank yang sudah disebutkan di keterangan pelapor, maka dapat dipastikan bahwa tagihan tersebut bukanlah tagihan Akulaku."
+CC-14,1321-1910-1911-1260,"高优冲突
+SLIK OJK 官网链接新旧不一（含失效链接），且合作放款银行名单三处不一致
+① 289-1572-948 给出已废弃的 konsumen.ojk.go.id/minisitedplk/registrasi（且把平台内信用分误答为查央行征信），而 1321-1323-1329-576 / 1321-1777-1778-1195 为现行 idebku.ojk.go.id；② 征信报送合作银行在 1321-1325-1331-578 列 4 家（含 Supra），1321-1910-1911-1260（AFI）列 5 家（含 Shinhan/CIMB Niaga），1321-1916-1917-1264（ASI）列 6 家（含 Permata/SuperBank）。","Konflik prioritas tinggi
+Tautan SLIK dan daftar bank mitra berbeda
+289-1572-948 memberikan konsumen.ojk.go.id/minisitedplk/registrasi, yang ditandai lama, dan menyamakan kredit poin internal dengan SLIK. 1321-1323-1329-576 dan 1321-1777-1778-1195 mencantumkan idebku.ojk.go.id. Daftar bank memuat empat nama pada 1321-1325-1331-578 (termasuk Supra), lima nama pada 1321-1910-1911-1260 untuk AFI (termasuk Shinhan dan CIMB Niaga), serta enam nama pada 1321-1916-1917-1264 untuk ASI (termasuk Permata dan SuperBank).","☐ 已修改 / Direvisi
+☐ 已复核 / Ditinjau
+
+修订内容 / Perubahan
+
+适用条件 / Syarat",SLIK,Pelapor yang tertera di SLIK tidak sesuai (AFI),Kenapa pelapor yang tertera di SLIK bukan berasal dari Akulaku tapi disebutkan dari Akulaku?,"Kula informasikan bahwa Akulaku bekerjasama dengan beberapa bank channeling, yaitu Bank Neo Commerce (BNC), Shinhan, Ganesha, CTBC, dan CIMB Niaga. Apabila di keterangan pelapor Kakak tertera salah satu nama bank yang sudah disebutkan, maka terdapat kemungkinan bahwa channel tersebut mewakili tagihan Kakak yang dimiliki di Akulaku. Namun, apabila tidak tertera nama bank yang sudah disebutkan di keterangan pelapor, maka dapat dipastikan bahwa tagihan tersebut bukanlah tagihan Akulaku.",
+CC-14,1321-1916-1917-1264,"高优冲突
+SLIK OJK 官网链接新旧不一（含失效链接），且合作放款银行名单三处不一致
+① 289-1572-948 给出已废弃的 konsumen.ojk.go.id/minisitedplk/registrasi（且把平台内信用分误答为查央行征信），而 1321-1323-1329-576 / 1321-1777-1778-1195 为现行 idebku.ojk.go.id；② 征信报送合作银行在 1321-1325-1331-578 列 4 家（含 Supra），1321-1910-1911-1260（AFI）列 5 家（含 Shinhan/CIMB Niaga），1321-1916-1917-1264（ASI）列 6 家（含 Permata/SuperBank）。","Konflik prioritas tinggi
+Tautan SLIK dan daftar bank mitra berbeda
+289-1572-948 memberikan konsumen.ojk.go.id/minisitedplk/registrasi, yang ditandai lama, dan menyamakan kredit poin internal dengan SLIK. 1321-1323-1329-576 dan 1321-1777-1778-1195 mencantumkan idebku.ojk.go.id. Daftar bank memuat empat nama pada 1321-1325-1331-578 (termasuk Supra), lima nama pada 1321-1910-1911-1260 untuk AFI (termasuk Shinhan dan CIMB Niaga), serta enam nama pada 1321-1916-1917-1264 untuk ASI (termasuk Permata dan SuperBank).","☐ 已修改 / Direvisi
+☐ 已复核 / Ditinjau
+
+修订内容 / Perubahan
+
+适用条件 / Syarat",SLIK,Pelapor yang tertera di SLIK tidak sesuai (ASI),Kenapa pelapor yang tertera di SLIK bukan berasal dari Akulaku tapi disebutkan dari Akulaku?,"Kula informasikan bahwa Akulaku bekerjasama dengan beberapa bank channeling, yaitu Bank Neo Commerce (BNC), Shinhan, Ganesha, CTBC, Permata dan SuperBank. Apabila di keterangan pelapor Kakak tertera salah satu nama bank yang sudah disebutkan, maka terdapat kemungkinan bahwa channel tersebut mewakili tagihan Kakak yang dimiliki di Akulaku. Namun, apabila tidak tertera nama bank yang sudah disebutkan di keterangan pelapor, maka dapat dipastikan bahwa tagihan tersebut bukanlah tagihan Akulaku.",
+CC-15,289-1525-1526-921,"高优冲突
+BPKB 车抵贷取消渠道、合作资方名单（漏列 TAF）、最低车龄（2011 vs 2007）及原件要求冲突
+① 取消申请：289-1525-1526-921 提供专属 WA Delia 081196300028 和邮箱 bpkbloan@akulaku.com，而 289-2073-2075-1381 称须找联系过您的合作资方专员取消；② 合作资方总览 289-1946-1947-1279 漏列 TAF（1388 有 TAF 专条）；③ 车龄总览 1283 称乘用车要求 2011年+，但 BFI（1386）支持 2009年+、WOM（1389）支持 2007年+；④ 1384/1386 机翻错误将质押原件写成 salinan dokumen asli（原件复印件）。","Konflik prioritas tinggi
+Kanal pembatalan, daftar mitra, tahun kendaraan, dan dokumen asli
+289-1525-1526-921 mengarahkan ke WA Delia 081196300028 atau bpkbloan@akulaku.com. 289-2073-2075-1381 meminta menghubungi petugas mitra yang menangani permohonan. Daftar 1279 tidak mencantumkan TAF meskipun ada entri 1388. Entri 1283 menyebut mobil mulai tahun 2011, BFI pada 1386 mulai 2009, dan WOM pada 1389 mulai 2007. Entri 1384 dan 1386 menulis salinan dokumen asli sehingga status dokumen yang harus diserahkan menjadi tidak jelas.","☐ 已修改 / Direvisi
+☐ 已复核 / Ditinjau
+
+修订内容 / Perubahan
+
+适用条件 / Syarat",Pinjaman,Batalkan pengajuan Pinjaman pakai BPKP,Bagaimana caranya untuk batalkan pengajuan Pinjaman pakai BPKP di Akulaku?,"Kula informasikan bahwa pengajuan pinjaman dengan agunan BPKB di Akulaku tidak dapat dibatalkan. Sehingga, Kula sarankan Kakak untuk mempertimbangkan kembali pengajuan pinjamannya sebelum mengajukan pinjaman dengan agunan BPKB di Akulaku.","Kula informasikan, terkait pembatalan pengajuan pinjaman agunan BPKB, silakan untuk menghubungi tim kami di Whatsapp atas nama Delia 081196300028 atau email bpkbloan@akulaku.com ya, kak."
+CC-15,289-2073-2075-1381,"高优冲突
+BPKB 车抵贷取消渠道、合作资方名单（漏列 TAF）、最低车龄（2011 vs 2007）及原件要求冲突
+① 取消申请：289-1525-1526-921 提供专属 WA Delia 081196300028 和邮箱 bpkbloan@akulaku.com，而 289-2073-2075-1381 称须找联系过您的合作资方专员取消；② 合作资方总览 289-1946-1947-1279 漏列 TAF（1388 有 TAF 专条）；③ 车龄总览 1283 称乘用车要求 2011年+，但 BFI（1386）支持 2009年+、WOM（1389）支持 2007年+；④ 1384/1386 机翻错误将质押原件写成 salinan dokumen asli（原件复印件）。","Konflik prioritas tinggi
+Kanal pembatalan, daftar mitra, tahun kendaraan, dan dokumen asli
+289-1525-1526-921 mengarahkan ke WA Delia 081196300028 atau bpkbloan@akulaku.com. 289-2073-2075-1381 meminta menghubungi petugas mitra yang menangani permohonan. Daftar 1279 tidak mencantumkan TAF meskipun ada entri 1388. Entri 1283 menyebut mobil mulai tahun 2011, BFI pada 1386 mulai 2009, dan WOM pada 1389 mulai 2007. Entri 1384 dan 1386 menulis salinan dokumen asli sehingga status dokumen yang harus diserahkan menjadi tidak jelas.","☐ 已修改 / Direvisi
+☐ 已复核 / Ditinjau
+
+修订内容 / Perubahan
+
+适用条件 / Syarat",Pinjaman BPKB,Pembatalan pengajuan pinjaman BPKB,Saya ingin membatalkan pengajuan pinjaman BPKB. Bagaimana caranya?,"Untuk membatalkan pengajuan, sampaikan permintaan kepada petugas mitra yang menghubungi anda melalui telepon atau WhatsApp. Pembatalan tidak dapat dilakukan langsung melalui chat ini untuk sementara waktu.",
+CC-15,289-1946-1947-1279,"高优冲突
+BPKB 车抵贷取消渠道、合作资方名单（漏列 TAF）、最低车龄（2011 vs 2007）及原件要求冲突
+① 取消申请：289-1525-1526-921 提供专属 WA Delia 081196300028 和邮箱 bpkbloan@akulaku.com，而 289-2073-2075-1381 称须找联系过您的合作资方专员取消；② 合作资方总览 289-1946-1947-1279 漏列 TAF（1388 有 TAF 专条）；③ 车龄总览 1283 称乘用车要求 2011年+，但 BFI（1386）支持 2009年+、WOM（1389）支持 2007年+；④ 1384/1386 机翻错误将质押原件写成 salinan dokumen asli（原件复印件）。","Konflik prioritas tinggi
+Kanal pembatalan, daftar mitra, tahun kendaraan, dan dokumen asli
+289-1525-1526-921 mengarahkan ke WA Delia 081196300028 atau bpkbloan@akulaku.com. 289-2073-2075-1381 meminta menghubungi petugas mitra yang menangani permohonan. Daftar 1279 tidak mencantumkan TAF meskipun ada entri 1388. Entri 1283 menyebut mobil mulai tahun 2011, BFI pada 1386 mulai 2009, dan WOM pada 1389 mulai 2007. Entri 1384 dan 1386 menulis salinan dokumen asli sehingga status dokumen yang harus diserahkan menjadi tidak jelas.","☐ 已修改 / Direvisi
+☐ 已复核 / Ditinjau
+
+修订内容 / Perubahan
+
+适用条件 / Syarat",Pinjaman BPKB,Mitra pembiayaan pinjaman BPKB,Siapa saja mitra pembiayaan pinjaman BPKB melalui Akulaku?,"Mitra pembiayaan BPKB Akulaku meliputi BFI Finance, WOM Finance, Adira Finance, dan Mandiri Utama Finance (MUF). Persyaratan tiap mitra dapat berbeda. Anda dapat melihat estimasi dana dan cicilan terlebih dahulu, lalu mengikuti petunjuk pengajuan: https://ec-mall.akulaku.com/basic/autoloan/valueEstimation?channelId=30001.",
+CC-15,289-2088-2089-1388,"高优冲突
+BPKB 车抵贷取消渠道、合作资方名单（漏列 TAF）、最低车龄（2011 vs 2007）及原件要求冲突
+① 取消申请：289-1525-1526-921 提供专属 WA Delia 081196300028 和邮箱 bpkbloan@akulaku.com，而 289-2073-2075-1381 称须找联系过您的合作资方专员取消；② 合作资方总览 289-1946-1947-1279 漏列 TAF（1388 有 TAF 专条）；③ 车龄总览 1283 称乘用车要求 2011年+，但 BFI（1386）支持 2009年+、WOM（1389）支持 2007年+；④ 1384/1386 机翻错误将质押原件写成 salinan dokumen asli（原件复印件）。","Konflik prioritas tinggi
+Kanal pembatalan, daftar mitra, tahun kendaraan, dan dokumen asli
+289-1525-1526-921 mengarahkan ke WA Delia 081196300028 atau bpkbloan@akulaku.com. 289-2073-2075-1381 meminta menghubungi petugas mitra yang menangani permohonan. Daftar 1279 tidak mencantumkan TAF meskipun ada entri 1388. Entri 1283 menyebut mobil mulai tahun 2011, BFI pada 1386 mulai 2009, dan WOM pada 1389 mulai 2007. Entri 1384 dan 1386 menulis salinan dokumen asli sehingga status dokumen yang harus diserahkan menjadi tidak jelas.","☐ 已修改 / Direvisi
+☐ 已复核 / Ditinjau
+
+修订内容 / Perubahan
+
+适用条件 / Syarat",Pinjaman BPKB,Persyaratan pinjaman BPKB mobil TAF,Apa persyaratan pinjaman BPKB mobil TAF melalui Akulaku?,"Rentang dana referensi: Rp15.000.000–Rp500.000.000. Maksimum adalah batas skema produk; dana individu tetap dinilai.
+Usia pemohon: 21–60 tahun.
+Tahun kendaraan: Produksi 2012 atau lebih baru.
+Merek yang didukung: BMW, CHEVROLET, DAIHATSU, DATSUN, HONDA, HYUNDAI, ISUZU, KIA, MAZDA, MITSUBISHI, NISSAN, SUZUKI, TOYOTA.
+Dokumen: BPKB boleh atas nama sendiri, orang lain, atau badan usaha, dengan bukti kepemilikan. Dokumen wajib: KTP, BPKB, STNK, dan kendaraan.
+Bentuk dokumen yang diserahkan, kelayakan kendaraan, dan skema individu mengikuti halaman serta konfirmasi mitra.
+Cek skema kendaraan di halaman estimasi:
+https://ec-mall.akulaku.com/basic/autoloan/valueEstimation?channelId=30001",
+CC-15,289-1956-1957-1283,"高优冲突
+BPKB 车抵贷取消渠道、合作资方名单（漏列 TAF）、最低车龄（2011 vs 2007）及原件要求冲突
+① 取消申请：289-1525-1526-921 提供专属 WA Delia 081196300028 和邮箱 bpkbloan@akulaku.com，而 289-2073-2075-1381 称须找联系过您的合作资方专员取消；② 合作资方总览 289-1946-1947-1279 漏列 TAF（1388 有 TAF 专条）；③ 车龄总览 1283 称乘用车要求 2011年+，但 BFI（1386）支持 2009年+、WOM（1389）支持 2007年+；④ 1384/1386 机翻错误将质押原件写成 salinan dokumen asli（原件复印件）。","Konflik prioritas tinggi
+Kanal pembatalan, daftar mitra, tahun kendaraan, dan dokumen asli
+289-1525-1526-921 mengarahkan ke WA Delia 081196300028 atau bpkbloan@akulaku.com. 289-2073-2075-1381 meminta menghubungi petugas mitra yang menangani permohonan. Daftar 1279 tidak mencantumkan TAF meskipun ada entri 1388. Entri 1283 menyebut mobil mulai tahun 2011, BFI pada 1386 mulai 2009, dan WOM pada 1389 mulai 2007. Entri 1384 dan 1386 menulis salinan dokumen asli sehingga status dokumen yang harus diserahkan menjadi tidak jelas.","☐ 已修改 / Direvisi
+☐ 已复核 / Ditinjau
+
+修订内容 / Perubahan
+
+适用条件 / Syarat",Pinjaman BPKB,Batas tahun kendaraan untuk pinjaman BPKB,Apakah kendaraan yang sudah tua masih dapat digunakan untuk mengajukan pinjaman BPKB?,"Batas tahun kendaraan berbeda menurut jenis dan skema. Ada skema untuk mobil penumpang, SUV, dan minibus produksi 2011 atau lebih baru; skema umum untuk pick-up dan truk niaga mensyaratkan 2017 atau lebih baru. Ada skema motor untuk produksi 2012 atau lebih baru. Angka ini hanya referensi awal, bukan berarti semua kendaraan memenuhi syarat. Gunakan tahun produksi, bukan tahun pembelian. Isi merek, tipe, dan tahun produksi di halaman estimasi untuk melihat skema, dana, dan cicilan: https://ec-mall.akulaku.com/basic/autoloan/valueEstimation?channelId=30001. Hasil akhir mengikuti persetujuan.",
+CC-15,289-2084-2085-1386,"高优冲突
+BPKB 车抵贷取消渠道、合作资方名单（漏列 TAF）、最低车龄（2011 vs 2007）及原件要求冲突
+① 取消申请：289-1525-1526-921 提供专属 WA Delia 081196300028 和邮箱 bpkbloan@akulaku.com，而 289-2073-2075-1381 称须找联系过您的合作资方专员取消；② 合作资方总览 289-1946-1947-1279 漏列 TAF（1388 有 TAF 专条）；③ 车龄总览 1283 称乘用车要求 2011年+，但 BFI（1386）支持 2009年+、WOM（1389）支持 2007年+；④ 1384/1386 机翻错误将质押原件写成 salinan dokumen asli（原件复印件）。","Konflik prioritas tinggi
+Kanal pembatalan, daftar mitra, tahun kendaraan, dan dokumen asli
+289-1525-1526-921 mengarahkan ke WA Delia 081196300028 atau bpkbloan@akulaku.com. 289-2073-2075-1381 meminta menghubungi petugas mitra yang menangani permohonan. Daftar 1279 tidak mencantumkan TAF meskipun ada entri 1388. Entri 1283 menyebut mobil mulai tahun 2011, BFI pada 1386 mulai 2009, dan WOM pada 1389 mulai 2007. Entri 1384 dan 1386 menulis salinan dokumen asli sehingga status dokumen yang harus diserahkan menjadi tidak jelas.","☐ 已修改 / Direvisi
+☐ 已复核 / Ditinjau
+
+修订内容 / Perubahan
+
+适用条件 / Syarat",Pinjaman BPKB,Persyaratan pinjaman BPKB mobil BFI,Apa persyaratan pinjaman BPKB mobil BFI melalui Akulaku?,"Rentang dana referensi: Rp10.000.000–Rp2.000.000.000. Maksimum adalah batas skema produk; dana individu tetap dinilai.
+Usia pemohon: 21–60 tahun.
+Tahun kendaraan: Produksi 2009 atau lebih baru.
+Merek yang didukung: CHEVROLET, DAIHATSU, HINO, HONDA, HYUNDAI, ISUZU, KIA, MAZDA, MITSUBISHI, NISSAN, SUZUKI, TOYOTA.
+Dokumen: STNK boleh atas nama sendiri atau orang lain dengan masa berlaku minimal 2 tahun; tunggakan pajak dipotong dari pinjaman. BPKB: salinan dokumen asli dan milik pemohon. Dokumen wajib: KTP, BPKB, STNK, dan kendaraan.
+Pelat hanya hitam atau kuning; tidak menerima pelat merah, taksi, atau ambulans.
+Bentuk dokumen yang diserahkan, kelayakan kendaraan, dan skema individu mengikuti halaman serta konfirmasi mitra.
+Cek skema kendaraan di halaman estimasi:
+https://ec-mall.akulaku.com/basic/autoloan/valueEstimation?channelId=30001",
+CC-15,289-2090-2091-1389,"高优冲突
+BPKB 车抵贷取消渠道、合作资方名单（漏列 TAF）、最低车龄（2011 vs 2007）及原件要求冲突
+① 取消申请：289-1525-1526-921 提供专属 WA Delia 081196300028 和邮箱 bpkbloan@akulaku.com，而 289-2073-2075-1381 称须找联系过您的合作资方专员取消；② 合作资方总览 289-1946-1947-1279 漏列 TAF（1388 有 TAF 专条）；③ 车龄总览 1283 称乘用车要求 2011年+，但 BFI（1386）支持 2009年+、WOM（1389）支持 2007年+；④ 1384/1386 机翻错误将质押原件写成 salinan dokumen asli（原件复印件）。","Konflik prioritas tinggi
+Kanal pembatalan, daftar mitra, tahun kendaraan, dan dokumen asli
+289-1525-1526-921 mengarahkan ke WA Delia 081196300028 atau bpkbloan@akulaku.com. 289-2073-2075-1381 meminta menghubungi petugas mitra yang menangani permohonan. Daftar 1279 tidak mencantumkan TAF meskipun ada entri 1388. Entri 1283 menyebut mobil mulai tahun 2011, BFI pada 1386 mulai 2009, dan WOM pada 1389 mulai 2007. Entri 1384 dan 1386 menulis salinan dokumen asli sehingga status dokumen yang harus diserahkan menjadi tidak jelas.","☐ 已修改 / Direvisi
+☐ 已复核 / Ditinjau
+
+修订内容 / Perubahan
+
+适用条件 / Syarat",Pinjaman BPKB,Persyaratan pinjaman BPKB mobil WOM,Apa persyaratan pinjaman BPKB mobil WOM melalui Akulaku?,"Rentang dana referensi: Rp20.000.000–Rp500.000.000. Maksimum adalah batas skema produk; dana individu tetap dinilai.
+Usia pemohon: 21–60 tahun.
+Tahun kendaraan: Mobil penumpang produksi 2007 atau lebih baru; kendaraan niaga 2017 atau lebih baru.
+Merek yang didukung: BMW, CHEVROLET, DAIHATSU, DATSUN, FORD, HONDA, HYUNDAI, ISUZU, KIA, MAZDA, MINI, MITSUBISHI, NISSAN, SUZUKI, TOYOTA, WULING.
+Dokumen: Tidak ada persyaratan khusus untuk STNK dan BPKB. Dokumen wajib: KTP, KK, BPKB, STNK, dan kendaraan.
+Bentuk dokumen yang diserahkan, kelayakan kendaraan, dan skema individu mengikuti halaman serta konfirmasi mitra.
+Cek skema kendaraan di halaman estimasi:
+https://ec-mall.akulaku.com/basic/autoloan/valueEstimation?channelId=30001",
+CC-15,289-2080-2081-1384,"高优冲突
+BPKB 车抵贷取消渠道、合作资方名单（漏列 TAF）、最低车龄（2011 vs 2007）及原件要求冲突
+① 取消申请：289-1525-1526-921 提供专属 WA Delia 081196300028 和邮箱 bpkbloan@akulaku.com，而 289-2073-2075-1381 称须找联系过您的合作资方专员取消；② 合作资方总览 289-1946-1947-1279 漏列 TAF（1388 有 TAF 专条）；③ 车龄总览 1283 称乘用车要求 2011年+，但 BFI（1386）支持 2009年+、WOM（1389）支持 2007年+；④ 1384/1386 机翻错误将质押原件写成 salinan dokumen asli（原件复印件）。","Konflik prioritas tinggi
+Kanal pembatalan, daftar mitra, tahun kendaraan, dan dokumen asli
+289-1525-1526-921 mengarahkan ke WA Delia 081196300028 atau bpkbloan@akulaku.com. 289-2073-2075-1381 meminta menghubungi petugas mitra yang menangani permohonan. Daftar 1279 tidak mencantumkan TAF meskipun ada entri 1388. Entri 1283 menyebut mobil mulai tahun 2011, BFI pada 1386 mulai 2009, dan WOM pada 1389 mulai 2007. Entri 1384 dan 1386 menulis salinan dokumen asli sehingga status dokumen yang harus diserahkan menjadi tidak jelas.","☐ 已修改 / Direvisi
+☐ 已复核 / Ditinjau
+
+修订内容 / Perubahan
+
+适用条件 / Syarat",Pinjaman BPKB,Persyaratan pinjaman BPKB mobil Adira,Apa persyaratan pinjaman BPKB mobil Adira melalui Akulaku?,"Rentang dana referensi: Rp30.000.000–Rp500.000.000. Maksimum adalah batas skema produk; dana individu tetap dinilai.
+Usia pemohon: 21–60 tahun.
+Tahun kendaraan: Mobil penumpang produksi 2012 atau lebih baru; kendaraan niaga 2017 atau lebih baru.
+Merek yang didukung: BMW, CHERY, CHEVROLET, CITROEN, DAIHATSU, DATSUN, DONGFENG, FORD, HONDA, HYUNDAI, ISUZU, KIA, LEXUS, MAZDA, MERCEDES, MITSUBISHI, NISSAN, SUZUKI, TOYOTA, WULING.
+Dokumen: STNK berlaku dengan pajak dan pelat aktif, serta NPWP. BPKB: salinan dokumen asli; jika BPKB sudah diterima, faktur asli perlu dilampirkan. Dokumen wajib lainnya: KTP, KK, BPKB, STNK, dan kendaraan untuk pemeriksaan.
+Bentuk dokumen yang diserahkan, kelayakan kendaraan, dan skema individu mengikuti halaman serta konfirmasi mitra.
+Cek skema kendaraan di halaman estimasi:
+https://ec-mall.akulaku.com/basic/autoloan/valueEstimation?channelId=30001",
+CC-16,872-894-989-305,"高优冲突
+同场景重复建条且分流动作冲突（一侧自助回复 transfer_cs=0，另一侧强制转人工 transfer_cs=1）
+① 获取 VA 还款码：872-894-989-305（cs=0 自助教程）与 872-947-1042-747（同名场景 cs=1 强制转人工）完全撞车；② 无法用额度买话费：289-1566-1567-945（cs=1）与 289-1566-1567-995（同名分类 cs=0）并存；③ 快递丢件：1-11-48-864（cs=0）与 1-11-49-865（cs=1）话术一字不差（均要求先找快递公司拿报案号）；④ Lazada PayLater 被拒：74-169-276-815（cs=1）与 74-180-287-850（cs=0 且错贴网银/信用卡模板）撞车。","Konflik prioritas tinggi
+Skenario ganda memiliki konfigurasi pengalihan berbeda
+Kode VA: 872-894-989-305 mandiri, 872-947-1042-747 lewat petugas. Pembelian pulsa dengan limit: 289-1566-1567-945 lewat petugas, 289-1566-1567-995 mandiri. Paket hilang: 1-11-48-864 dan 1-11-49-865 sama-sama meminta nomor laporan kurir, dengan pengalihan berbeda. Penolakan Lazada PayLater: 74-169-276-815 lewat petugas, 74-180-287-850 mandiri dengan templat bank atau kartu kredit yang salah.","☐ 已修改 / Direvisi
+☐ 已复核 / Ditinjau
+
+修订内容 / Perubahan
+
+适用条件 / Syarat",Installment/Payment Gateway,Permintaan kode pembayaran tagihan,Bagaimana cara meminta kode pembayaran tagihan cicilan?,"Cara meminta kode VA/melakukan pembayaran menggunakan kode VA melalui aplikasi:
+1. Masuk ke halaman ""PayLater"".
+2. Pilih ""Tagihanku"" untuk melakukan pembayaran tagihan yang dimiliki.
+3. Pilih ""Bayar Sekarang"" untuk tagihan yang ada.
+4. Kakak akan masuk ke halaman Pembayaran dan akan melihat jumlah tagihan yang harus dibayar. Pada halaman Pembayaran, klik ""Bayar Sekarang""
+5. Selanjutnya, Kakak akan diarahkan ke Halaman Pembayaran dan Kakak dapat memilih kode VA yang ingin digunakan untuk melakukan pembayaran. Pilih salah satu metode pembayaran bank transfer yang sesuai dengan metode pembayaran yang Kakak ingin lakukan.
+6. Setelah memilih metode pembayaran bank transfer yang sesuai, tekan ""Konfirmasi"".
+7. Selanjutnya, Kakak akan masuk ke halaman Akun Virtual dimana Kakak akan mendapatkan informasi kode VA bank yang telah Kakak pilih.
+8. Tekan ""Copy"" untuk menyalin kode VA dan lakukan pembayaran sesuai instruksi.","Kula bantu informasikan berikut langkah-langkah membayar tagihan menggunakan nomor VA (Virtual Account) melalui aplikasi Akulaku:
+
+1. Masuk ke halaman ""PayLater"".
+2. Pilih ""Tagihanku"" untuk melakukan pembayaran tagihan yang dimiliki.
+3. Pilih ""Bayar Sekarang"".
+4. Kakak akan masuk ke halaman Pembayaran dan akan melihat jumlah tagihan yang harus dibayar. Pada halaman Pembayaran, klik ""Bayar Sekarang"".
+5. Selanjutnya, Kakak akan diarahkan ke Halaman Pembayaran dan Kakak dapat memilih nomor VA yang ingin digunakan untuk melakukan pembayaran. Pilih salah satu metode pembayaran bank transfer yang sesuai dengan metode pembayaran yang Kakak ingin lakukan.
+6. Setelah memilih metode pembayaran bank transfer yang sesuai, tekan ""Konfirmasi"".
+7. Selanjutnya, Kakak akan masuk ke halaman Akun Virtual dimana Kakak akan mendapatkan informasi nomor VA bank yang telah Kakak pilih.
+8. Tekan ""Copy"" untuk menyalin nomor VA dan lakukan pembayaran sesuai instruksi.
+
+Kula informasikan untuk nomor VA hanya berlaku 24 jam, sehingga mohon untuk segera melakukan pembayaran.
+"
+CC-16,872-947-1042-747,"高优冲突
+同场景重复建条且分流动作冲突（一侧自助回复 transfer_cs=0，另一侧强制转人工 transfer_cs=1）
+① 获取 VA 还款码：872-894-989-305（cs=0 自助教程）与 872-947-1042-747（同名场景 cs=1 强制转人工）完全撞车；② 无法用额度买话费：289-1566-1567-945（cs=1）与 289-1566-1567-995（同名分类 cs=0）并存；③ 快递丢件：1-11-48-864（cs=0）与 1-11-49-865（cs=1）话术一字不差（均要求先找快递公司拿报案号）；④ Lazada PayLater 被拒：74-169-276-815（cs=1）与 74-180-287-850（cs=0 且错贴网银/信用卡模板）撞车。","Konflik prioritas tinggi
+Skenario ganda memiliki konfigurasi pengalihan berbeda
+Kode VA: 872-894-989-305 mandiri, 872-947-1042-747 lewat petugas. Pembelian pulsa dengan limit: 289-1566-1567-945 lewat petugas, 289-1566-1567-995 mandiri. Paket hilang: 1-11-48-864 dan 1-11-49-865 sama-sama meminta nomor laporan kurir, dengan pengalihan berbeda. Penolakan Lazada PayLater: 74-169-276-815 lewat petugas, 74-180-287-850 mandiri dengan templat bank atau kartu kredit yang salah.","☐ 已修改 / Direvisi
+☐ 已复核 / Ditinjau
+
+修订内容 / Perubahan
+
+适用条件 / Syarat",Installment/Payment Gateway,Permintaan kode pembayaran tagihan,Bagaimana untuk minta nomor pembayaran Angsuran?,"Kula bantu informasikan terkait dengan pertanyaan yang Kakak ajukan, apabila Kakak ingin meminta kode pembayaran atas tagihan yang dimiliki, Aku sarankan Kakak untuk menghubungi Kami melalui Live Chat/Hotline di 1500 920 agar dapat dibantu pengecekan dan dibuatkan kode pembayaran VA oleh tim terkait.","Kula bantu informasikan terkait dengan pertanyaan yang Kakak ajukan, apabila Kakak ingin meminta kode pembayaran atas tagihan yang dimiliki, Kula sarankan Kakak untuk menghubungi Kami melalui Live Chat/Hotline di 1500920 agar dapat dibantu pengecekan dan dibuatkan kode pembayaran VA oleh tim terkait."
+CC-16,289-1566-1567-945,"高优冲突
+同场景重复建条且分流动作冲突（一侧自助回复 transfer_cs=0，另一侧强制转人工 transfer_cs=1）
+① 获取 VA 还款码：872-894-989-305（cs=0 自助教程）与 872-947-1042-747（同名场景 cs=1 强制转人工）完全撞车；② 无法用额度买话费：289-1566-1567-945（cs=1）与 289-1566-1567-995（同名分类 cs=0）并存；③ 快递丢件：1-11-48-864（cs=0）与 1-11-49-865（cs=1）话术一字不差（均要求先找快递公司拿报案号）；④ Lazada PayLater 被拒：74-169-276-815（cs=1）与 74-180-287-850（cs=0 且错贴网银/信用卡模板）撞车。","Konflik prioritas tinggi
+Skenario ganda memiliki konfigurasi pengalihan berbeda
+Kode VA: 872-894-989-305 mandiri, 872-947-1042-747 lewat petugas. Pembelian pulsa dengan limit: 289-1566-1567-945 lewat petugas, 289-1566-1567-995 mandiri. Paket hilang: 1-11-48-864 dan 1-11-49-865 sama-sama meminta nomor laporan kurir, dengan pengalihan berbeda. Penolakan Lazada PayLater: 74-169-276-815 lewat petugas, 74-180-287-850 mandiri dengan templat bank atau kartu kredit yang salah.","☐ 已修改 / Direvisi
+☐ 已复核 / Ditinjau
+
+修订内容 / Perubahan
+
+适用条件 / Syarat",Pengajuan limit/kredit poin,Tidak bisa beli pulsa dengan cicilan,Kenapa saya beli pulsa dan ingin menggunakan cicilan tidak bisa? /// Kenapa beli pulsa tidak bisa pakai limit? /// kenapa tidak bisa beli pulsa menggunakan limit cicilan? /// Kenapa saya tidak bisa kredit pulsa?,"Sebelumnya, mohon maaf atas ketidaknyamanannya ya, Kak. Kula bantu informasikan terkait dengan kendala yang Kakak alami dimana Kakak tidak dapat menggunakan limit Paylater, Kula sarankan Kakak untuk menghubungi Kami melalui Live Chat/Hotline di 1500920 agar dapat dibantu pengecekan lebih lanjut.","Mohon maaf untuk jenis permasalahan ini memerlukan validasi verifikasi lebih lanjut dan untuk melindungi keamanan akun, Kakak bisa klik tombol transfer ke CS dibawah ini, atau hubungi kami di 1500920."
+CC-16,289-1566-1567-995,"高优冲突
+同场景重复建条且分流动作冲突（一侧自助回复 transfer_cs=0，另一侧强制转人工 transfer_cs=1）
+① 获取 VA 还款码：872-894-989-305（cs=0 自助教程）与 872-947-1042-747（同名场景 cs=1 强制转人工）完全撞车；② 无法用额度买话费：289-1566-1567-945（cs=1）与 289-1566-1567-995（同名分类 cs=0）并存；③ 快递丢件：1-11-48-864（cs=0）与 1-11-49-865（cs=1）话术一字不差（均要求先找快递公司拿报案号）；④ Lazada PayLater 被拒：74-169-276-815（cs=1）与 74-180-287-850（cs=0 且错贴网银/信用卡模板）撞车。","Konflik prioritas tinggi
+Skenario ganda memiliki konfigurasi pengalihan berbeda
+Kode VA: 872-894-989-305 mandiri, 872-947-1042-747 lewat petugas. Pembelian pulsa dengan limit: 289-1566-1567-945 lewat petugas, 289-1566-1567-995 mandiri. Paket hilang: 1-11-48-864 dan 1-11-49-865 sama-sama meminta nomor laporan kurir, dengan pengalihan berbeda. Penolakan Lazada PayLater: 74-169-276-815 lewat petugas, 74-180-287-850 mandiri dengan templat bank atau kartu kredit yang salah.","☐ 已修改 / Direvisi
+☐ 已复核 / Ditinjau
+
+修订内容 / Perubahan
+
+适用条件 / Syarat",,,,,
+CC-16,1-11-48-864,"高优冲突
+同场景重复建条且分流动作冲突（一侧自助回复 transfer_cs=0，另一侧强制转人工 transfer_cs=1）
+① 获取 VA 还款码：872-894-989-305（cs=0 自助教程）与 872-947-1042-747（同名场景 cs=1 强制转人工）完全撞车；② 无法用额度买话费：289-1566-1567-945（cs=1）与 289-1566-1567-995（同名分类 cs=0）并存；③ 快递丢件：1-11-48-864（cs=0）与 1-11-49-865（cs=1）话术一字不差（均要求先找快递公司拿报案号）；④ Lazada PayLater 被拒：74-169-276-815（cs=1）与 74-180-287-850（cs=0 且错贴网银/信用卡模板）撞车。","Konflik prioritas tinggi
+Skenario ganda memiliki konfigurasi pengalihan berbeda
+Kode VA: 872-894-989-305 mandiri, 872-947-1042-747 lewat petugas. Pembelian pulsa dengan limit: 289-1566-1567-945 lewat petugas, 289-1566-1567-995 mandiri. Paket hilang: 1-11-48-864 dan 1-11-49-865 sama-sama meminta nomor laporan kurir, dengan pengalihan berbeda. Penolakan Lazada PayLater: 74-169-276-815 lewat petugas, 74-180-287-850 mandiri dengan templat bank atau kartu kredit yang salah.","☐ 已修改 / Direvisi
+☐ 已复核 / Ditinjau
+
+修订内容 / Perubahan
+
+适用条件 / Syarat",Merchant Online,Produk hilang di jasa kirim,Bagaimana jika produk Merchant Online hilang di jasa pengiriman/Ekspedisi?,"Mohon maaf atas ketidaknyamanannya. Jika produk hilang di jasa pengiriman, Kula sarankan Kakak untuk dapat menghubungi pihak jasa pengiriman terlebih dahulu dengan memberikan informasi nomor resi pengiriman yang tercantum di aplikasi Akulaku. Selanjutnya Kakak dapat meminta untuk nomor pelaporan dari kendala yang dialami. 
+Jika sudah mendapatkan nomor pelaporan dari pihak jasa pengiriman, Kakak dapat menghubungi CS Akulaku melalui Live Chat/Hotline di nomor 1500920.","Mohon maaf atas ketidaknyamanannya. Jika produk hilang di jasa pengiriman, Kula sarankan Kakak untuk dapat menghubungi pihak jasa pengiriman terlebih dahulu dengan memberikan informasi nomor resi pengiriman yang tercantum di aplikasi Akulaku. Selanjutnya Kakak dapat meminta untuk nomor pelaporan dari kendala yang dialami. 
+Jika kendala masih terjadi, silakan balas chat ini dengan ketik ""Hubungi CS Livechat"" untuk terhubung ke Customer Service atau hubungi Hotline 1500920."
+CC-16,1-11-49-865,"高优冲突
+同场景重复建条且分流动作冲突（一侧自助回复 transfer_cs=0，另一侧强制转人工 transfer_cs=1）
+① 获取 VA 还款码：872-894-989-305（cs=0 自助教程）与 872-947-1042-747（同名场景 cs=1 强制转人工）完全撞车；② 无法用额度买话费：289-1566-1567-945（cs=1）与 289-1566-1567-995（同名分类 cs=0）并存；③ 快递丢件：1-11-48-864（cs=0）与 1-11-49-865（cs=1）话术一字不差（均要求先找快递公司拿报案号）；④ Lazada PayLater 被拒：74-169-276-815（cs=1）与 74-180-287-850（cs=0 且错贴网银/信用卡模板）撞车。","Konflik prioritas tinggi
+Skenario ganda memiliki konfigurasi pengalihan berbeda
+Kode VA: 872-894-989-305 mandiri, 872-947-1042-747 lewat petugas. Pembelian pulsa dengan limit: 289-1566-1567-945 lewat petugas, 289-1566-1567-995 mandiri. Paket hilang: 1-11-48-864 dan 1-11-49-865 sama-sama meminta nomor laporan kurir, dengan pengalihan berbeda. Penolakan Lazada PayLater: 74-169-276-815 lewat petugas, 74-180-287-850 mandiri dengan templat bank atau kartu kredit yang salah.","☐ 已修改 / Direvisi
+☐ 已复核 / Ditinjau
+
+修订内容 / Perubahan
+
+适用条件 / Syarat",Produk Official Store,Produk hilang di jasa kirim produk official,Bagaimana jika produk Produk Official Store hilang di jasa pengiriman/Ekspedisi?,"Mohon maaf atas ketidaknyamanannya. Jika produk hilang di jasa pengiriman, kami sarankan Anda untuk dapat menghubungi pihak jasa pengiriman terlebih dahulu dengan memberikan informasi nomor resi pengiriman yang tercantum di aplikasi Akulaku. Selanjutnya Anda dapat meminta untuk nomor pelaporan dari kendala yang dialami. 
+Jika sudah mendapatkan nomor pelaporan dari pihak jasa pengiriman, Anda dapat menghubungi CS Akulaku melalui Live Chat atau Call Center di nomor 1500920.","Mohon maaf atas ketidaknyamanannya. Jika produk hilang di jasa pengiriman, Kula sarankan Kakak untuk dapat menghubungi pihak jasa pengiriman terlebih dahulu dengan memberikan informasi nomor resi pengiriman yang tercantum di aplikasi Akulaku. Selanjutnya Kakak dapat meminta untuk nomor pelaporan dari kendala yang dialami. 
+
+Jika kendala masih terjadi, silakan balas chat ini dengan ketik ""Hubungi CS Livechat"" untuk terhubung ke Customer Service atau hubungi Hotline 1500920.
+"
+CC-16,74-180-287-850,"高优冲突
+同场景重复建条且分流动作冲突（一侧自助回复 transfer_cs=0，另一侧强制转人工 transfer_cs=1）
+① 获取 VA 还款码：872-894-989-305（cs=0 自助教程）与 872-947-1042-747（同名场景 cs=1 强制转人工）完全撞车；② 无法用额度买话费：289-1566-1567-945（cs=1）与 289-1566-1567-995（同名分类 cs=0）并存；③ 快递丢件：1-11-48-864（cs=0）与 1-11-49-865（cs=1）话术一字不差（均要求先找快递公司拿报案号）；④ Lazada PayLater 被拒：74-169-276-815（cs=1）与 74-180-287-850（cs=0 且错贴网银/信用卡模板）撞车。","Konflik prioritas tinggi
+Skenario ganda memiliki konfigurasi pengalihan berbeda
+Kode VA: 872-894-989-305 mandiri, 872-947-1042-747 lewat petugas. Pembelian pulsa dengan limit: 289-1566-1567-945 lewat petugas, 289-1566-1567-995 mandiri. Paket hilang: 1-11-48-864 dan 1-11-49-865 sama-sama meminta nomor laporan kurir, dengan pengalihan berbeda. Penolakan Lazada PayLater: 74-169-276-815 lewat petugas, 74-180-287-850 mandiri dengan templat bank atau kartu kredit yang salah.","☐ 已修改 / Direvisi
+☐ 已复核 / Ditinjau
+
+修订内容 / Perubahan
+
+适用条件 / Syarat",Akulaku Paylater,Lazada Paylater/Rejected By Akulaku,Kenapa tidak bisa melakukan pembayaran Lazada Paylater keterangan Rejected By Akulaku?,"Mengenai kendala transaksi di Paylater, mungkin Kakak menghadapi situasi berikut:
+1. Halaman pembayaran tidak dapat memuat
+Mungkin karena jaringan tidak stabil, coba ubah WIFI atau gunakan data ponsel, dan klik di sini untuk membayar.
+Jika masih tidak dapat dimuat, server mungkin macet karena terlalu banyak pengguna saat ini. Silakan coba lagi nanti.
+
+2. Pembayaran Sibuk
+Saat mengkonfirmasi pesanan untuk masuk ke halaman pembayaran, Kakak harus menggunakan metode pembayaran apa pun untuk menyelesaikan pembayaran dalam 24 jam, pesanan akan ditutup secara otomatis dan pembayaran tidak dapat dilakukan. Kakak dapat memesan lagi untuk melanjutkan pembayaran.
+
+3. Sistem pembayaran gagal
+Langkah 1. Pastikan saldo rekening bank Kakak atau batas kartu kredit cukup untuk menutupi pembayaran.
+Langkah 2. Silakan coba beberapa kali atau lakukan pemesanan lagi.
+Langkah 3. Jika masih tidak dapat membayar, silakan hubungi CS masing-masing E-commerce untuk mendapatkan bantuan.","Kakak mungkin menghadapi beberapa situasi berikut:
+1. Halaman pembayaran tidak dapat memuat
+Hal ini mungkin disebabkan oleh jaringan internet. Silakan periksa jaringan, ganti ke wifi atau kuota dengan sinyal stabil. 
+
+2. Pembayaran Sibuk
+Dimohon menyelesaikan pembayaran dalam waktu 24 jam. Pesanan yang melebihi batas waktu akan ditutup secara otomatis. Silakan melakukan pemesanan ulang kemudian lakukan pembayaran.
+
+3. Sistem pembayaran gagal
+Langkah 1: Pastikan saldo rekening atau limit kartu kredit mencukupi.
+Langkah 2: Coba beberapa kali lagi atau pesan ulang.
+Langkah 3: Jika masih tidak dapat membayar, silakan hubungi CS masing-masing E-commerce untuk mendapatkan bantuan."
+CC-16,74-169-276-815,"高优冲突
+同场景重复建条且分流动作冲突（一侧自助回复 transfer_cs=0，另一侧强制转人工 transfer_cs=1）
+① 获取 VA 还款码：872-894-989-305（cs=0 自助教程）与 872-947-1042-747（同名场景 cs=1 强制转人工）完全撞车；② 无法用额度买话费：289-1566-1567-945（cs=1）与 289-1566-1567-995（同名分类 cs=0）并存；③ 快递丢件：1-11-48-864（cs=0）与 1-11-49-865（cs=1）话术一字不差（均要求先找快递公司拿报案号）；④ Lazada PayLater 被拒：74-169-276-815（cs=1）与 74-180-287-850（cs=0 且错贴网银/信用卡模板）撞车。","Konflik prioritas tinggi
+Skenario ganda memiliki konfigurasi pengalihan berbeda
+Kode VA: 872-894-989-305 mandiri, 872-947-1042-747 lewat petugas. Pembelian pulsa dengan limit: 289-1566-1567-945 lewat petugas, 289-1566-1567-995 mandiri. Paket hilang: 1-11-48-864 dan 1-11-49-865 sama-sama meminta nomor laporan kurir, dengan pengalihan berbeda. Penolakan Lazada PayLater: 74-169-276-815 lewat petugas, 74-180-287-850 mandiri dengan templat bank atau kartu kredit yang salah.","☐ 已修改 / Direvisi
+☐ 已复核 / Ditinjau
+
+修订内容 / Perubahan
+
+适用条件 / Syarat",Akulaku Paylater,Lazada Paylater tidak bisa digunakan,Kenapa Lazada Paylater saya tidak bisa di gunakan?,"Mengenai kendala transaksi di Paylater, mungkin Kakak menghadapi situasi berikut:
+1. Halaman pembayaran tidak dapat memuat
+Mungkin karena jaringan tidak stabil, coba ubah WIFI atau gunakan data ponsel, dan klik di sini untuk membayar.
+Jika masih tidak dapat dimuat, server mungkin macet karena terlalu banyak pengguna saat ini. Silakan coba lagi nanti.
+
+2. Pembayaran Sibuk
+Saat mengkonfirmasi pesanan untuk masuk ke halaman pembayaran, Kakak harus menggunakan metode pembayaran apa pun untuk menyelesaikan pembayaran dalam 24 jam, pesanan akan ditutup secara otomatis dan pembayaran tidak dapat dilakukan. Kakak dapat memesan lagi untuk melanjutkan pembayaran.
+
+3. Sistem pembayaran gagal
+Langkah 1. Pastikan saldo rekening bank Kakak atau batas kartu kredit cukup untuk menutupi pembayaran.
+Langkah 2. Silakan coba beberapa kali atau lakukan pemesanan lagi.
+Langkah 3. Jika masih tidak dapat membayar, silakan hubungi CS masing-masing E-commerce untuk mendapatkan bantuan.","Sebelumnya, mohon maaf atas ketidaknyamanannya ya, Kak. Jika Kakak tidak dapat menggunakan limit Paylater, silakan klik tombol ""Terhubung CS-Live chat"" dibawah ini untuk dilakukan pengecekan lebih lanjut ya Kak."
+CC-17,289-329-486-507,"口径不一
+跨产品同时借款规则与收款银行卡修改路径前后不一致
+① 289-329-486-507 包含“Dana Cicil 与 Pinjaman 能否同时借”问句却笼统回答“同一时间只能有一笔借款”，而 289-1479-1480-898 等明确 Dana Flexi 可与 Pinjaman/Dana Cicil 并存；② 289-362-519-568 称银行卡只能在发起借款申请流程中修改，而 289-363-520-569 仍给出旧版 Menu Kredit -> Fitur KTA -> Rekening Penerima 独立菜单路径。","Ketentuan berbeda
+Ketentuan meminjam lintas produk dan mengganti rekening
+289-329-486-507 menyebut hanya satu pinjaman dalam satu waktu pada pertanyaan Dana Cicil dan Pinjaman. 289-1479-1480-898 serta entri terkait menyebut Dana Flexi bisa berjalan bersama Pinjaman atau Dana Cicil. 289-362-519-568 membatasi penggantian rekening pada alur pengajuan. 289-363-520-569 masih menunjukkan menu tersendiri Kredit → Fitur KTA → Rekening Penerima.","☐ 已修改 / Direvisi
+☐ 已复核 / Ditinjau
+
+修订内容 / Perubahan
+
+适用条件 / Syarat",Pinjaman,Pinjaman secara bersamaan,Apakah bisa melakukan 2 pinjaman secara bersamaan?,"Maaf, tidak bisa. Untuk memaksimalkan keuntungan Kakak, hanya boleh ada satu pinjaman pada waktu yang bersamaan. Jika Kakak ingin mengajukan lagi, Kakak harus melunasi pinjaman sebelumnya.",
+CC-17,289-1479-1480-898,"口径不一
+跨产品同时借款规则与收款银行卡修改路径前后不一致
+① 289-329-486-507 包含“Dana Cicil 与 Pinjaman 能否同时借”问句却笼统回答“同一时间只能有一笔借款”，而 289-1479-1480-898 等明确 Dana Flexi 可与 Pinjaman/Dana Cicil 并存；② 289-362-519-568 称银行卡只能在发起借款申请流程中修改，而 289-363-520-569 仍给出旧版 Menu Kredit -> Fitur KTA -> Rekening Penerima 独立菜单路径。","Ketentuan berbeda
+Ketentuan meminjam lintas produk dan mengganti rekening
+289-329-486-507 menyebut hanya satu pinjaman dalam satu waktu pada pertanyaan Dana Cicil dan Pinjaman. 289-1479-1480-898 serta entri terkait menyebut Dana Flexi bisa berjalan bersama Pinjaman atau Dana Cicil. 289-362-519-568 membatasi penggantian rekening pada alur pengajuan. 289-363-520-569 masih menunjukkan menu tersendiri Kredit → Fitur KTA → Rekening Penerima.","☐ 已修改 / Direvisi
+☐ 已复核 / Ditinjau
+
+修订内容 / Perubahan
+
+适用条件 / Syarat",Pinjaman,Pengajuan pinjaman yang diajukan bersamaan dengan Dana Flexi,"Jika pengguna telah mengajukan Pinjaman atau Dana Cicil, apakah pengguna masih dapat mengajukan pinjaman Dana Flexi?",Ya. Dana Flexi dapat diajukan bersamaan dengan Pinjaman atau Dana Cicil.,
+CC-17,289-1507-1508-911,"口径不一
+跨产品同时借款规则与收款银行卡修改路径前后不一致
+① 289-329-486-507 包含“Dana Cicil 与 Pinjaman 能否同时借”问句却笼统回答“同一时间只能有一笔借款”，而 289-1479-1480-898 等明确 Dana Flexi 可与 Pinjaman/Dana Cicil 并存；② 289-362-519-568 称银行卡只能在发起借款申请流程中修改，而 289-363-520-569 仍给出旧版 Menu Kredit -> Fitur KTA -> Rekening Penerima 独立菜单路径。","Ketentuan berbeda
+Ketentuan meminjam lintas produk dan mengganti rekening
+289-329-486-507 menyebut hanya satu pinjaman dalam satu waktu pada pertanyaan Dana Cicil dan Pinjaman. 289-1479-1480-898 serta entri terkait menyebut Dana Flexi bisa berjalan bersama Pinjaman atau Dana Cicil. 289-362-519-568 membatasi penggantian rekening pada alur pengajuan. 289-363-520-569 masih menunjukkan menu tersendiri Kredit → Fitur KTA → Rekening Penerima.","☐ 已修改 / Direvisi
+☐ 已复核 / Ditinjau
+
+修订内容 / Perubahan
+
+适用条件 / Syarat",Pinjaman,Pengajuan Dana Flexi yang bersamaan dengan produk pinjaman lain,"Jika user sudah mengajukan dana flexi dan berhasil, lalu user ingin mengajukan Pinjaman/Dana Cicil, apakah bisa?","Bisa. Namun, untuk keberhasilan pinjaman dari pengguna bergantung pada skor kredit dari pengguna.",
+CC-17,289-362-519-568,"口径不一
+跨产品同时借款规则与收款银行卡修改路径前后不一致
+① 289-329-486-507 包含“Dana Cicil 与 Pinjaman 能否同时借”问句却笼统回答“同一时间只能有一笔借款”，而 289-1479-1480-898 等明确 Dana Flexi 可与 Pinjaman/Dana Cicil 并存；② 289-362-519-568 称银行卡只能在发起借款申请流程中修改，而 289-363-520-569 仍给出旧版 Menu Kredit -> Fitur KTA -> Rekening Penerima 独立菜单路径。","Ketentuan berbeda
+Ketentuan meminjam lintas produk dan mengganti rekening
+289-329-486-507 menyebut hanya satu pinjaman dalam satu waktu pada pertanyaan Dana Cicil dan Pinjaman. 289-1479-1480-898 serta entri terkait menyebut Dana Flexi bisa berjalan bersama Pinjaman atau Dana Cicil. 289-362-519-568 membatasi penggantian rekening pada alur pengajuan. 289-363-520-569 masih menunjukkan menu tersendiri Kredit → Fitur KTA → Rekening Penerima.","☐ 已修改 / Direvisi
+☐ 已复核 / Ditinjau
+
+修订内容 / Perubahan
+
+适用条件 / Syarat",Pinjaman,Cara ganti nomor rekening,Bagaimana cara mengganti nomor rekening?,"Halo Kak, Untuk informasi rekening bank hanya bisa diubah pada saat pengajuan pinjaman. Kula sarankan kakak selalu memperhatikan informasi bank saat pengajuan.","Halo Kak, Untuk informasi rekening bank hanya bisa diubah pada saat pengajuan pinjaman. Kula sarankan kakak selalu memperhatikan informasi bank saat pengajuan."
+CC-17,289-363-520-569,"口径不一
+跨产品同时借款规则与收款银行卡修改路径前后不一致
+① 289-329-486-507 包含“Dana Cicil 与 Pinjaman 能否同时借”问句却笼统回答“同一时间只能有一笔借款”，而 289-1479-1480-898 等明确 Dana Flexi 可与 Pinjaman/Dana Cicil 并存；② 289-362-519-568 称银行卡只能在发起借款申请流程中修改，而 289-363-520-569 仍给出旧版 Menu Kredit -> Fitur KTA -> Rekening Penerima 独立菜单路径。","Ketentuan berbeda
+Ketentuan meminjam lintas produk dan mengganti rekening
+289-329-486-507 menyebut hanya satu pinjaman dalam satu waktu pada pertanyaan Dana Cicil dan Pinjaman. 289-1479-1480-898 serta entri terkait menyebut Dana Flexi bisa berjalan bersama Pinjaman atau Dana Cicil. 289-362-519-568 membatasi penggantian rekening pada alur pengajuan. 289-363-520-569 masih menunjukkan menu tersendiri Kredit → Fitur KTA → Rekening Penerima.","☐ 已修改 / Direvisi
+☐ 已复核 / Ditinjau
+
+修订内容 / Perubahan
+
+适用条件 / Syarat",Pinjaman,Cara tambah nomor rekening,Bagaimana cara menambahkan nomor rekening?,"Berikut cara untuk menambahkan nomor rekening:
+1. Klik Menu Kredit, setelah berhasil masuk, silakan pilih menu “Kredit“. 
+2. Masuk ke Fitur KTA, setelah itu, pilihlah fitur “KTA“. 
+3. Klik Rekening Penerima, langkah berikutnya, klik pada bagian “Rekening Penerima“. 
+4. Klik Tambah Rekening Penerima, lalu tinggal klik “Tambah Rekening Penerima” dibagian bawah. 
+5. Masukkan Informasi Rekening Baru, selanjutnya, masukkan informasi rekening mulai dari nama bank dan nomor rekening. Jika sudah, klik “Tambah“.","Berikut cara untuk menambahkan nomor rekening:
+1. Klik Menu Keuangan, setelah berhasil masuk, silakan pilih menu “Pinjaman“. 
+2. Scroll kebawah pada menu ""Rekening penerima"". 
+3. Klik Rekening Penerima, langkah berikutnya, klik pada bagian “Rekening Penerima“. 
+4. Klik Tambah Rekening Penerima, lalu tinggal klik “Tambah Rekening Penerima” dibagian bawah. 
+5. Masukkan Informasi Rekening Baru, selanjutnya, masukkan informasi rekening mulai dari nama bank dan nomor rekening. Jika sudah, klik “Tambah“."
+CC-18,872-1760-1761-1183,"口径不一
+官方支持 VA 清单明确不含 Bank BSI / Bank DKI，但专项条目却让用户检查网络反复重试
+872-1760-1761-1183 明确列出仅支持 10 种 VA（不含 BSI 和 Bank DKI），但当用户反馈无法用 Bank BSI（872-1721-1775-1193）或 Bank DKI（872-1774-1776-1194）还款时，话术未告知不支持该行 VA，反而让用户“确保网络稳定并定期重试”。","Ketentuan berbeda
+Bank BSI dan Bank DKI tidak tercantum, tetapi diminta mencoba lagi
+872-1760-1761-1183 hanya mencantumkan sepuluh kanal VA dan tidak menyebut BSI atau Bank DKI. 872-1721-1775-1193 dan 872-1774-1776-1194 meminta pengguna memeriksa jaringan dan mencoba lagi tanpa menjelaskan cakupan bank.","☐ 已修改 / Direvisi
+☐ 已复核 / Ditinjau
+
+修订内容 / Perubahan
+
+适用条件 / Syarat",Installment/Payment Gateway,Tidak bisa bayar lewat Bank Jago,Kenapa tidak bisa bayar tagihan lewat Bank Jago?,"Sebelumnya, mohon maaf atas ketidaknyamanannya ya, Kak. Kula bantu informasikan saat ini Akulaku hanya mendukung pembayaran berikut:
+Dompet digital: Go-Pay, Ovo
+Virtual account: BCA VA, BNI VA, Mandiri VA, BRI VA, Permata VA, Danamon VA, CIMB VA, Maybank VA, BNC VA, BNC Pay
+Minimarket: Indomaret, Alfamart.",
+CC-18,872-1721-1775-1193,"口径不一
+官方支持 VA 清单明确不含 Bank BSI / Bank DKI，但专项条目却让用户检查网络反复重试
+872-1760-1761-1183 明确列出仅支持 10 种 VA（不含 BSI 和 Bank DKI），但当用户反馈无法用 Bank BSI（872-1721-1775-1193）或 Bank DKI（872-1774-1776-1194）还款时，话术未告知不支持该行 VA，反而让用户“确保网络稳定并定期重试”。","Ketentuan berbeda
+Bank BSI dan Bank DKI tidak tercantum, tetapi diminta mencoba lagi
+872-1760-1761-1183 hanya mencantumkan sepuluh kanal VA dan tidak menyebut BSI atau Bank DKI. 872-1721-1775-1193 dan 872-1774-1776-1194 meminta pengguna memeriksa jaringan dan mencoba lagi tanpa menjelaskan cakupan bank.","☐ 已修改 / Direvisi
+☐ 已复核 / Ditinjau
+
+修订内容 / Perubahan
+
+适用条件 / Syarat",Installment/Payment Gateway,Tidak bisa bayar lewat Bank BSI,Tidak bisa bayar lewat Bank BSI,"Sebelumnya, mohon maaf atas ketidaknyamanannya ya, Kak. Kula informasikan terkait dengan kendala yang Kakak alami dimana Kakak tidak dapat membayar tagihan melalui bank BSI, disarankan untuk mencoba secara berkala dan pastikan jaringan internet Kakak dalam kondisi stabil. Apabila kendala masih tetap terjadi, Kakak dapat menghubungi Kami melalui Live Chat/Hotline di 1500920 agar dapat dibantu pengecekan dan dibuatkan kode pembayaran VA oleh tim terkait. ","Sebelumnya, mohon maaf atas ketidaknyamanannya ya, Kak. Kula informasikan terkait dengan kendala yang Kakak alami dimana Kakak tidak dapat membayar tagihan melalui bank BSI, disarankan untuk mencoba secara berkala dan pastikan jaringan internet Kakak dalam kondisi stabil. Jika kendala masih terjadi, silakan balas chat ini dengan ketik ""Hubungi CS Livechat"" untuk terhubung ke Customer Service atau hubungi Hotline 1500920."
+CC-18,872-1774-1776-1194,"口径不一
+官方支持 VA 清单明确不含 Bank BSI / Bank DKI，但专项条目却让用户检查网络反复重试
+872-1760-1761-1183 明确列出仅支持 10 种 VA（不含 BSI 和 Bank DKI），但当用户反馈无法用 Bank BSI（872-1721-1775-1193）或 Bank DKI（872-1774-1776-1194）还款时，话术未告知不支持该行 VA，反而让用户“确保网络稳定并定期重试”。","Ketentuan berbeda
+Bank BSI dan Bank DKI tidak tercantum, tetapi diminta mencoba lagi
+872-1760-1761-1183 hanya mencantumkan sepuluh kanal VA dan tidak menyebut BSI atau Bank DKI. 872-1721-1775-1193 dan 872-1774-1776-1194 meminta pengguna memeriksa jaringan dan mencoba lagi tanpa menjelaskan cakupan bank.","☐ 已修改 / Direvisi
+☐ 已复核 / Ditinjau
+
+修订内容 / Perubahan
+
+适用条件 / Syarat",Installment/Payment Gateway,Tidak bisa bayar lewat Bank DKI,Tidak bisa bayar lewat Bank DKI,"Sebelumnya, mohon maaf atas ketidaknyamanannya ya, Kak. Kula informasikan terkait dengan kendala yang Kakak alami dimana Kakak tidak dapat membayar tagihan melalui bank DKI, disarankan untuk mencoba secara berkala dan pastikan jaringan internet Kakak dalam kondisi stabil. Apabila kendala masih tetap terjadi, Kakak dapat menghubungi Kami melalui Live Chat/Hotline di 1500920 agar dapat dibantu pengecekan dan dibuatkan kode pembayaran VA oleh tim terkait. ","Sebelumnya, mohon maaf atas ketidaknyamanannya ya, Kak. Kula informasikan terkait dengan kendala yang Kakak alami dimana Kakak tidak dapat membayar tagihan melalui bank DKI, disarankan untuk mencoba secara berkala dan pastikan jaringan internet Kakak dalam kondisi stabil. Jika kendala masih terjadi, silakan balas chat ini dengan ketik ""Hubungi CS Livechat"" untuk terhubung ke Customer Service atau hubungi Hotline 1500920."

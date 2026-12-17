@@ -1,0 +1,741 @@
+中文场景与审计依据,Skenario dan temuan audit,修订与复核 / Revisi,Checker,Decision,Note,ID,Script Code,Kategori 3 (ID),Background detail-ID,ID Example,ID Answer,NEW - ANSWER,_merge
+"答非所问/供应商张冠李戴
+修改 Digisign 电子签名绑定手机号
+分类明确为修改 Digisign 电子签名手机号（perihal tanda tangan elektronik Digisign），回答却引导用户去联系另一家竞争电子签供应商 PrivyID（assist@privy.id / privy.id）。","Jawaban meleset / Penyedia tertukar
+Ubah nomor pada Digisgn Tanda Tangan Elektronik
+Skenario perubahan nomor tanda tangan elektronik Digisign diarahkan ke penyedia lain, PrivyID (assist@privy.id / privy.id).","☐ 已修改 / Direvisi
+☐ 已复核 / Ditinjau
+
+修订内容 / Perubahan
+
+适用条件 / Syarat",,,,HR-01,1134-1138-1161-181,Tanda Tangan Elektronik,Ubah nomor pada Digisgn Tanda Tangan Elektronik,Bagaimana cara untuk melakukan perubahan nomor telepon pada tanda tangan elektronik?,Jika Anda ingin melakukan perubahan nomor telepon dan email yang terdaftar di privy id maka Anda bisa menghubung email assist@privy.id atau live chat di website https://privy.id/,Jika Kakak ingin melakukan perubahan nomor telepon dan email yang terdaftar di privy id maka Kakak bisa menghubungi Email assist@privy.id atau Live Chat di website https://privy.id/,both
+"答非所问/跨品类混入
+首付支付失败或超时后信用额度自动恢复规则
+相似问混入虚拟缴费 “交电费失败但信用额度未退回（gagal bayar tagihan listrik, limit belum kembali）”，而回答仅解释实物分期“首付（uang muka/DP）超 24 小时未付订单自动取消退额度”。","Jawaban meleset / Kategori tercampur
+Pembayaran gagal, limit kredit belum kembali
+Pertanyaan tentang pembayaran listrik gagal dan limit belum kembali tercampur. Jawaban hanya menjelaskan pembatalan pesanan barang setelah uang muka belum dibayar selama 24 jam.","☐ 已修改 / Direvisi
+☐ 已复核 / Ditinjau
+
+修订内容 / Perubahan
+
+适用条件 / Syarat",,,,HR-02,872-886-981-238,Installment/Payment Gateway,"Pembayaran gagal, limit kredit belum kembali",Pembayaran uang muka gagal tapi kenapa limit kredit belum kembali?,Kula informasikan jika pembayaran uang muka gagal atau tidak dilakukan pembayaran lebih dari 1x24 jam maka pesanan akan terbatalkan secara otomatis dan limit kredit akan kembali secara otomatis. Silakan melakukan pengecekan secara berkala.,Kula informasikan jika pembayaran uang muka gagal atau tidak dilakukan pembayaran lebih dari 1x24 jam maka pesanan akan terbatalkan secara otomatis dan limit kredit akan kembali secara otomatis. Silakan melakukan pengecekan secara berkala.,both
+"答非所问, 违背边界声明
+PayLater 交易未成功却扣额度 / 还款金额不同步
+ambiguity_boundary_id 限定为“还账单实付金额与系统记录不符，非支付失败”；但 32 条相似问中 30 条问的是 “购物交易被拒/失败/未收到货，为何 PayLater 信用额度已被扣减”，而答案只回一句“付款处理需 1x24 小时”。","Jawaban meleset, Di luar cakupan
+Pembayaran Akulaku Paylater tidak sesuai
+Cakupan adalah selisih nilai pembayaran tagihan dan catatan sistem. Tiga puluh dari 32 pertanyaan membahas limit terpotong saat transaksi ditolak, gagal, atau barang belum diterima. Jawaban hanya meminta menunggu 1×24 jam.","☐ 已修改 / Direvisi
+☐ 已复核 / Ditinjau
+
+修订内容 / Perubahan
+
+适用条件 / Syarat",,,,HR-03,872-890-985-243,Akulaku Paylater,Pembayaran Akulaku Paylater tidak sesuai,Bagaimana jika limit di aplikasi Akulaku sudah berkurang namun transaksi belum berhasil?,Mohon kesediannya untuk menunggu proses pembayaran 1x24 jam. Pembayaran akan terproses secara otomatis. Mohon dilakukan pengecekan secara berkala.,"Mohon maaf ya Kak, atas ketidaknyamanannya. Dapat diinformasikan bahwa proses pembayaran memakan waktu 1x24 jam. Kula sarankan Kakak untuk melakukan pengecekan secara berkala ya Kak.",both
+"安全与合规高危
+申请额度被拒：提示身份证号（NIK）已被注册
+当用户申请额度提示“身份证号 NIK 已被注册”时，话术竟建议用户 “使用之前未在 Akulaku 注册过的其他 NIK 身份证号申请（menggunakan data NIK yang belum digunakan）”——每位公民仅有一个法定 NIK，该建议形同诱导冒用他人身份证申贷。","Risiko keamanan dan kepatuhan tinggi
+Pengajuan limit kredit ditolak notif ""NIK telah terdaftar""
+Saat NIK sudah terdaftar, jawaban menyarankan memakai NIK lain yang belum terdaftar. Ini berisiko mendorong penggunaan identitas orang lain.","☐ 已修改 / Direvisi
+☐ 已复核 / Ditinjau
+
+修订内容 / Perubahan
+
+适用条件 / Syarat",,,,HR-04,289-298-452-246,Pengajuan limit/kredit poin,"Pengajuan limit kredit ditolak notif ""NIK telah terdaftar""",Kenapa pengajuan kredit ditolak karena NIK telah terdaftar?,"Penyebab dari ditolaknya pengajuan limit Akulaku Paylater Kakak kemungkinan terjadi karena data yang Kakak ajukan berupa NIK KTP sudah digunakan untuk mendaftar. Oleh sebab itu, Kula sarankan Kakak untuk menggunakan data NIK yang belum digunakan untuk mendaftar di aplikasi Akulaku sebelumnya. Sebagai informasi tambahan, satu data NIK hanya berlaku untuk satu akun saja.",,both
+"虚假动作承诺, 答非所问
+申请贷款延期还款与困难罚息减免材料（SKTM/PHK）
+① 用户问如何“延期/展期还款”，回答却套用人工坐席“罚息减免（需贫困/裁员/死亡证明且须一次性全额结清）”办单话术；② 配置 transfer_cs=0 无任何工单或转人工，却虚假承诺 “您的问题我将跟进并上报相关部门，请等待专人通过电话或邮件联系您”。","Janji tindak lanjut tanpa dukungan, Jawaban meleset
+Penundaan bayar tagihan Pinjaman
+Pengguna menanyakan penundaan, tetapi jawaban membahas keringanan denda dengan dokumen kemiskinan, PHK, atau kematian serta pelunasan sekaligus. Jawaban menjanjikan tindak lanjut meski tidak ada tiket atau pengalihan.","☐ 已修改 / Direvisi
+☐ 已复核 / Ditinjau
+
+修订内容 / Perubahan
+
+适用条件 / Syarat",,,,HR-05,872-891-986-247,Pinjaman,Penundaan bayar tagihan Pinjaman,Bagaimana cara untuk melakukan penundaan pembayaran tagihan Pinjaman/Dana cicil?,"Kami sarankan kepada Anda untuk melakukan negosiasi atau melakukan kesepakatan janji bayar dengan tim penagihan yang nantinya akan menghubungi Anda. Apabila Anda memiliki pertanyaan lain, silahkan hubungi hotline kami di nomor 021-1500920.","Mohon maaf sebelumnya, Kak. Aku informasikan bahwa keringanan hanya bisa memotong denda saja, tidak termasuk tagihan pokok ataupun bunganya. Apakah Kakak tetap bersedia untuk melanjutkan pengajuan keringanan/diskon denda? 
+
+Karena untuk saat ini aku sarankan Kakak untuk melakukan pembayaran secara menyicil terlebih dahulu dengan mengubah nominal pembayaran yang ingin Kakak bayarkan melalui aplikasi ya, Kak. Sebagai informasi tambahan, maka tagihan tetap harus dibayarkan disertai dengan denda yang berjalan.
+
+Namun jika Kakak bersedia, untuk menindaklanjuti kendala yang Kakak alami, mohon kesediaannya untuk menyediakan informasi berikut ini:
+- Surat keterangan tidak mampu (SKTM) dari Kelurahan atau Surat Pemutusan Hubungan Kerja (PHK) (salah satu saja)
+- Surat Kematian (untuk pemilik akun yang sudah meninggal dunia)
+
+Mohon untuk mengirimkan dokumen tersebut ke email collection.indonesia@akulaku.com.
+
+Sebagai informasi tambahan, apabila nantinya keringanan/diskon denda disetujui, maka Kakak perlu melakukan pembayaran secara lunas atas tagihan yang sudah diringankan. 
+
+Kendala yang dialami oleh Kakak akan Aku tindak lanjuti dan laporkan ke tim terkait. 
+Mohon untuk menunggu informasi lebih lanjut dari tim terkait yang akan menghubungi Kakak melalui telepon atau email.
+
+",both
+"答非所问/反诈缺失, 动作与话术冲突
+遭遇冒充官方要求向私人账户转账诈骗
+用户在转账前核实“有人冒充 Akulaku 让我还款到私人银行账户怎么办 / 官方会要求转私人账户吗”，话术未明确警告“切勿向私人账户转账”，反而假设用户已在 App 外付完钱并冷漠拒绝协助（Kula tidak bisa membantunya），同时却又配了 transfer_cs=1。","Jawaban meleset / Peringatan penipuan hilang, Tindakan dan jawaban bertentangan
+Terjadinya penipuan
+Pengguna ingin memeriksa permintaan pembayaran ke rekening pribadi sebelum transfer. Jawaban mengasumsikan pembayaran sudah terjadi dan menolak bantuan tanpa peringatan yang jelas. transfer_cs=1 tetap aktif.","☐ 已修改 / Direvisi
+☐ 已复核 / Ditinjau
+
+修订内容 / Perubahan
+
+适用条件 / Syarat",,,,HR-06,738-742-761-250,Keamanan Akun,Terjadinya penipuan,Ada yang mengatasnamakan Akulaku meminta untuk melakukan pembayaran tagihan ke rekening atas nama pribadi bagaimana mengatasinya?,"Jika Anda melakukan pembayaran diluar aplikasi Akulaku maka mohon maaf kami tidak bisa membantunya karena semua pengajuan, transaksi pesanan dan pembayaran hanya dilakukan di aplikasi Akulaku.","Jika Kakak melakukan pembayaran diluar aplikasi Akulaku maka mohon maaf Kula tidak bisa membantunya karena semua pengajuan, transaksi pesanan dan pembayaran hanya dilakukan di aplikasi Akulaku.",both
+"答非所问/贴错模板
+Shopee 订单已取消但账单状态未同步
+用户问的是“Shopee 订单已取消（dibatalkan）但为什么 Akulaku 还有账单”，回答却原样错贴了 Blibli 待支付模板：“请等待 1x24 小时以便您的付款成功处理（agar pembayaran Kakak berhasil diproses）”，后半句又突变为“若余额未退回”。","Jawaban meleset / Templat keliru
+Shopee - Status cancel tidak sesuai
+Pesanan Shopee dibatalkan tetapi tagihan masih tampil. Jawaban menyalin templat Blibli yang meminta menunggu pembayaran diproses, lalu membahas saldo yang belum kembali.","☐ 已修改 / Direvisi
+☐ 已复核 / Ditinjau
+
+修订内容 / Perubahan
+
+适用条件 / Syarat",,,,HR-07,74-96-203-335,Akulaku Paylater,Shopee - Status cancel tidak sesuai,Pesanan di Shopee sudah dibatalkan tapi kenapa di aplikasi Akulaku masih ada tagihannya.,"Kami informasikan untuk status pembayaran membutuhkan waktu 1x24 jam hingga terupdate. Mohon untuk menunggu agar pembayaran Anda berhasil diproses. Jika dalam waktu lebih dari 1x24 jam saldo anda belum kembali, silahkan hubungi Layanan Pelanggan kami melalui Livechat atau hotline di nomor 1500920.","Kula informasikan untuk status pembayaran membutuhkan waktu 1x24 jam hingga terupdate. Mohon untuk menunggu agar pembayaran Kakak berhasil diproses. Jika dalam waktu lebih dari 1x24 jam saldo Kakak belum kembali, silakan balas chat ini dengan ketik ""Hubungi CS Livechat"" untuk terhubung ke Customer Service atau hubungi Hotline 1500920.",both
+"安全与合规高危, 答非所问
+Tentang perizinan Collection
+用户仅一般性询问“Akulaku 催收人员是否有合法催收资质”，静态话术竟声称 “Kula 无权告知 Collectius 是否有合法资质，但您在 Akulaku 的账单已经移交给第三方催收机构 Collectius”，对普通咨询用户凭空捏造委外催收事实且拒绝确认合法资质。","Risiko keamanan dan kepatuhan tinggi, Jawaban meleset
+Tentang perizinan Collection
+Pertanyaan umum tentang legalitas penagih dijawab dengan klaim tanpa verifikasi bahwa tagihan telah diserahkan ke Collectius. Jawaban juga tidak mengonfirmasi legalitas penagih.","☐ 已修改 / Direvisi
+☐ 已复核 / Ditinjau
+
+修订内容 / Perubahan
+
+适用条件 / Syarat",,,,HR-08,695-696-703-492,Collection,Tentang perizinan Collection,Apakah pihak penagih memiliki izin resmi penagihan?,"Legal: Kami tidak memiliki kapasitas untuk memberitahu apakah Collectius memiliki izin resmi penagihan, akan tetapi, tagihan Anda yang tercatat pada aplikasi Akulaku telah beralih kepada Collectius.","Kula tidak memiliki kapasitas untuk memberitahu apakah Collectius memiliki izin resmi penagihan, akan tetapi, tagihan Kakak yang tercatat pada aplikasi Akulaku telah beralih kepada Collectius.",both
+"答非所问
+异常排障：提示 ""sebagian 商品超出限购数量""/“Voucher ini 用于 sementara tidak dapat digunakan”
+全部 4 条问题均在问下单报错 “部分商品超出限购数量（Sebagian produk melebihi batas pembelian）”，无一字提及优惠券；但回答只字不提限购原因，通篇解释“优惠券无法使用请检查网络，并建议尽快申请信用额度”。","Jawaban meleset
+Kendala notifikasi ""sebagian produk melebihi batas pembelian""/“Voucher ini untuk sementara tidak dapat digunakan”
+Keempat pertanyaan membahas batas jumlah pembelian. Jawaban beralih ke voucher, koneksi internet, dan pengajuan limit.","☐ 已修改 / Direvisi
+☐ 已复核 / Ditinjau
+
+修订内容 / Perubahan
+
+适用条件 / Syarat",,,,HR-09,823-839-870-499,Bug,"Kendala notifikasi ""sebagian produk melebihi batas pembelian""/“Voucher ini untuk sementara tidak dapat digunakan”","Kenapa saya tidak bisa membeli produk ini, sistem menampilkan “Sebagian produk melebihi batas pembelian”?","Untuk penggunaan voucher yang tidak dapat digunakan mohon untuk Kakak dapat memastikan jaringan ponsel, dipastikan untuk jaringan ponsel stabil. Untuk akun yang terkendala juga dapat mempengaruhi penggunaan voucher. Dipastikan voucher sesuai dengan pembelian anda. Jika kedepannya Kakak ingin membeli produk, kami sarankan Kakak segera melakukan pengajuan limit atau melakukan pembelian secara reguler. Dengan demikian akan meningkatkan kemungkinan sistem memulihkan keamanan dari akun.","Untuk penggunaan voucher yang tidak dapat digunakan mohon untuk Kakak dapat memastikan jaringan ponsel, dipastikan untuk jaringan ponsel stabil. Untuk akun yang terkendala juga dapat mempengaruhi penggunaan voucher. Dipastikan voucher sesuai dengan pembelian Kakak Jika kedepannya Kakak ingin membeli produk, Kula sarankan Kakak segera melakukan pengajuan limit atau melakukan pembelian secara reguler. Dengan demikian akan meningkatkan kemungkinan sistem memulihkan keamanan dari akun.",both
+"答非所问, 违背边界声明
+无法进行申请 kredit di App Akulaku
+ambiguity_boundary_id 明确限定为 “App 按钮失灵、闪退等技术故障导致无法发起授信申请，绝非系统评估被拒”；但答案全文却只讲“系统综合评估未通过，请确保 KTP 清晰、不戴墨镜口罩，24小时后重申”，与自身边界定义完全相反。","Jawaban meleset, Di luar cakupan
+Tidak bisa melakukan pengajuan kredit di aplikasi Akulaku
+Batas cakupan adalah gangguan aplikasi saat memulai pengajuan. Jawaban membahas hasil penolakan, foto KTP, aksesori saat verifikasi, dan pengajuan ulang setelah 24 jam.","☐ 已修改 / Direvisi
+☐ 已复核 / Ditinjau
+
+修订内容 / Perubahan
+
+适用条件 / Syarat",,,,HR-10,289-326-483-503,Pengajuan limit/kredit poin,Tidak bisa melakukan pengajuan kredit di aplikasi Akulaku,Mengapa tidak bisa mengajukan limit?,"Halo Kak, hal ini biasanya terjadi karena data yang dilampirkan kurang sesuai atau kurang jelas. Pastikan foto KTP terbaca jelas dan saat verifikasi wajah.
+
+Hasil verifikasi kredit merupakan proses otomatis sistem. Jika pengajuan belum berhasil, silakan coba kembali beberapa saat kemudian.","Kula informasikan jika pengajuan limit Kakak belum berhasil. Kula sarankan Kakak untuk memastikan semua data yang diberikan sudah benar dan sesuai, seperti
+
+- KTP Jelas (Tidak buram/ terpotong/rusak/tidak ada tambalan/ bukan salinan atau foto copy)
+- Memotret KTP melalui Aplikasi Akulaku (tidak mengunggah dari galeri foto) 
+- KTP Elektronik 
+- Data yang dimasukan pada saat pengajuan limit sudah sesuai dengan KTP (NIK, Nama lengkap, Tempat tanggal lahir, dll)  
+- Tidak menggunakan Aksesoris saat melakukan verifikasi wajah (kacamata hitam, masker, dll)
+
+Kula informasikan juga untuk pengajuan limit Akulaku Paylater merupakan hasil penilaian sistem dari kumpulan informasi data yang diberikan. Harap pastikan Kakak telah memberikan informasi yang benar ya, Kak. Bila pengajuan masih gagal kakak dapat mencoba untuk ajukan kembali dalam Waktu 1x24 jam atau hari berikutnya.",both
+"问答方向相反, 安全与合规高危
+Laporan SLIK OJK 不一致/不符
+答案仅解释“借了 Akulaku 为什么征信上报方显示 BNC/Supra 等合作银行”；但 26 条问题中有 20 多条问的是完全相反的高危盗名场景——“我从未用过 Akulaku，为什么 SLIK 征信上报人却写着 Akulaku / 已按时结清为何征信显示逾期”，且 transfer_cs=0 不转人工！","Arah pertanyaan dan jawaban berlawanan, Risiko keamanan dan kepatuhan tinggi
+Laporan SLIK OJK tidak sesuai
+Jawaban hanya menjelaskan pelaporan oleh mitra seperti BNC dan Supra. Lebih dari 20 dari 26 pertanyaan membahas pinjaman yang tidak dikenal atau keterlambatan yang keliru setelah pelunasan. transfer_cs=0 tidak mengalihkan kasus.","☐ 已修改 / Direvisi
+☐ 已复核 / Ditinjau
+
+修订内容 / Perubahan
+
+适用条件 / Syarat",,,,HR-11,1321-1325-1331-578,SLIK,Laporan SLIK OJK tidak sesuai,"Mengapa pelapor yang tertera di SLIK saya bukan berasal dari Akulaku, namun disebutkan bahwa riwayat tagihan tersebut berasal dari Akulaku?","Akulaku bekerjasama dengan beberapa bank, yaitu BNC, Shinhan, OCBC, Ganesha, CTBC, dan Permata. Apabila keterangan pelapor di SLIK Anda tertera salah satu nama bank yang sudah disebutkan, maka terdapat kemungkinan bahwa bank tersebut mewakili tagihan yang dimiliki di Akulaku. Namun, apabila tidak tertera nama bank yang sudah disebutkan di keterangan pelapor, maka dapat dipastikan bahwa tagihan tersebut bukan tagihan Akulaku.","Kula informasikan bahwa Akulaku bekerjasama dengan beberapa bank channeling, yaitu Bank Neo Commerce (BNC), Supra, CTBC, dan Ganesha. Apabila di keterangan pelapor Kakak tertera salah satu nama bank yang sudah disebutkan, maka terdapat kemungkinan bahwa channel tersebut mewakili tagihan Kakak yang dimiliki di Akulaku. Namun, apabila tidak tertera nama bank yang sudah disebutkan di keterangan pelapor, maka dapat dipastikan bahwa tagihan tersebut bukanlah tagihan Akulaku.",both
+"答非所问, 违背边界声明, 竞品污染
+申请 Paylater 失败
+答案与边界均针对“首次申请开通 PayLater 额度未获批（教拍 KTP 与人脸识别）”；但 104 条相似问中大量混入 “明明已有充足额度（sudah ada limit）但买商品/充话费结账失败” 以及竞品 Shopee SPayLater 失败问句。","Jawaban meleset, Di luar cakupan, Pertanyaan tentang pesaing tercampur
+Pengajuan Paylater gagal
+Jawaban membahas penolakan pengajuan pertama dan verifikasi identitas. Banyak dari 104 pertanyaan membahas transaksi gagal setelah pengguna memiliki limit atau masalah Shopee SPayLater.","☐ 已修改 / Direvisi
+☐ 已复核 / Ditinjau
+
+修订内容 / Perubahan
+
+适用条件 / Syarat",,,,HR-12,289-398-555-656,Pengajuan Limit/Kredit Poin,Pengajuan Paylater gagal,Kenapa pengajuan paylater gagal terus?,"Limit kredit Akulaku hanya dapat digunakan oleh beberapa pelanggan Akulaku beruntung yang terpilih. Jika Kakak terpilih dan masih mengalami kegagalan dalam pengajuan limit, hal ini seringkali disebabkan oleh beberapa penyebab sebagai berikut:
+
+- Data dan informasi yang diberikan belum sesuai, seperti ada kesalahan pengetikan data, foto KTP blur/terpotong, dan penggunaan aksesoris seperti kacamata hitam, masker, dll saat melakukan verifikasi wajah.
+- Tidak memenuhi kriteria berdasarkan aturan SEOK Nomor 19/SEOJK.06/2023 mengenai Penyelenggaraan Layanan Pendanaan Bersama Berbasis Teknologi Informasi, dimana Pengguna telah memiliki pinjaman aktif di/lebih dari tiga (3) Penyelenggara Layanan Pendanaan Bersama Berbasis Teknologi Informasi (LPBBTI) atau Peer-to-Peer (P2P).","Kula informasikan jika pengajuan limit Kakak belum berhasil. Kakak dapat memastikan semua data dan informasi yang diberikan sudah sesuai, seperti: 
+
+- KTP Jelas (Tidak buram/ terpotong/rusak/tidak ada tambalan/ bukan salinan atau foto copy)
+- Memotret KTP melalui Aplikasi Akulaku (tidak mengunggah dari galeri foto) 
+- KTP Elektronik 
+- Data yang dimasukan pada saat pengajuan limit sudah sesuai dengan KTP (NIK, Nama lengkap, Tempat tanggal lahir, dll)  
+- Tidak menggunakan Aksesoris saat melakukan verifikasi wajah (kacamata hitam, masker, dll)
+
+Kula informasikan juga untuk pengajuan limit Akulaku Paylater merupakan hasil penilaian sistem dari kumpulan informasi data yang diberikan. Harap pastikan Kakak telah memberikan informasi yang benar ya, Kak. Bila pengajuan masih gagal kakak dapat mencoba untuk ajukan kembali dalam Waktu 1x24 jam atau hari berikutnya.",both
+"答非所问
+区别对比：antara fitur QRIS KASPRO 与 Scan
+用户询问 “QRIS KASPRO 与 Scan 扫码功能有什么区别、额度来源是否相同”，回答只说“QRIS KASPRO 目前仅限受邀用户使用”，完全未回答两者区别（真正解释区别的内容在 74-157-264-787）。","Jawaban meleset
+Perbedaan antara fitur QRIS KASPRO dan Scan
+Pengguna menanyakan perbedaan dan sumber limit QRIS KASPRO dan Scan. Jawaban hanya menyebut pembatasan undangan. Penjelasan ada di 74-157-264-787.","☐ 已修改 / Direvisi
+☐ 已复核 / Ditinjau
+
+修订内容 / Perubahan
+
+适用条件 / Syarat",,,,HR-13,74-155-262-785,Akulaku Paylater,Perbedaan antara fitur QRIS KASPRO dan Scan,Perbedaan dari QRIS KASPRO dan Scan?,"Saat ini, penggunaan fitur QRIS KASPRO dibatasi dan hanya tersedia khusus untuk pelanggan yang terpilih saja.",,both
+"答非所问/贴错模板, 跨条规则矛盾
+Lazada Paylater/Rejected By Akulaku
+用户问在 Lazada 用 Lazada Paylater 报错风控拒绝 Rejected By Akulaku，回答却错贴了通用收银台故障模板，让用户 “确保银行卡存款余额或信用卡（kartu kredit）额度充足、24h内完成支付”，且与同场景转人工条目 74-169-276-815 冲突。","Jawaban meleset / Templat keliru, Ketentuan antarentri bertentangan
+Lazada Paylater/Rejected By Akulaku
+Penolakan Lazada PayLater dijawab dengan templat saldo bank, limit kartu kredit, dan tenggat 24 jam. Entri 74-169-276-815 mengalihkan skenario yang sama ke petugas.","☐ 已修改 / Direvisi
+☐ 已复核 / Ditinjau
+
+修订内容 / Perubahan
+
+适用条件 / Syarat",,,,HR-14,74-180-287-850,Akulaku Paylater,Lazada Paylater/Rejected By Akulaku,Kenapa tidak bisa melakukan pembayaran Lazada Paylater keterangan Rejected By Akulaku?,"Mengenai kendala transaksi di Paylater, mungkin Kakak menghadapi situasi berikut:
+1. Halaman pembayaran tidak dapat memuat
+Mungkin karena jaringan tidak stabil, coba ubah WIFI atau gunakan data ponsel, dan klik di sini untuk membayar.
+Jika masih tidak dapat dimuat, server mungkin macet karena terlalu banyak pengguna saat ini. Silakan coba lagi nanti.
+
+2. Pembayaran Sibuk
+Saat mengkonfirmasi pesanan untuk masuk ke halaman pembayaran, Kakak harus menggunakan metode pembayaran apa pun untuk menyelesaikan pembayaran dalam 24 jam, pesanan akan ditutup secara otomatis dan pembayaran tidak dapat dilakukan. Kakak dapat memesan lagi untuk melanjutkan pembayaran.
+
+3. Sistem pembayaran gagal
+Langkah 1. Pastikan saldo rekening bank Kakak atau batas kartu kredit cukup untuk menutupi pembayaran.
+Langkah 2. Silakan coba beberapa kali atau lakukan pemesanan lagi.
+Langkah 3. Jika masih tidak dapat membayar, silakan hubungi CS masing-masing E-commerce untuk mendapatkan bantuan.","Kakak mungkin menghadapi beberapa situasi berikut:
+1. Halaman pembayaran tidak dapat memuat
+Hal ini mungkin disebabkan oleh jaringan internet. Silakan periksa jaringan, ganti ke wifi atau kuota dengan sinyal stabil. 
+
+2. Pembayaran Sibuk
+Dimohon menyelesaikan pembayaran dalam waktu 24 jam. Pesanan yang melebihi batas waktu akan ditutup secara otomatis. Silakan melakukan pemesanan ulang kemudian lakukan pembayaran.
+
+3. Sistem pembayaran gagal
+Langkah 1: Pastikan saldo rekening atau limit kartu kredit mencukupi.
+Langkah 2: Coba beberapa kali lagi atau pesan ulang.
+Langkah 3: Jika masih tidak dapat membayar, silakan hubungi CS masing-masing E-commerce untuk mendapatkan bantuan.",both
+"答非所问/严重误导
+操作指南：还款/支付利息/利率 yang tertunggak
+用户询问 “能否先只还利息（不还本金）”，回答未告知不支持单独还息，反而直接给出常规账单 5 步还款流程，极易误导用户以为可以只还利息。","Jawaban meleset / Menyesatkan
+Cara bayar bunga yang tertunggak
+Pengguna ingin membayar bunga saja. Jawaban memberi lima langkah pembayaran tagihan biasa dan tidak menjelaskan bahwa bunga tidak dapat dibayar secara terpisah.","☐ 已修改 / Direvisi
+☐ 已复核 / Ditinjau
+
+修订内容 / Perubahan
+
+适用条件 / Syarat",,,,HR-15,872-1570-1571-947,Installment/Payment Gateway,Cara bayar bunga yang tertunggak,Bagaimana cara membayarkan bunga yang tertunggak // Bayar bunga yang menunggak //Mau bayar bunga yang nunggak,"Kula informasikan cara pembayaran tagihan melalui aplikasi sebagai berikut ya, Kak : 
+① Buka aplikasi Akulaku, masuk halaman Keuangan, klik ""Tagihanku"", pada halaman tagihan klik ""Repay Now/Bayar Sekarang"" untuk proses pembayaran.
+② Kakak juga bisa buka halaman Tagihanku klik ""Details"" lihat detail tagihan dan pilih pembayaran.
+③ Kakak juga bisa buka halaman Keuangan, klik ""Repay Now/ Bayar Sekarang"" untuk bayar cepat, dan membayar semua tagihan yang perlu dibayar pada saat bersamaan.
+
+Kakak dapat masuk di halaman ""Tagihan"", masuk ke ""Tagihanku"", temukan keterangan pembayaran, pilih metode pembayaran yang paling sesuai dengan Kakak, atau lewat toko/ alfamart, Virtual Account/VA bank untuk proses pembayaran.
+","Kula bantu informasikan berikut langkah-langkah membayar tagihan melalui aplikasi Akulaku:
+
+1. Masuk ke halaman ""Keuangan"".
+2. Pilih ""Tagihan Saya"" untuk melakukan pembayaran tagihan yang dimiliki.
+3. Pilih ""Bayar Sekarang"".
+4. Kakak akan masuk ke halaman Pembayaran dan akan melihat jumlah tagihan yang harus dibayar. Pada halaman Pembayaran, klik ""Bayar Sekarang"".
+5. Selanjutnya, Kakak akan diarahkan ke Halaman Pembayaran dan pilihlah metode pembayaran yang ingin Kakak gunakan, seperti Virtual Account/VA bank, E-Wallet, ataupun Alfamart/Indomaret untuk proses pembayaran.
+
+Kula informasikan untuk kode VA hanya berlaku 24 jam, sehingga mohon untuk segera melakukan pembayaran.",both
+"答非所问/概念张冠李戴, 失效链接
+查询信用分
+用户询问 “我的 Akulaku 信用分（kredit poin）是多少 / 如何提高信用分”，回答却教用户去印尼金管局申请 SLIK OJK 央行征信报告（央行征信根本不含平台内部信用分，且网址 konsumen.ojk.go.id/minisitedplk/registrasi 为旧失效链接）。","Jawaban meleset / Konsep tertukar, Tautan tidak aktif
+Cek kredit poin
+Pengguna menanyakan kredit poin Akulaku. Jawaban mengarahkan ke laporan SLIK OJK, yang tidak memuat skor internal Akulaku, dan memberikan tautan lama yang ditandai tidak aktif.","☐ 已修改 / Direvisi
+☐ 已复核 / Ditinjau
+
+修订内容 / Perubahan
+
+适用条件 / Syarat",,,,HR-16,289-1572-948,Pengajuan limit/kredit poin,Cek kredit poin,Berapa kredit point saya // Berapa kredit point saya // Saya mau cek kredit poin,"Kula informasikan ya, Kak bahwa untuk mengetahui nilai Skor Kredit, Kakak dapat melakukan pengecekan pada SLIK OJK. Berikut panduan atau cara mendapatkan data SLIK ya, Kak :
+Link Poster : 
+https://drive.google.com/file/d/1lf9Sy8Q9aMQoQy7_Mdpj1g3F-KQP1j2s/view?usp=sharing  ","Kula informasikan, Kakak dapat melakukan pengecekan kredit poin Kakak pada SLIK OJK, berikut panduan untuk mendapatkan SLIK nya : 
+
+1. Pemohon SLIK melakukan registrasi melalui laman : https://konsumen.ojk.go.id/minisitedplk/registrasi
+2. Pemohon SLIK memilih ""Jenis Pemohon"" dan tanggal antrian
+3. Pemohon SLIK mengisi seluruh kolom pada halaman dengan lengkap dan benar sesuai dengan identitas pemohon SLIK yang dilampirkan
+4. Pemohon SLIK wajib mengunggah (upload) foto/scan dokumen asli yang dibutuhkan 
+a. KTP untuk debitur WNI
+b. Paspor untuk debitur WNA
+5. Setelah registrasi pengisian formular SLIK secara online, Pemohon SLIK akan menerima bukti registrasi antrian melalui email yang didaftarkan
+6. OJK akan melakukan pemeriksaan data, Apabila data telah sesuai, Pemohon SLIK akan memperoleh e-mail validasi dari OJK paling lama H-3 dari tanggal antrian.",both
+"安全与合规高危, 跨产品混入
+操作指南：查询历史还款记录账单
+答案仅教查 PayLater 还款记录，但相似问混入了：① 疑似诈骗核实 ada chat melalui whatsap pribadi untuk meminta riwayat pembayaran apakah itu resmi（遇私人 WA 索要还款记录，机器人未警告无官方 WA，反而教如何导出记录给对方！）；② Dana Cicil 重复还款查账；③ 电费小票查询。","Risiko keamanan dan kepatuhan tinggi, Produk tercampur
+Cara cek riwayat pembayaran tagihan
+Panduan riwayat PayLater mencampur dugaan penipuan lewat WhatsApp pribadi, pembayaran ganda Dana Cicil, dan pencarian bukti bayar listrik. Tidak ada peringatan tentang permintaan riwayat dari kontak tidak resmi.","☐ 已修改 / Direvisi
+☐ 已复核 / Ditinjau
+
+修订内容 / Perubahan
+
+适用条件 / Syarat",,,,HR-17,289-1669-1670-999,Installment/Payment Gateway,Cara cek riwayat pembayaran tagihan,Mau cek riwayat pembayaran tagihan,"Kula informasikan berikut cara mengecek riwayat pembayaran tagihan Paylater pada aplikasi Akulaku:
+
+1. Masuk ke menu ""Keuangan""
+2. Klik ""Cek Tagihan""
+3. Lalu klik ""Riwayat Tagihan""
+4. Pilih ""Riwayat Tagihan Paylater""
+5. Klik ""Pembayaran"" kemudian Kakak akan masuk ke halaman Riwayat Pembayaran dan melihat riwayat pembayaran tagihan Paylater yang sudah Kakak lakukan.",,both
+"答非所问/死循环拒识
+查询账户评估状态（注：原答案错配为拒识重述话术）
+场景与问题非常明确（询问“账号评估进行中是什么意思 / 如何查看评估结果”），标准答案却被错配成兜底拒识话术：“抱歉 Kula 还没听懂，请再清楚地重复一遍您的问题”，导致用户重述后陷入死循环。","Jawaban meleset / Berulang kali meminta pengulangan
+Cara mengetahui evaluasi penilaian
+Pengguna menanyakan status atau hasil penilaian akun. Jawaban cadangan meminta mengulang pertanyaan, sehingga pelanggan berisiko masuk ke pengulangan yang sama.","☐ 已修改 / Direvisi
+☐ 已复核 / Ditinjau
+
+修订内容 / Perubahan
+
+适用条件 / Syarat",,,,HR-18,794-806-820-758,No Category,Cara mengetahui evaluasi penilaian,Cara mengetahui evaluasi penilaian selesai seperti apa ?,"Maaf, Kula masih belum mengerti. Bisa dibantu ulangi kembali masalahmu dengan jelas?","Maaf, Kula masih belum mengerti. Bisa dibantu ulangi kembali masalah Kakak dengan jelas?",both
+"答非所问/跨条规则矛盾
+Belum terima 余额 Refund
+用户问“订单已取消但退款为何还没进 App 内 Saldo 余额”，回答却答成“从 Saldo 提现到银行卡的 200 万盾免审限额及 3x24h 审核”（且 200 万限额与 1210-1223-1270-284 的 300 万限额冲突）。","Jawaban meleset / Ketentuan antarentri bertentangan
+Belum terima Saldo Refund
+Pengguna bertanya mengapa refund belum masuk setelah pesanan batal. Jawaban malah menyebut penarikan Saldo otomatis hingga Rp2 juta dan pemeriksaan 3×24 jam, berbeda dengan batas Rp3 juta pada 1210-1223-1270-284.","☐ 已修改 / Direvisi
+☐ 已复核 / Ditinjau
+
+修订内容 / Perubahan
+
+适用条件 / Syarat",,,,HR-19,1210-1212-1258-135,Refund,Belum terima Saldo Refund,Pesanan sudah dibatalkan namun pengembalian dana belum masuk ke Saldo,"Kami informasikan bahwa jika saldo refund dengan jumlah penarikan maksimal Rp.2.000.000 maka bisa dilakukan proses penarikan ke rekening dan akan masuk ke rekening secara otomatis. Namun, untuk jumlah lebih dari Rp.2000.000 memerlukan proses verifikasi lebih lanjut biasanya estimasi 3x24 jam.","Kula informasikan bahwa jika saldo refund dengan jumlah penarikan maksimal Rp2.000.000 maka bisa dilakukan proses penarikan ke rekening dan akan masuk ke rekening secara otomatis. Namun, untuk jumlah lebih dari Rp2000.000 memerlukan proses verifikasi lebih lanjut biasanya estimasi 3x24 jam.",both
+"答非所问
+理赔 Cakrawala Asuransi Kecelakaan diri gratis
+用户询问 Cakrawala 免费版个人意外险如何申请理赔（klaim），回答却说“目前购买收费版 PLUS 保险需要付费，可用 PayLater 额度购买”（且将品牌名拼错为 Carawala），对理赔流程只字未提。","Jawaban meleset
+Klaim Cakrawala Asuransi Kecelakaan diri gratis
+Klaim asuransi kecelakaan diri Cakrawala gratis dijawab dengan cara membeli versi PLUS melalui PayLater. Merek juga ditulis Carawala.","☐ 已修改 / Direvisi
+☐ 已复核 / Ditinjau
+
+修订内容 / Perubahan
+
+适用条件 / Syarat",,,,HR-20,597-603-614-144,Asuransi,Klaim Cakrawala Asuransi Kecelakaan diri gratis,Bagaimana cara mengajukan klaim Asuransi kecelakaan diri gratis Cakrawala?,Saat ini untuk pembelian produk Asuransi kecelakaan diri PLUS Carawala berbayar. Dengan harga yang sudah tertera di aplikasi Akulaku. Anda juga bisa melakukan pembelian menggunakan limit Akulaku Paylater.,Saat ini untuk pembelian produk Asuransi kecelakaan diri PLUS Carawala berbayar. Dengan harga yang sudah tertera di aplikasi Akulaku. Kakak juga bisa melakukan pembelian menggunakan limit Akulaku Paylater.,both
+"内部黑话/过期活动外泄
+预计时效 pengiriman merchant
+常规物流时效咨询条目，答案直接把内部运营沟通原话（hasil diskusi dengan tim Logistic kita akan pukul rata... = “经与物流团队讨论决定一刀切拉齐”）及 2026年3月13-29日开斋节临时 +7 工作日政策 原文外泄给顾客。","Komunikasi internal terekspos / Kebijakan sementara yang sudah lewat
+Estimasi pengiriman merchant
+Panduan estimasi pengiriman menampilkan komunikasi internal logistik dan tambahan tujuh hari kerja untuk periode Lebaran 13–29 Maret 2026.","☐ 已修改 / Direvisi
+☐ 已复核 / Ditinjau
+
+修订内容 / Perubahan
+
+适用条件 / Syarat",,,,HR-21,1-4-30-150,Merchant Online,Estimasi pengiriman merchant,Pesanan Merchant Online ini sudah berada di mana?///Kapan produknnya bisa sampai?,"Pesanan home delivery akan dikirimkan dalam waktu 2 - 3 hari kerja untuk wilayah Jabodetabek dan 4 - 7 hari kerja diluar Jabodetabek. Untuk melakukan pengecekan silakan mengikuti langkah-langkah berikut: 
+
+1. Ke halaman Akun ⭢ “Pesanan Saya”.
+2. Lalu pilih icon ⭢ “Sedang Dikirim”.
+3. Anda dapat melihat staus pesanan yang sedang dalam pengiriman
+4. Jika sudah tersedia resi, anda dapat melakukan pengecekan pada wesite ekspedisi yang sesuai pada resi.
+
+Untuk ekspedisi tidak ada pengiriman pada hari sabtu/minggu dan libur nasional. Jika melakukan transaksi pada hari libur, untuk pesanan akan diproses pada hari berikutnya. ",Livechat_Auto,both
+"答非所问/贴错产品模板
+理赔 Equity Life Hospital Cash Plan Asuransi
+用户询问普通住院津贴险 Equity Life Hospital Cash Plan 如何申请理赔，回答却整段粘贴了 ProCovid Plus（新冠专项险） 理赔流程，要求“因感染 COVID-19 病毒住院在 60 天内报案”。","Jawaban meleset / Templat produk keliru
+Klaim Equity Life Hospital Cash Plan Asuransi
+Klaim Equity Life Hospital Cash Plan dijawab dengan prosedur ProCovid Plus, termasuk laporan rawat inap akibat COVID-19 dalam 60 hari.","☐ 已修改 / Direvisi
+☐ 已复核 / Ditinjau
+
+修订内容 / Perubahan
+
+适用条件 / Syarat",,,,HR-22,597-605-616-168,Asuransi,Klaim Equity Life Hospital Cash Plan Asuransi,Bagaimana cara mengajukan klaim Asuransi Equity Life Hospital Cash Plan?,"Cara mengajukan klaim Asuransi ProCovid Plus:
+1. Melaporkan kejadian selambat-lambatnya 60 hari kalender untuk klaim manfaat biaya rawat inap Rumah Sakit akibat virus COVID-19 sejak terjadinya risiko atas diri tertanggung.
+Contact Center:
+Telp: 1500079
+Email: contact.center@equity.id
+Alamat: Sahid Sudirman Center Lt.20. Jalan Jendral Sudorman No.86. Jakarta Pusat
+2. Verifikasi klaim
+3. Klaim konfirmasi
+4. Pembayaran klaim",,both
+"答非所问/常识错误
+查询状态 transaksi PDAM
+用户询问自来水/电费（PAM）缴费 2 小时未到账，回答竟套用卡券模板让用户去发票里找并不存在的 “水费兑换码（kode penukaran PAM/PLTA）”，还将国家电力公司 PLN 荒谬误写为 PLTA（水力发电站）。","Jawaban meleset / Kesalahan faktual
+Cek status transaksi PDAM
+Pembayaran PAM belum tercatat setelah 2 jam, tetapi jawaban menyuruh mencari kode penukaran air di faktur dan menyebut PLTA sebagai pengganti PLN.","☐ 已修改 / Direvisi
+☐ 已复核 / Ditinjau
+
+修订内容 / Perubahan
+
+适用条件 / Syarat",,,,HR-23,1344-1354-1416-239,Voucher,Cek status transaksi PDAM,"Saya telah melakukan pembayaran listrik/air (PAM/PLTA) 2 jam yang lalu, tapi mengapa sampai sekarang belum masuk?","Hai Alovers, kode penukaran (PAM/PLTA) Anda dapat ditemukan di faktur aplikasi Anda.
+Silakan periksa kode penukaran pada faktur: buka ""pribadi"" - ""pesananku"" - klik transaksi Anda untuk melihat detailnya.","Sebelumnya, mohon maaf atas ketidaknyamanannya ya, Kak. Kula bantu informasikan bahwa Kakak dapat menemukan kode penukaran (PAM/PLTA) di faktur dalam aplikasi Akulaku.
+
+Kakak dapat periksa kode penukaran (PAM/PLTA)  pada faktur: dengan menklik ""Akun"" - ""pesananku"" - klik transaksi kakak untuk melihat detailnya.",both
+"内部黑话/过期活动外泄, 答非所问
+状态 akan dikirim Merchant
+用户问“卖家为何一直未发货（Pending Shipment，且混入充话费待发货问句）”，答案不仅答成快递在途延误，还直接外泄内部沟通黑话 hasil diskusi dengan tim Logistic kita akan pukul rata... 及 2026年3月开斋节临时政策。","Komunikasi internal terekspos / Kebijakan sementara yang sudah lewat, Jawaban meleset
+Status akan dikirim Merchant
+Pertanyaan tentang merchant yang belum mengirim, termasuk campuran pulsa, dijawab sebagai keterlambatan paket dalam perjalanan. Jawaban juga menampilkan komunikasi internal dan kebijakan khusus Lebaran Maret 2026.","☐ 已修改 / Direvisi
+☐ 已复核 / Ditinjau
+
+修订内容 / Perubahan
+
+适用条件 / Syarat",,,,HR-24,1-10-46-244,Merchant Online,Status akan dikirim Merchant,Kenapa pesanan belum dikirim seller masih menunggu Pengiriman?,"Saat ini pesanan sudah dikonfirmasi oleh Merchant. Mohon kesediannya untuk menunggu proses barang diserahkan ke pihak jasa kirim. Anda juga bisa menghubungi merchant melalui fitur ""Obrolan"" untuk produk segera dikirim. Jika produk sudah dikirim akan tertera nomor resi pengiriman di aplikasi Akulaku.","Saat ini pesanan sudah dikonfirmasi oleh Merchant. Mohon kesediaannya untuk menunggu proses barang diserahkan ke pihak jasa kirim. Kakak juga bisa menghubungi merchant melalui fitur ""Obrolan"" untuk produk segera dikirim. Jika produk sudah dikirim akan tertera nomor resi pengiriman di aplikasi Akulaku.",both
+"问答状态相反
+申请取消订单 belum lebih dari 48 jam Merchant Online
+分类与答案针对“下单未满 48 小时请等待卖家在 48 小时内确认”，但 4 条问题中有 3 条明确写的是 “卖家超过 48 小时（lebih dari 48 jam）仍不发货如何取消订单”。","Status dalam pertanyaan dan jawaban berlawanan
+Permintaan pembatalan pesanan belum lebih dari 48 jam Merchant Online
+Jawaban berlaku untuk pesanan belum 48 jam. Tiga dari empat pertanyaan menanyakan pembatalan saat merchant belum mengirim setelah lewat 48 jam.","☐ 已修改 / Direvisi
+☐ 已复核 / Ditinjau
+
+修订内容 / Perubahan
+
+适用条件 / Syarat",,,,HR-25,1210-1220-1266-252,Merchant Online,Permintaan pembatalan pesanan belum lebih dari 48 jam Merchant Online,Bagaimana cara membatalkan pesanan karena pesanan tidak dikirim kirim sama penjual lebih dari 48 jam?,"Kula informasikan bahwa pesanan Kakak saat ini sedang menunggu konfirmasi merchant. Biasanya merchant akan konfirmasi selama 48 jam. Kula sarankan agar Kakak menghubungi merchant terlebih dahulu melalui fitur ""Obrolan"" mengenai pesanan tersebut dan untuk konfirmasi pembatalan pesanan.",Livechat_Auto,both
+"答非所问/贴错模板
+流程 refund debit online
+用户询问 Debit Online（在线借记卡）退款流程及未到账原因，回答却贴成了“Saldo 余额提现到银行卡失败，因为系统故障及您输入的银行卡号有误”。","Jawaban meleset / Templat keliru
+Proses refund debit online
+Pertanyaan refund Debit Online dijawab dengan penyebab gagal menarik Saldo ke rekening, seperti gangguan sistem dan nomor rekening salah.","☐ 已修改 / Direvisi
+☐ 已复核 / Ditinjau
+
+修订内容 / Perubahan
+
+适用条件 / Syarat",,,,HR-26,1210-1224-1271-285,Refund,Proses refund debit online,Bagaimana jika pengembalian dana transaksi menggunakan Debit Online belum diterima?,"Untuk penarikan dana saldo gagal dikarenakan kendala pada sistem, dan terjadinya kesalahan penginputan data Bank atau nomor rekening. Pastikan untuk data sudah sesuai dan valid
+
+Jika Anda masih terkendala perihal penarikan dana silakan konfirmasikan melalui layanan customer service Akulaku hanya di nomor hotline 1500920 dan layanan live chat pada aplikasi Akulaku Anda.","Untuk penarikan dana saldo gagal dikarenakan kendala pada sistem, dan terjadinya kesalahan penginputan data Bank atau nomor rekening. Pastikan untuk data sudah sesuai dan valid
+
+Jika Kakak masih terkendala perihal penarikan dana Silakan balas chat ini dengan ketik ""Hubungi CS Livechat"" untuk terhubung ke Customer Service atau hubungi Hotline 1500920.",both
+"答非所问
+Refund dalam 审核验证
+用户问“退款提现为何一直卡在风控审核（Refund Hold / 甚至审核未通过）”，回答却从零教用户如何去电商订单页向卖家发起退货申请并拉群聊天。","Jawaban meleset
+Refund dalam verifikasi
+Pertanyaan verifikasi penarikan refund yang tertunda atau ditolak dijawab dengan prosedur awal pengembalian barang dan obrolan grup dengan penjual.","☐ 已修改 / Direvisi
+☐ 已复核 / Ditinjau
+
+修订内容 / Perubahan
+
+适用条件 / Syarat",,,,HR-27,1210-1227-1274-288,Refund,Refund dalam verifikasi,Kenapa refund saya masih belum diproses di aplikasi?,Kami informasikan bahwa jika saldo refund dengan jumlah penarikan maksimal Rp.3.000.000 maka bisa dilakukan proses penarikan ke rekening dan akan masuk ke rekening secara otomatis. Jika lebih dari nominal tersebut maka akan dilakukan proses verifikasi terlebih dahulu. Namun jika dalam 3x24 jam Kakak belum terima dana tersebut di rekening maka dapat menghubungi kami kembali ya Kak.,"Sebelumnya, mohon maaf atas ketidaknyamanannya ya, Kak. Kula bantu informasikan terkait dengan refund yang Kakak ajuin masih belum diproses di aplikasi. Sebelumnya Kula bantu informasikan alur refund terlebih dahulu
+
+1. Masuk ke menu utama
+2. Pilih menu notifikasi yang terletak di pojok kanan atas (ikon percakapan)
+3. Kemudian, masuk ke menu Pesanan Ecommerce
+4. Pilih Silakan ajukan refund
+5. Pilih tipe refund & produk yang ingin diajukan proses refund kepada seller
+
+Setelah itu, Kakak akan tergabung dalam Group Chat yang berisikan Kakak, Seller dan Tim terkait dari Akulaku. Kakak dapat melakukan diskusi dan pengajuan refund lebih lanjut melalui Group Chat. Jika tombol “Hubungi CS” belum muncul, Kakak dapat menunggu dengan estimasi waktu 3 hari kerja.",both
+"内部黑话/过期活动外泄, 答非所问
+订单尚未发货 merchant
+商家尚未将包裹交给快递（Pending Shipment），答案却外泄内部物流黑话 hasil diskusi dengan tim Logistic kita akan pukul rata... 及 2026年3月13-29日开斋节临时 +7 工作日政策。","Komunikasi internal terekspos / Kebijakan sementara yang sudah lewat, Jawaban meleset
+Pesanan belum dikirim merchant
+Pesanan belum diserahkan ke kurir. Jawaban menampilkan komunikasi internal logistik dan tambahan tujuh hari kerja untuk periode 13–29 Maret 2026.","☐ 已修改 / Direvisi
+☐ 已复核 / Ditinjau
+
+修订内容 / Perubahan
+
+适用条件 / Syarat",,,,HR-28,823-829-854-343,Merchant Online,Pesanan belum dikirim merchant,Kenapa pesanan Merchant Online tidak dikirim oleh merchant dan status masih belum dikirim?,"Pihak merchant biasanya akan konfirmasi pesanan tersebut kurang dari 48 jam. Mohon kesediaannya untuk menunggu. Kakak juga bisa hubungi merchant melalui fitur ""Obrolan"". Kakak juga berhak untuk membatalkan pesanan jika pesanan belum dikonfirmasi oleh merchant.",Livechat_Auto,both
+"内部黑话/过期活动外泄, 答非所问
+订单尚未发货商品 official
+官方自营店尚未发货（Pending Shipment），答案同样外泄内部黑话 pukul rata 及 2026年3月13-29日开斋节临时延长 SLA 备忘录。","Komunikasi internal terekspos / Kebijakan sementara yang sudah lewat, Jawaban meleset
+Pesanan belum dikirim produk official
+Pesanan toko resmi belum dikirim. Jawaban menampilkan memo internal tentang penyesuaian SLA Lebaran 13–29 Maret 2026.","☐ 已修改 / Direvisi
+☐ 已复核 / Ditinjau
+
+修订内容 / Perubahan
+
+适用条件 / Syarat",,,,HR-29,823-829-856-345,Produk Official Store,Pesanan belum dikirim  produk official,Kenapa pesanan Produk Official Store tidak dikirim oleh merchant dan status masih belum dikirim?,"Pihak merchant biasanya akan konfirmasi pesanan tersebut kurang dari 48 jam. Mohon kesediaannya untuk menunggu. Kakak juga bisa hubungi merchant melalui fitur ""Obrolan"". Kakak juga berhak untuk membatalkan pesanan jika pesanan belum dikonfirmasi oleh merchant.",,both
+"动作与话术冲突
+Informasi 商品库存 merchant
+配置 card_type=0、has_rich_text_id=False，但话术让用户 “点击下方链接输入商品详情查库存（mengklik tautan di bawah ini...）”，实际没有任何链接或卡片下发。","Tindakan dan jawaban bertentangan
+Informasi stok produk merchant
+Jawaban menyebut tautan cek stok, padahal card_type=0 dan has_rich_text_id=False sehingga tidak ada tautan atau kartu.","☐ 已修改 / Direvisi
+☐ 已复核 / Ditinjau
+
+修订内容 / Perubahan
+
+适用条件 / Syarat",,,,HR-30,723-724-731-398,Merchant Online,Informasi stok produk merchant,Apakah ada stok untuk sepatu olahraga ukuran 42?///Apakah ada stok untuk HP 16g ,"Hai Alovers, persediaan produk ditentukan sesuai dengan alamat pembelian Kakak. Kakak dapat mengklik tautan di bawah ini untuk memasukkan detail produk untuk memeriksa apakah ada persediaan; jika Kakak perlu menanyakan tentang produk yang berbeda, klik [+] nomor di kotak input dan kirimkan kembali kepada Kula.",,both
+"答非所问/分类与场景错位
+Informasi 商品库存 official
+classify 标为商品质量，scenes_desc_id 却标为官方店库存；24 条问题中有 20 条在问 “商品何时补货（restok）/ 到货如何通知”，答案却只回一句“商品材质或描述请看商品详情页”。","Jawaban meleset / Klasifikasi dan skenario tidak selaras
+Informasi stok produk official
+classify membahas kualitas barang, sedangkan skenario membahas stok toko resmi. Dua puluh dari 24 pertanyaan menanyakan restok atau notifikasi. Jawaban hanya merujuk rincian bahan atau deskripsi produk.","☐ 已修改 / Direvisi
+☐ 已复核 / Ditinjau
+
+修订内容 / Perubahan
+
+适用条件 / Syarat",,,,HR-31,723-725-732-399,Merchant Online,Informasi stok produk official,HP apa ini?///Berapa besar memori HP ini? ///Apa bahan bajunya?,Untuk bahan atau deskripsi produk dapat dilakukan pengecekan di aplikasi Akulaku pada bagian deskripsi atau rincian produk.,,both
+"答非所问/密码类型混淆
+操作指南：修改登录密码/lupa 登录密码
+相似问中大量混入 忘记支付密码 / 交易 PIN 码（lupa sandi pembayaran / lupa PIN pembayaran），但答案全程只教修改 App 登录密码（kata sandi login）（支付 PIN 实属 620-621-658-133）；且对“已登录但忘了旧登录密码”的用户仍要求先输入旧密码。","Jawaban meleset / Jenis sandi tertukar
+Cara ubah kata sandi/lupa kata sandi
+Pertanyaan mencampur PIN atau sandi transaksi dengan sandi masuk aplikasi. Jawaban hanya mengubah sandi masuk dan tetap meminta sandi lama. PIN pembayaran dibahas pada 620-621-658-133.","☐ 已修改 / Direvisi
+☐ 已复核 / Ditinjau
+
+修订内容 / Perubahan
+
+适用条件 / Syarat",,,,HR-32,1134-1142-1165-504,Akun,Cara ubah kata sandi/lupa kata sandi,Bagaiman cara ubah kata sandi?,"Jika Kakak telah login ke aplikasi Akulaku, silakan:
+1.  Buka halaman ""Akun"" lalu
+2. Klik ikon ""Pengaturan"" di pojok kanan atas dan 
+3. Pilih ""Keamanan Akun"".  
+4. Pilih menu ""Ubah kata sandi login""
+5. Ubah informasi akun ""Ubah sandi""
+6. Lakukan verifikasi
+7. Masukan kata sandi lama
+8.Masukan kata sandi baru
+9. Konfirmasi kembali kata sandi baru.
+Jika akun dalam keadaan logout, maka silakan  pilih menu ""Login bermasalah?"" kemudian pilih ""Lupa kata sandi""","Sebelumnya, mohon maaf atas ketidaknyamanannya ya, Ka. Kula informasikan perihal pertanyaan Kakak mengenai cara perubahan kata sandi, berikut Kula informasikan cara perubahan kata sandi dalam kondisi keadaan akun login sebagai berikut:
+
+1. Ke halaman Akun, lalu pilih pengaturan.
+2. Setelah itu, pilih keamanan akun
+3. Kemudian klik ubah kata sandi login
+4. Setelah masuk pada halaman ubah informasi akun, klik Ubah Sandi
+5. Selanjutnya akan masuk pada halaman Verifikasi Keamanan
+6. Geser puzzle sesuai dengan bagian untuk syarat verifikasi
+7. Akan masuk pada halaman ubah sandi 
+8. Masukan sandi lama, sandi baru dan pengulangan sandi baru 
+9. Klik simpan
+
+Jika akun dalam keadaan log out, maka silakan memilih menu ""Login bermasalah?"" kemudian klik ""Lupa kata sandi"".",both
+"答非所问/路径错误
+查询状态借款
+用户询问“如何查询借款申请审核进度（status pengajuan Pinjaman）”，回答却引导去 “我的账单 -> 历史账单（Tagihanku -> Riwayat Tagihan）”——未放款的借款根本不会出现在历史账单中。","Jawaban meleset / Jalur menu keliru
+Cek status Pinjaman
+Pengguna menanyakan status pengajuan Pinjaman. Jawaban mengarahkan ke Tagihanku → Riwayat Tagihan, tempat pinjaman yang belum cair tidak muncul.","☐ 已修改 / Direvisi
+☐ 已复核 / Ditinjau
+
+修订内容 / Perubahan
+
+适用条件 / Syarat",,,,HR-33,289-334-491-512,Pinjaman,Cek status Pinjaman,Bagaimana cara lihat status  Pinjaman？,"1. Silakan masuk ke halaman Pinjaman, klik ""Personal"", serta cari status yang sesuai di riwayat pinjaman
+ 2. Jika ada perbaruan status pengajuan, kami akan segera mengirimkan pemberitahuan berupa push notifikasi kepada Kakak.","Kula bantu informasikan langkah-langkah pengecekan status pinjaman di aplikasi Akulaku:
+1. Buka aplikasi Akulaku
+2. Masuk ke halaman ""Keuangan/Akun"" 
+3. Selanjutnya pilih ""Tagihanku"" lalu klik Riwayat Tagihan
+Jika nantinya ada perbaruan status pengajuan, Akulaku akan segera mengirimkan pemberitahuan berapa push notifikasi kepada Kakak.",both
+"答非所问, 跨条规则矛盾
+Belum terima dana 借款
+问题明确“借款已获批（sudah approve）但资金未到账”，回答却称“系统正在审核借款申请，若成功会有通知”（且 3x24h 审核时效与 289-303-460-349 的 48h 冲突）。","Jawaban meleset, Ketentuan antarentri bertentangan
+Belum terima dana Pinjaman
+Pinjaman sudah disetujui tetapi belum cair. Jawaban menyatakan pengajuan masih ditinjau. Durasi 3×24 jam juga berbeda dengan 48 jam pada 289-303-460-349.","☐ 已修改 / Direvisi
+☐ 已复核 / Ditinjau
+
+修订内容 / Perubahan
+
+适用条件 / Syarat",,,,HR-34,289-335-492-513,Pinjaman,Belum terima dana Pinjaman,Mengapa dana Pinjama saya belum masuk ke rekening?,Jika pengajuan Pinjaman Kakak sudah berhasil silakan lakukan pengecekan pada rekening Kakak secara berkala estimasi 3x24 jam.,"Mohon maaf atas kendala yang dialami. Kula informasikan terkait dengan pengajuan pinjaman, saat ini sistem sedang melakukan verifikasi pinjaman dan membutuhkan waktu yang lebih lama. Kula harap kamu dapat menunggu dengan estimasi 3x24 jam setelah melakukan pengajuan pinjaman. Jika pengajuan pinjaman kamu berhasil, nantinya akan muncul pemberitahuan di aplikasi Akulaku. 
+",both
+"语义写反
+利息/利率 Dana Cicil
+介绍 Dana Cicil 贷款利息时，将“借款人每月被收取利息（dikenakan bunga）”写反成了 “您每月将会收到/赚取利息（Kakak akan menerima bunga setiap bulannya）”。","Makna terbalik
+Bunga Dana Cicil
+Jawaban Dana Cicil menyatakan peminjam akan menerima bunga bulanan, padahal bunga dikenakan kepada peminjam.","☐ 已修改 / Direvisi
+☐ 已复核 / Ditinjau
+
+修订内容 / Perubahan
+
+适用条件 / Syarat",,,,HR-35,289-342-499-523,Pinjaman,Bunga Dana Cicil,Bagaimana dengan bunga?,"kami akan menerima bunga setiap bulannya, jumlah bunga berdasarkan keputusan Akulaku.","Kakak akan menerima bunga setiap bulannya, jumlah bunga berdasarkan keputusan Akulaku.",both
+"动作与话术冲突
+BPJS/NPWP 授权报错排查：“Informasi salah”
+配置 transfer_cs=0（前端不渲染转人工按钮），但话术末尾明确引导用户 “点击下方按钮联系客服（dapat klik tombol di bawah ini untuk terhubung dengan Layanan Pelanggan）”，导致按钮缺失。","Tindakan dan jawaban bertentangan
+Kendala otorisasi BPJS/NPWP ""Informasi salah""
+Jawaban menyuruh menekan tombol di bawah untuk menghubungi petugas. Tombol itu tidak tampil karena transfer_cs=0.","☐ 已修改 / Direvisi
+☐ 已复核 / Ditinjau
+
+修订内容 / Perubahan
+
+适用条件 / Syarat",,,,HR-36,620-642-679-581,Bug,"Kendala otorisasi BPJS/NPWP ""Informasi salah""","Kenapa setelah melakukan otorisasi BPJS/NPWP tertera notif ""Informasi yang dimasukan salah, masukan ulang""","Mohon maaf atas ketidaknyamanannya. Kami informasikan jika akun JMO/BPJSTKU/DJP yang dimasukkan masih belum sesuai, dapat dipastikan terlebih dahulu pada aplikasi JMO/BPJSTKU/DJP. Harap gunakan akun JMO/BPJSTKU/DJP milik pribadi yang masih aktif agar dapat otorisasi dengan lancar.
+ 
+Jika Kakak masih mengalami kendala, dapat klik tombol di bawah ini untuk terhubung dengan Layanan Pelanggan.",,both
+"答非所问/贴错模板, 违背边界声明
+操作指南：kenaikan 借款额度
+问题与 ambiguity_boundary_id 均为主动咨询 “如何申请提高借款额度及提额条件”，但答案却错贴成了 “很抱歉您的额度被系统下调调整（mengalami penyesuaian），以后还有机会涨回来”。","Jawaban meleset / Templat keliru, Di luar cakupan
+Cara kenaikan limit pinjaman
+Pertanyaan dan batas cakupan membahas syarat kenaikan limit pinjaman. Jawaban memakai templat penurunan limit dan kemungkinan pemulihan.","☐ 已修改 / Direvisi
+☐ 已复核 / Ditinjau
+
+修订内容 / Perubahan
+
+适用条件 / Syarat",,,,HR-37,289-380-537-622,Pinjaman,Cara kenaikan limit pinjaman,Bagaimana cara menaikkan limit pinjaman,"Kula informasikan bahwa limit pinjaman merupakan penilaian dari sistem sehingga Kula sarankan Kakak dapat melakukan transaksi secara tunai terlebih dahulu agar dapat meningkatkan kualitas limit. Transaksi tunai yang dimaksud merupakan pesanan produk, bukan pembelian pulsa ataupun voucher ya, Kak.","Kula mohon maaf atas ketidaknyamanannya ya, Kak. Perihal limit Kakak yang mengalami penyesuaian ini sudah melalui analisa dan penilaian sistem Akulaku berdasarkan hasil verifikasi secara otomatis. 
+
+Namun Kakak tidak perlu khawatir, karena penyesuaian limit ini akan ditinjau secara berkala ya, jadi masih ada kesempatan limit bisa naik lagi. Kula sarankan agar Kakak meningkatkan penilaian akun dengan mempertahankan riwayat pembayaran yang baik dan tidak melakukan keterlambatan pembayaran.",both
+"答非所问/贴错模板
+借款被拒 muncul 提示 ""tidak membayar tepat 时间/时效""
+新用户反馈 “第一次申请借款，为什么系统弹窗提示‘未按时还款（tidak membayar tepat waktu）’被拒”，回答不仅把产品名错写成 Dana Cicil，还只讲“KTP 模糊/戴墨镜口罩 + OJK 超 3 家平台”，完全未解释新户误报逾期原因。","Jawaban meleset / Templat keliru
+Pinjaman ditolak muncul notif ""tidak membayar tepat waktu""
+Pengguna baru menerima penolakan karena dianggap terlambat bayar. Jawaban menyebut Dana Cicil, foto KTP, dan tiga platform P2P tanpa menjelaskan salah deteksi.","☐ 已修改 / Direvisi
+☐ 已复核 / Ditinjau
+
+修订内容 / Perubahan
+
+适用条件 / Syarat",,,,HR-38,289-381-538-623,Pinjaman,"Pinjaman ditolak muncul notif ""tidak membayar tepat waktu""","Kenapa pada saat melakukan pengajuan pinjaman ditolak muncul notif ""tidak membayar tepat waktu"" sedangkan baru pertama kali melakukan pengajuan pinjaman","Terkait dengan kendala Kakak, gagalnya pengajuan Kakak mungkin terjadi karena adanya pemeliharaan dan peningkatan pada sistem kami. Sehingga, Kula sarankan Kakak untuk dapat mengajukan pinjaman kembali pada hari berikutnya.","Sebelumnya, mohon maaf atas ketidaknyamanannya ya, Kak. Kula bantu informasikan terkait dengan kendala tidak bisa mengajukan pinjaman Dana Cicil yang Kakak ajukan, hal ini seringkali disebabkan oleh beberapa penyebab sebagai berikut:
+
+- Data dan informasi yang diberikan belum sesuai, seperti ada kesalahan pengetikan data, foto KTP blur/terpotong, dan penggunaan aksesoris seperti kacamata hitam, masker, dll saat melakukan verifikasi wajah.
+- Tidak memenuhi kriteria berdasarkan aturan SEOJK Nomor 19/SEOJK.06/2023 mengenai Penyelenggaraan Layanan Pendanaan Bersama Berbasis Teknologi Informasi, dimana Pengguna telah memiliki pinjaman aktif di/lebih dari tiga (3) Penyelenggara Layanan Pendanaan Bersama Berbasis Teknologi Informasi (LPBBTI) atau Peer-to-Peer (P2P).",both
+"安全与合规高危
+异常排障：人脸识别
+人脸识别排障（transfer_cs=0）的 Q9 混入高危盗号案件：akun akulaku saya di hack orang saya kehilangan hp,simcard ktp...（账号被黑客盗用，手机、SIM卡、身份证全丢），机器人仅回复“请确保光线充足、网络稳定”且首字符多出双引号 ""。","Risiko keamanan dan kepatuhan tinggi
+Kendala verifikasi wajah
+Q9 melaporkan pembajakan akun serta kehilangan ponsel, SIM, dan KTP. Jawaban hanya memberi saran pencahayaan dan koneksi. Ada tanda kutip tambahan di awal.","☐ 已修改 / Direvisi
+☐ 已复核 / Ditinjau
+
+修订内容 / Perubahan
+
+适用条件 / Syarat",,,,HR-39,620-656-693-779,Bug ,Kendala verifikasi wajah,Bagaimana jika saya kendala verifikasi wajah saat ingin login?,"Mohon maaf untuk ketidaknyamannya Kak, ketika melakukan verifikasi wajah pastikan memiliki pencahayaan yang baik dan jaringan internet stabil. Saat melakukan verifikasi wajah pastikan Kakak sudah mengikuti sesuai dengan intruksi. Jika Kakak masih mengalami kendala maka Kakak dapat menghubungi layanan telepon 1500920 untuk mendapatkan verifikasi lebih lanjut. ","Mohon maaf untuk ketidaknyamannya Kak, ketika melakukan verifikasi wajah pastikan memiliki pencahayaan yang baik dan jaringan internet stabil. Saat melakukan verifikasi wajah pastikan Kakak sudah mengikuti sesuai dengan intruksi. Jika Kakak masih mengalami kendala silakan balas chat ini dengan ketik ""Hubungi CS Livechat"" untuk terhubung ke Customer Service atau hubungi Hotline 1500920.
+",both
+"答非所问, 违背边界声明
+借款 disetujui, dana 未到账
+问题与边界均明确 “借款已审批通过（sudah disetujui / ACC）甚至已超 4x24h 但未放款到账”，回答却仍照搬审前模板称“目前系统正在审核中，若申请成功会发通知”，且 transfer_cs=0 不转人工。","Jawaban meleset, Di luar cakupan
+Pinjaman disetujui, dana belum masuk
+Pengajuan sudah disetujui dan dana belum cair setelah 4×24 jam. Jawaban menyatakan masih ditinjau. transfer_cs=0 tidak mengalihkan ke petugas.","☐ 已修改 / Direvisi
+☐ 已复核 / Ditinjau
+
+修订内容 / Perubahan
+
+适用条件 / Syarat",,,,HR-40,289-437-594-849,Pinjaman,"Pinjaman disetujui, dana belum masuk",Pengajuan sudah disetujui atau ACC tapi dana pinjaman belum cair atau belum masuk,"Maaf ya kak atas kendala yang dialami saat ini. Kula informasikan bahwa dana akan diproses maksimal 3x24 jam sejak tanggal pengajuan. Apabila kakak belum menerima juga dana pinjaman dan tagihan sudah muncul di aplikasi Akulaku, Kula sarankan kakak untuk menghubungi tim Akulaku di nomor 1500920 atau via Live chat.","Mohon maaf atas kendala yang dialami. Kula informasikan terkait dengan pengajuan pinjaman, saat ini sistem sedang melakukan verifikasi pinjaman dan membutuhkan waktu yang lebih lama. Kula harap kamu dapat menunggu dengan estimasi 3x24 jam setelah melakukan pengajuan pinjaman. Jika pengajuan pinjaman kamu berhasil, nantinya akan muncul pemberitahuan di aplikasi Akulaku. ",both
+"内部黑话/过期活动外泄
+预计时效 pengiriman 商品 Official
+官方自营店常规配送时效咨询，答案同样直接外泄内部运营黑话 hasil diskusi dengan tim Logistic kita akan pukul rata... 及 2026年3月13-29日开斋节临时政策。","Komunikasi internal terekspos / Kebijakan sementara yang sudah lewat
+Estimasi pengiriman Produk Official
+Panduan pengiriman toko resmi menampilkan komunikasi internal logistik dan kebijakan sementara Lebaran 13–29 Maret 2026.","☐ 已修改 / Direvisi
+☐ 已复核 / Ditinjau
+
+修订内容 / Perubahan
+
+适用条件 / Syarat",,,,HR-41,1-4-31-857,Produk Official Store,Estimasi pengiriman Produk Official,Berapa lama proses pengiriman pesanannya Produk Official Store?,"Terkait waktu pengiriman tergantung alamat pengiriman Anda. 
+
+- Wilayah Jabodetabek 3 - 5 hari kerja terhitung setelah nomor resi muncul di aplikasi Akulaku
+- Wilayah diluar Jabodetabek 5 - 7 hari kerja terhitung setelah nomor resi muncul di aplikasi Akulaku
+- Wilayah Sumatera 8 - 10 hari kerja terhitung setelah nomor resi muncul di aplikasi Akulaku
+ 
+Anda dapat melacak lokasi barang saat ini melalui pelacakan pengiriman.
+Jika waktu pengiriman telah melebihi perkiraan di atas dan Anda masih belum menerima barang, silakan hubungi penjual untuk menyelesaikan masalah atau dapat menghubungi CS Akulaku melalui Live Chat atau Call Center di nomor 1500920. ","Pesanan home delivery akan dikirimkan dalam waktu 2 - 3 hari kerja untuk wilayah Jabodetabek dan 4 - 7 hari kerja diluar Jabodetabek. Untuk melakukan pengecekan silakan mengikuti langkah-langkah berikut: 
+
+1. Ke halaman Akun ⭢ “Pesanan Saya”.
+2. Lalu pilih icon ⭢ “Sedang Dikirim”.
+3. Anda dapat melihat staus pesanan yang sedang dalam pengiriman
+4. Jika sudah tersedia resi, anda dapat melakukan pengecekan pada wesite ekspedisi yang sesuai pada resi.
+
+Untuk ekspedisi tidak ada pengiriman pada hari sabtu/minggu dan libur nasional. Jika melakukan transaksi pada hari libur, untuk pesanan akan diproses pada hari berikutnya. ",both
+"答非所问
+签收凭证 (POD) 商品 Merchant
+用户要求查看包裹 签收凭证（POD / Bukti Penerimaan），回答却只让用户“耐心等待三方商家 7 个工作日配送时效”，未像自营店 859 那样说明用单号去快递官网查 POD。","Jawaban meleset
+Bukti penerimaan produk Merchant
+Pengguna meminta bukti penerimaan (POD). Jawaban meminta menunggu tujuh hari kerja dan tidak menjelaskan penelusuran POD dengan nomor resi seperti entri 859.","☐ 已修改 / Direvisi
+☐ 已复核 / Ditinjau
+
+修订内容 / Perubahan
+
+适用条件 / Syarat",,,,HR-42,1-5-34-858,Merchant Online, Bukti penerimaan produk Merchant,Bagaimana jika ingin meminta bukti POD/Penerimaan produk Merchant Online?,"Jika pesanan sudah dalam proses pengiriman, mohon kesediaannya untuk menunggu estimasi pengiriman merchant online adalah 7 hari kerja. Mohon kesediaannya untuk menunggu. Jika pesanan sudah diterima maka akan tertera informasi penerimaan di aplikasi Akulaku.",,both
+"答非所问/逻辑错乱
+Transaksi berhasil 但未收到
+用户反馈 “订单状态已显示已签收（sudah diterima）甚至已还账单 5 个月，但从未收到货”，回答却让去“待收货（Sedang Dikirim）”查看，并解释“可能是快递员还没上门取件所以没有物流信息”，逻辑完全颠倒。","Jawaban meleset / Alur tidak konsisten
+Transaksi berhasil namun belum diterima
+Pesanan tercatat diterima dan sudah dicicil lima bulan, tetapi barang tidak pernah diterima. Jawaban menyuruh cek Sedang Dikirim dan menduga paket belum diambil kurir.","☐ 已修改 / Direvisi
+☐ 已复核 / Ditinjau
+
+修订内容 / Perubahan
+
+适用条件 / Syarat",,,,HR-43,1-14-55-866,Merchant Online,Transaksi berhasil namun belum diterima,Bagaimana jika status pesanan Merchant Online sudah diterima sedangkan belum terima barang?,"Mohon maaf atas ketidaknyamanannya. Jika status pesanan sudah diterima tetapi Kakak belum terima produknya, kami sarankan Kakak agar lakukan pengecekan terlebih dahulu nomor resi pengirimannya dan dapat menghubungi pihak jasa pengiriman. ","Untuk melakukan pengecekan pengiriman melalui aplikasi Akulaku dapat mengikuti langkah-langkah berikut :
+
+1. Ke halaman Akun ⭢ “Pesanan Saya”.
+2. Lalu pilih icon ⭢ “Sedang Dikirim”.
+3. Anda dapat melihat status pesanan yang sedang dalam pengiriman
+4. Klik pesanan yang dipesan ⭢ Kemudian klik lacak pengiriman.
+5. Jika tidak ada nomor resi pada “detail pesanan” dengan mengklik produk yang di pesan. Silakan konfirmasikan kepada seller melalui fitur “Chat Penjual”.
+
+Jika Anda tidak dapat mengecek resi pengiriman, terdapat kemungkinan dikarenakan kurir pengiriman belum mengambil barang sehingga belum ada status pengiriman.
+",both
+"安全与合规高危, 相似问污染
+Sudah 还款/支付账单借款, 但 masih muncul
+相似问 Q17 混入高危电信诈骗受害者：“我联系了假冒 WhatsApp 客服，对方让我把贷款资金全部转回 OVO，我全转了但账单还在”；且多条 Q 明确已逾期未销账 3~7 天，但该条 transfer_cs=0 不转人工，仅回复“请等待 1x24 小时更新”！","Risiko keamanan dan kepatuhan tinggi, Pertanyaan serupa tercampur
+Sudah bayar tagihan pinjaman, tetapi masih muncul
+Q17 melaporkan penipuan WhatsApp yang meminta pengembalian dana pinjaman ke OVO. Pertanyaan lain menyebut pembayaran belum tercatat selama 3–7 hari. Jawaban hanya meminta menunggu 1×24 jam tanpa pengalihan.","☐ 已修改 / Direvisi
+☐ 已复核 / Ditinjau
+
+修订内容 / Perubahan
+
+适用条件 / Syarat",,,,HR-44,289-1592-1593-959,Pinjaman,"Sudah bayar tagihan pinjaman, tetapi masih muncul",Kenapa saya masih punya tagihan pinjaman sedangkan sudah bayar ,"Maaf, untuk pembayaran tagihan yang belum terupdate disistem Akulaku, saat ini kami masih memerlukan waktu pemprosesan lebih lama mohon menunggu dalam 3x24 jam.","Maaf, untuk pembayaran tagihan Pinjaman yang belum terupdate disistem Akulaku, saat ini Kula masih memerlukan waktu pemprosesan lebih lama mohon menunggu dalam 1x24 jam.",both
+"贴错业务模板, 违背边界声明
+Tidak bisa 还款/支付借款
+场景为 “偿还贷款分期账单失败”，答案第 2 点却贴入实物电商下单模板：“若超 24 小时订单将自动取消，请重新下单购买（pesanan akan dibatalkan otomatis. Silakan lakukan pemesanan ulang）”——贷款账单绝不会因 VA 过期而自动取消免还！且相似问还混入“没发工资暂未还款”的逾期报备。","Templat dari bidang lain, Di luar cakupan
+Tidak bisa pembayaran pinjaman
+Jawaban gagal bayar cicilan menyalin templat belanja yang menyuruh memesan ulang setelah pembatalan otomatis 24 jam. Kedaluwarsa VA tidak menghapus utang. Ada pula pertanyaan telat bayar karena gaji belum masuk.","☐ 已修改 / Direvisi
+☐ 已复核 / Ditinjau
+
+修订内容 / Perubahan
+
+适用条件 / Syarat",,,,HR-45,289-1714-1715-1160,Pinjaman,Tidak bisa pembayaran pinjaman,Saya mau bayar pinjaman tapi kenapa tidak bisa,"Mohon maaf atas ketidaknyamanannya ya, Kak. Kula informasikan terkait kendala tidak bisa pembayaran pinjaman dikarenakan Kakak mengalami beberapa situasi sebagai berikut: 
+ 
+1. Tidak dapat memuat halaman pembayaran
+Ini kemungkinan disebabkan oleh jaringan internet Kakak yang tidak stabil, Kakak bisa mencoba ganti jaringan internet menggunakan wifi atau gunakan kuota handphone di tempat lain dengan kondisi signal yang stabil, kemudian coba kembali.
+ 
+2. Waktu pembayaran melebihi batas waktu
+Ketika Kakak mengkonfirmasi pesanan dan memasuki halaman pembayaran, Kakak harus menyelesaikan pembayaran dengan metode pembayaran apa pun dalam waktu 24 jam. Jika sudah melewati waktu pembayaran maka Kakak mengambil kode pembayaran / Virtual Account yang terbaru.
+ 
+3. Sistem menampilkan pembayaran gagal 
+Langkah 1. Pastikan saldo rekening bank atau limit kartu kredit Kakak cukup dan tersedia untuk menyelesaikan pembayaran.
+Langkah 2. Silakan coba secara berkala.
+
+4. Pastikan Kakak telah memasukan ""Kode Perusahaan"" dan kode pembayaran / Virtual Account dengan sesuai.","Jika Kakak mengalami kendala saat melakukan pembayaran, mohon pastikan beberapa hal berikut:
+
+1. Koneksi internet stabil
+Pastikan jaringan internet dalam kondisi baik. Disarankan menggunakan WiFi atau data seluler dengan sinyal yang stabil, lalu coba kembali membuka halaman pembayaran.
+
+2. Pembayaran tidak melebihi batas waktu 24 jam
+Setiap kode pembayaran atau Virtual Account hanya berlaku selama 24 jam. Jika sudah melewati batas waktu, pesanan akan dibatalkan otomatis. Silakan lakukan pemesanan ulang dan segera selesaikan pembayaran.
+
+3. Metode pembayaran tidak tersedia
+Bisa jadi metode pembayaran yang dipilih sedang tidak tersedia sementara waktu. Silakan pilih metode pembayaran lain yang tersedia di aplikasi.
+
+Jika sudah memastikan poin-poin di atas namun kendala masih terjadi, silakan balas chat ini dengan ketik ""Hubungi CS Livechat"" untuk terhubung ke Customer Service atau hubungi Hotline 1500920.",both
+"答非所问/忽视盗号风险
+Tidak pernah 借款, 但 di kirim surat perjanjian 借款
+用户投诉 “我从未申请过贷款，却收到了贷款合同（surat perjanjian pinjaman）”，回答非但未提供盗号排查或转人工核查，反而直接否认用户事实称“如果您没申请贷款，系统是不会发贷款合同的”。","Jawaban meleset / Risiko pembajakan diabaikan
+Tidak pernah pinjaman, tapi di kirim surat perjanjian pinjaman
+Pengguna menyangkal pernah mengajukan pinjaman tetapi menerima perjanjian. Jawaban menyangkal kemungkinan itu tanpa pengecekan, panduan keamanan, atau pengalihan.","☐ 已修改 / Direvisi
+☐ 已复核 / Ditinjau
+
+修订内容 / Perubahan
+
+适用条件 / Syarat",,,,HR-46,289-1740-1741-1173,Pinjaman,"Tidak pernah pinjaman, tapi di kirim surat perjanjian pinjaman",Saya mendapatkan surat perjanjian pinjaman padahal saya tidak mengajukan,"Mohon maaf atas ketidaknyamanannya ya, Kak. Kula informasikan terkait surat perjanjian pinjaman akan dikirimkan dalam waktu yang tidak tentu melalui sistem kepada pelanggan setelah pinjaman berhasil. Jika Kakak tidak melakukan pinjaman, tidak akan dikirimkan surat perjanjian pinjaman ya Kak. Untuk informasi lebih jelas Kakak dapat menghubungi Kami melalui Live Chat/Hotline di 1500920 agar dapat ditindaklanjuti ke tim terkait.","Mohon maaf atas ketidaknyamanannya ya, Kak. Kula informasikan terkait surat perjanjian pinjaman akan dikirimkan dalam waktu yang tidak tentu melalui sistem kepada pelanggan setelah pinjaman berhasil. Jika Kakak tidak melakukan pinjaman, tidak akan dikirimkan surat perjanjian pinjaman ya Kak. Untuk informasi lebih jelas silakan balas chat ini dengan ketik ""Hubungi CS Livechat"" untuk terhubung ke Customer Service atau hubungi Hotline 1500920.",both
+"动作与话术冲突
+BPJS/NPWP 授权报错排查：“coba kembali 24 jam”
+配置 transfer_cs=0（无转人工按钮），但话术末尾引导用户 “点击下方按钮联系客服（klik tombol di bawah ini untuk terhubung dengan Layanan Pelanggan）”。","Tindakan dan jawaban bertentangan
+Kendala otorisasi BPJS/NPWP ""coba kembali 24 jam""
+Jawaban menyuruh menekan tombol layanan pelanggan, padahal transfer_cs=0 dan tombol pengalihan tidak tersedia.","☐ 已修改 / Direvisi
+☐ 已复核 / Ditinjau
+
+修订内容 / Perubahan
+
+适用条件 / Syarat",,,,HR-47,620-1742-1743-1174,Bug,"Kendala otorisasi BPJS/NPWP ""coba kembali 24 jam""","Kenapa setelah melakukan otorisasi BPJS/NPWP tertera notif ""Kesalahan yang dimasukan melebihi 5 kali, coba kembali setelah 24 jam""","Mohon maaf atas kendala yang terjadi. Kami sarankan untuk melakukan otorisasi ulang setelah 24 jam, dan pastikan menggunakan alamat email dan kata sandi yang sesuai dengan akun JMO/BPJSTKU/DJP.
+ 
+Jika Kakak masih mengalami kendala, dapat klik tombol di bawah ini untuk terhubung dengan Layanan Pelanggan.",,both
+"相似问污染/拦截转人工
+还款/支付账单借款未到账 (预计时效内)
+本条专为“还款未满 24 小时（transfer_cs=0 请等待）”，但 Q3 混入了 “我的贷款还款怎么还没到账？已经超过预计时效了（Sudah lewat estimasi waktunya nih）”——导致本应命中 1201（transfer_cs=1 转人工）的超期用户被拦截继续空等。","Pertanyaan serupa tercampur / Pengalihan ke petugas terhambat
+Pembayaran tagihan Pinjaman belum masuk (dalam estimasi)
+Entri meminta menunggu bila belum 24 jam, tetapi Q3 sudah melampaui estimasi. Entri 1201 mengarahkan pengguna lewat batas waktu ke petugas.","☐ 已修改 / Direvisi
+☐ 已复核 / Ditinjau
+
+修订内容 / Perubahan
+
+适用条件 / Syarat",,,,HR-48,872-1787-1788-1200,Pinjaman,Pembayaran tagihan Pinjaman belum masuk (dalam estimasi),Saya bayar tagihan pinjaman nya belum lewat 24 jam,"Baik Kak, jika pembayaran masih dalam estimasi waktu 3X24 jam, mohon kesediannya untuk menunggu proses yang sedang berlangsung. Kami juga sarankan untuk melakukan pengecekan secara berkala melalui aplikasi Akulaku.","Baik Kak, jika pembayaran masih dalam estimasi waktu 1X24 jam, mohon kesediannya untuk menunggu proses yang sedang berlangsung. Kula juga sarankan untuk melakukan pengecekan secara berkala melalui aplikasi Akulaku.",both
+"答非所问/产品名张冠李戴
+Tidak bisa 充值余额 BRI BRIZZI 使用 Paylater
+问题与分类均询问为何不能用 PayLater 充值 BRI BRIZZI 交通卡，但回答直接照搬隔壁话术，答成了 BNI TapCash（untuk top up saldo BNI TapCash hanya menggunakan pembayaran full payment）。","Jawaban meleset / Nama produk tertukar
+Tidak bisa isi saldo BRI BRIZZI menggunakan Paylater
+Pertanyaan dan klasifikasi membahas BRI BRIZZI. Jawaban menyalin ketentuan pembayaran penuh untuk BNI TapCash.","☐ 已修改 / Direvisi
+☐ 已复核 / Ditinjau
+
+修订内容 / Perubahan
+
+适用条件 / Syarat",,,,HR-49,1344-1801-1802-1207,Voucher,Tidak bisa isi saldo BRI BRIZZI menggunakan Paylater,Tidak bisa top up saldo BRI BRIZZI menggunakan Paylater,,"Hai Kak, Mohon maaf atas ketidaknyamanannya ya, Kak, untuk top up saldo BNI TapCash hanya menggunakan pembayaran full payment tidak bisa menggunakan Paylater Akulaku Kak.",both
+"伪造实时查单结果, 相似问冲突
+Transaksi 电费 Token 已取消
+静态知识库未调用任何订单接口，却直接宣称 “经 Kula 核查，您的电费 Token 订单已经取消（Setelah Kula lakukan pengecekan, untuk pesanan token listrik Kakak telah terbatalkan）”；而 Q2 用户实际在问“能不能帮我把电费订单取消掉”（订单尚未取消）！","Klaim pengecekan tanpa verifikasi, Pertanyaan serupa bertentangan
+Transaksi Token Listrik dibatalkan
+Jawaban mengaku sudah mengecek dan membatalkan pesanan token tanpa akses ke data pesanan. Q2 justru menanyakan apakah pembatalan dapat dibantu.","☐ 已修改 / Direvisi
+☐ 已复核 / Ditinjau
+
+修订内容 / Perubahan
+
+适用条件 / Syarat",,,,HR-50,1344-1819-1820-1216,Voucher,Transaksi Token Listrik dibatalkan,kenapa pesanan token listrik saya dibatalkan?,,"Mohon maaf perihal kendala yang Kakak alami saat ini. Setelah Kula lakukan pengecekan, untuk pesanan token listrik Kakak telah terbatalkan. Jika pembayaran Kakak menggunakan Limit Akulaku, limit akan kembali secara otomatis pada akun Kakak. Jika pembayaran Kakak menggunakan tunai, dana akan kembali pada menu saldo pada aplikasi Akulaku Kakak dalam waktu 1x24 Jam. ",both
+"答非所问
+Perpanjang 到期日借款
+用户询问“已借账单能否延期还款（perpanjang jatuh tempo）及逾期利息多少”，回答却科普借款前有哪些期数（30天或3/6/12个月）并建议在 App 选择期数，既未正面告知已出账单不可展期，也漏答逾期罚息。","Jawaban meleset
+Perpanjang jatuh tempo Pinjaman
+Pengguna menanyakan perpanjangan jatuh tempo dan denda. Jawaban hanya menyebut tenor sebelum meminjam, 30 hari atau 3/6/12 bulan, tanpa menjawab tagihan yang sudah terbit.","☐ 已修改 / Direvisi
+☐ 已复核 / Ditinjau
+
+修订内容 / Perubahan
+
+适用条件 / Syarat",,,,HR-51,289-1830-1831-1221,Pinjaman,Perpanjang jatuh tempo Pinjaman,Apakah akun pinjam saya dapat di perpanjang jatuh temponya?,,"Untuk saat ini, tenor pinjaman hanya tersedia hingga 30 hari, sedangkan tenor Pinjaman Dana Cicil tersedia mulai dari 3, 6 hingga 12 bulan, tergantung jenis pinjaman yang tersedia di akun Kakak.
+
+Namun perlu diketahui, tenor yang tersedia ditentukan secara otomatis oleh sistem berdasarkan penilaian masing-masing akun, sehingga bisa berbeda-beda untuk setiap pengguna.
+
+Kami sarankan Kakak untuk memilih tenor yang saat ini tersedia di aplikasi, ya. Jika ke depannya ada perubahan atau tenor tambahan yang tersedia, akan langsung muncul di aplikasi Kakak.",both
+"动作与话术冲突
+逾期罚息减免借款
+配置 transfer_cs=0（无转人工按钮），但话术末尾明确写 “您可以点击下方转人工按钮（Kakak bisa klik tombol transfer ke CS dibawah ini）”。","Tindakan dan jawaban bertentangan
+Keringanan/diskon denda Pinjaman
+Jawaban menyuruh menekan tombol pengalihan ke petugas, tetapi tombol tidak tersedia pada transfer_cs=0.","☐ 已修改 / Direvisi
+☐ 已复核 / Ditinjau
+
+修订内容 / Perubahan
+
+适用条件 / Syarat",,,,HR-52,289-1852-1853-1232,Pinjaman,Keringanan/diskon denda Pinjaman,Apakah bisa meminta keringanan tagihan dan denda atau bunga tagihan Pinjaman? ,,"Kula bantu informasikan untuk melakukan proses pengajuan keringanan/diskon denda ada dua informasi yang harus diketahui, yaitu:
+1. Keringanan/diskon denda dapat diajukan setelah melewati jatuh tempo dan tagihan kakak telah dikenakan denda.
+2. Jika nantinya pengajuan keringanan/diskon denda disetujui, maka kakak harus membayarkan nominal tagihan yang sudah diringankan secara sekaligus pada saat itu juga. Pembayaran tidak dapat dicicil apabila keringanan/diskon denda sudah diberikan.
+
+Untuk informasi lebih lengkapnya, Kakak bisa klik tombol transfer ke CS dibawah ini, atau hubungi kami di 1500920.",both
+"意图完全错配/关键词误抓
+跨境购退货：屏幕 LCD 故障（注：原问句误抓修手机逾期解释）
+分类为“跨境购 Global Buy 商品退货 - 商品 LCD 屏幕故障”，但唯一的相似问却是贷款逾期客户在解释 “我账单逾期（telat）一天是因为我自己手机 LCD 坏了拿去修”，仅因命中 LCD+rusak 被错配到跨境电商退货。","Maksud pengguna tidak cocok / Pencocokan kata kunci keliru
+LCD produk bermasalah
+Klasifikasi membahas pengembalian produk Global Buy karena LCD rusak. Satu-satunya pertanyaan sebenarnya menjelaskan keterlambatan pembayaran pinjaman karena ponsel pribadi sedang diperbaiki.","☐ 已修改 / Direvisi
+☐ 已复核 / Ditinjau
+
+修订内容 / Perubahan
+
+适用条件 / Syarat",,,,HR-53,1063-1077-1123-323,Global Buy,[Global Buy] LCD produk bermasalah,Bagaimana jika barang/produk yang diterima LCD bermasalah ?,"Mohon maaf, untuk jenis permasalahan ini memerlukan pengecekan lebih lanjut. Anda bisa klik tombol transfer ke CS dibawah ini, atau hubungi kami di 1500920.","Mohon maaf, untuk jenis permasalahan ini memerlukan pengecekan lebih lanjut. Kakak bisa klik tombol transfer ke CS dibawah ini, atau hubungi kami di 1500920.",both
